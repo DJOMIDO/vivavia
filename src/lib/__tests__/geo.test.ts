@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import airports from '@/assets/data/airports.json'
 import { airportByIata, haversineKm, timezoneOffsetDiffHours } from '../geo'
 
 describe('airportByIata', () => {
@@ -6,6 +7,31 @@ describe('airportByIata', () => {
         const sha = airportByIata('SHA')
         expect(sha?.city).toBe('Shanghai')
         expect(sha?.timezone).toBe('Asia/Shanghai')
+    })
+
+    it('includes major airports across regions and has unique IATA codes', () => {
+        const codes = ['MAD', 'YYZ', 'GRU', 'MEL', 'AKL', 'YNT', 'NNG', 'HBE', 'ZQZ']
+        for (const code of codes) {
+            expect(airportByIata(code), `${code} should be in the airport gazetteer`).toBeDefined()
+        }
+
+        const iatas = airports.map(airport => airport.iata)
+        expect(iatas.length).toBeGreaterThan(3000)
+        expect(new Set(iatas).size).toBe(iatas.length)
+        expect(airports.every(airport =>
+            /^[A-Z0-9]{3}$/.test(airport.iata) &&
+            Number.isFinite(airport.lat) &&
+            Number.isFinite(airport.lng) &&
+            airport.lat >= -90 &&
+            airport.lat <= 90 &&
+            airport.lng >= -180 &&
+            airport.lng <= 180,
+        )).toBe(true)
+        expect(() => airports.forEach(airport =>
+            new Intl.DateTimeFormat('en', { timeZone: airport.timezone }).format(),
+        )).not.toThrow()
+        expect(airportByIata('ZQZ')?.timezone).toBe('Asia/Shanghai')
+        expect(airportByIata('HBE')?.timezone).toBe('Africa/Cairo')
     })
 
     it('is case-insensitive', () => {
