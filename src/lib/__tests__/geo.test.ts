@@ -34,6 +34,12 @@ describe('airportByIata', () => {
         expect(airportByIata('HBE')?.timezone).toBe('Africa/Cairo')
     })
 
+    it('uses the served city instead of a neighboring airport municipality', () => {
+        expect(airportByIata('BRU')?.city).toBe('Brussels')
+        expect(airportByIata('MXP')?.city).toBe('Milan')
+        expect(airportByIata('LJU')?.city).toBe('Ljubljana')
+    })
+
     it('is case-insensitive', () => {
         expect(airportByIata('pek')?.city).toBe('Beijing')
     })

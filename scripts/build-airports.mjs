@@ -10,6 +10,9 @@
 //   2. airportsdata airports.csv — IANA timezones keyed by IATA or ICAO code.
 //      https://github.com/mborsetti/airportsdata
 //      MIT licensed; attribution is in src/assets/data/AIRPORTS_DATA_LICENSES.md.
+//   3. airport-codes airports.json — Wikidata-derived served cities, distinct
+//      from the airport's municipality. https://github.com/tine-current/airport-codes
+//      CC0-1.0; attribution is in src/assets/data/AIRPORTS_DATA_LICENSES.md.
 //
 // Usage: node scripts/build-airports.mjs
 import { readFileSync, writeFileSync } from 'node:fs'
@@ -23,6 +26,7 @@ const SEED = path.join(DATA_DIR, 'airports.seed.json')
 
 const OURAIRPORTS_BASE = 'https://raw.githubusercontent.com/davidmegginson/ourairports-data/main'
 const AIRPORTSDATA_BASE = 'https://raw.githubusercontent.com/mborsetti/airportsdata/main/airportsdata'
+const SERVED_CITIES_URL = 'https://raw.githubusercontent.com/tine-current/airport-codes/main/data/airports.json'
 const SOURCE_URLS = {
     airports: `${OURAIRPORTS_BASE}/airports.csv`,
     countries: `${OURAIRPORTS_BASE}/countries.csv`,
@@ -79,11 +83,28 @@ async function fetchCsv(url) {
     return parseCsv(await response.text(), url)
 }
 
-const [sourceAirports, sourceCountries, sourceTimezones] = await Promise.all([
+async function fetchJson(url) {
+    const response = await fetch(url)
+    if (!response.ok) throw new Error(`Fetch failed ${response.status} ${response.statusText} — ${url}`)
+    return response.json()
+}
+
+const [sourceAirports, sourceCountries, sourceTimezones, servedCityData] = await Promise.all([
     fetchCsv(SOURCE_URLS.airports),
     fetchCsv(SOURCE_URLS.countries),
     fetchCsv(SOURCE_URLS.timezones),
+    fetchJson(SERVED_CITIES_URL),
 ])
+
+if (!Array.isArray(servedCityData.airports)) {
+    throw new Error(`Invalid served-city dataset — expected an airports array from ${SERVED_CITIES_URL}`)
+}
+
+const servedCityByIata = new Map(
+    servedCityData.airports
+        .filter(airport => airport.iata && typeof airport.served_city === 'string' && airport.served_city.trim())
+        .map(airport => [airport.iata.toUpperCase(), airport.served_city.trim()]),
+)
 
 const countryNameByCode = new Map(
     sourceCountries.map(country => [country.code.toUpperCase(), country.name]),
@@ -182,7 +203,16 @@ added.sort((a, b) =>
 )
 
 airports.push(...added)
+let servedCityUpdates = 0
+for (const airport of airports) {
+    const servedCity = servedCityByIata.get(airport.iata.toUpperCase())
+    if (servedCity && airport.city !== servedCity) {
+        airport.city = servedCity
+        servedCityUpdates += 1
+    }
+}
+
 writeFileSync(OUT, `${JSON.stringify(airports, null, 2)}\n`)
 
-console.log(`Added ${added.length} airports; ${missingTimezone} eligible airports had no timezone match.`)
+console.log(`Added ${added.length} airports; updated ${servedCityUpdates} served-city labels; ${missingTimezone} eligible airports had no timezone match.`)
 console.log(`Wrote ${airports.length} unique IATA records to ${OUT}`)

@@ -290,7 +290,7 @@
   {
     "iata": "HUN",
     "name": "Hualien Airport",
-    "city": "Hualien",
+    "city": "Hualien City",
     "country": "Taiwan, China",
     "lat": 24.0231,
     "lng": 121.6175,
@@ -299,7 +299,7 @@
   {
     "iata": "KNH",
     "name": "Kinmen Airport",
-    "city": "Kinmen",
+    "city": "Kinmen County",
     "country": "Taiwan, China",
     "lat": 24.4279,
     "lng": 118.3592,
@@ -308,7 +308,7 @@
   {
     "iata": "MZG",
     "name": "Penghu Airport (Makung Airport)",
-    "city": "Magong",
+    "city": "Penghu County",
     "country": "Taiwan, China",
     "lat": 23.5687,
     "lng": 119.6283,
@@ -317,7 +317,7 @@
   {
     "iata": "TTT",
     "name": "Taitung Airport",
-    "city": "Taitung",
+    "city": "Taitung City",
     "country": "Taiwan, China",
     "lat": 22.7556,
     "lng": 121.1017,
@@ -704,7 +704,7 @@
   {
     "iata": "FSC",
     "name": "Figari Sud-Corse Airport",
-    "city": "Figari",
+    "city": "Porto-Vecchio",
     "country": "France",
     "lat": 41.5167,
     "lng": 9.1514,
@@ -731,7 +731,7 @@
   {
     "iata": "JFK",
     "name": "John F. Kennedy International Airport",
-    "city": "New York",
+    "city": "New York City",
     "country": "United States",
     "lat": 40.6413,
     "lng": -73.7781,
@@ -740,7 +740,7 @@
   {
     "iata": "LGA",
     "name": "LaGuardia Airport",
-    "city": "New York",
+    "city": "New York City",
     "country": "United States",
     "lat": 40.7769,
     "lng": -73.874,
@@ -812,7 +812,7 @@
   {
     "iata": "DFW",
     "name": "Dallas/Fort Worth International Airport",
-    "city": "Dallas/Fort Worth",
+    "city": "Dallas-Fort Worth metroplex",
     "country": "United States",
     "lat": 32.8968,
     "lng": -97.038,
@@ -938,7 +938,7 @@
   {
     "iata": "HEA",
     "name": "Herat - Khwaja Abdullah Ansari International Airport",
-    "city": "Guzara",
+    "city": "Herat",
     "country": "Afghanistan",
     "lat": 34.209999,
     "lng": 62.228298,
@@ -965,7 +965,7 @@
   {
     "iata": "KHT",
     "name": "Khost International Airport",
-    "city": "Khost",
+    "city": "Khost Province",
     "country": "Afghanistan",
     "lat": 33.284605,
     "lng": 69.80734,
@@ -983,7 +983,7 @@
   {
     "iata": "TIA",
     "name": "Tirana International Airport Mother Teresa",
-    "city": "Rinas",
+    "city": "Tirana",
     "country": "Albania",
     "lat": 41.4147,
     "lng": 19.7206,
@@ -1091,7 +1091,7 @@
   {
     "iata": "GHA",
     "name": "Noumérat - Moufdi Zakaria Airport",
-    "city": "El Atteuf",
+    "city": "Ghardaia",
     "country": "Algeria",
     "lat": 32.384102,
     "lng": 3.79411,
@@ -1109,7 +1109,7 @@
   {
     "iata": "ORN",
     "name": "Oran Es-Sénia (Ahmed Ben Bella) International Airport",
-    "city": "Es-Sénia",
+    "city": "Oran",
     "country": "Algeria",
     "lat": 35.620648,
     "lng": -0.622486,
@@ -1118,7 +1118,7 @@
   {
     "iata": "ELU",
     "name": "Guemar Airport - مطار قمار بالوادي",
-    "city": "Guemar",
+    "city": "El Oued",
     "country": "Algeria",
     "lat": 33.511398,
     "lng": 6.77679,
@@ -1145,7 +1145,7 @@
   {
     "iata": "IAM",
     "name": "Zarzaitine - In Aménas Airport",
-    "city": "In Aménas",
+    "city": "In Amenas",
     "country": "Algeria",
     "lat": 28.0515,
     "lng": 9.64291,
@@ -1172,7 +1172,7 @@
   {
     "iata": "MZW",
     "name": "Mecheria Airport",
-    "city": "Mecheria",
+    "city": "Mécheria",
     "country": "Algeria",
     "lat": 33.5359,
     "lng": -0.242353,
@@ -1199,7 +1199,7 @@
   {
     "iata": "GJL",
     "name": "Jijel Ferhat Abbas Airport",
-    "city": "Tahir",
+    "city": "Jijel",
     "country": "Algeria",
     "lat": 36.794125,
     "lng": 5.873652,
@@ -1217,7 +1217,7 @@
   {
     "iata": "TEE",
     "name": "Cheikh Larbi Tébessi Airport",
-    "city": "Tébessi",
+    "city": "Tébessa",
     "country": "Algeria",
     "lat": 35.4315986633,
     "lng": 8.12071990967,
@@ -1253,7 +1253,7 @@
   {
     "iata": "TLM",
     "name": "Zenata – Messali El Hadj Airport",
-    "city": "Zenata",
+    "city": "Tlemcen",
     "country": "Algeria",
     "lat": 35.012732,
     "lng": -1.457117,
@@ -1289,7 +1289,7 @@
   {
     "iata": "DUE",
     "name": "Dundo Airport",
-    "city": "Chitato",
+    "city": "Dundo",
     "country": "Angola",
     "lat": -7.400889873504639,
     "lng": 20.818500518798828,
@@ -1307,7 +1307,7 @@
   {
     "iata": "NBJ",
     "name": "Dr. Antonio Agostinho Neto International Airport",
-    "city": "Luanda (Ícolo e Bengo)",
+    "city": "Luanda",
     "country": "Angola",
     "lat": -9.050734,
     "lng": 13.499078,
@@ -1370,7 +1370,7 @@
   {
     "iata": "VPE",
     "name": "Ngjiva Pereira Airport",
-    "city": "Ngiva",
+    "city": "Ondjiva",
     "country": "Angola",
     "lat": -17.0435009003,
     "lng": 15.683799743700002,
@@ -1433,7 +1433,7 @@
   {
     "iata": "EZE",
     "name": "Ezeiza International Airport - Ministro Pistarini",
-    "city": "Buenos Aires (Ezeiza)",
+    "city": "Buenos Aires",
     "country": "Argentina",
     "lat": -34.8222,
     "lng": -58.5358,
@@ -1442,7 +1442,7 @@
   {
     "iata": "CTC",
     "name": "Coronel Felipe Varela International Airport",
-    "city": "Catamarca",
+    "city": "San Fernando del Valle de Catamarca",
     "country": "Argentina",
     "lat": -28.593117,
     "lng": -65.7512,
@@ -1451,7 +1451,7 @@
   {
     "iata": "CPC",
     "name": "Aviador C. Campos Airport",
-    "city": "Chapelco/San Martin de los Andes",
+    "city": "San Martín de los Andes",
     "country": "Argentina",
     "lat": -40.075401,
     "lng": -71.137299,
@@ -1469,7 +1469,7 @@
   {
     "iata": "COR",
     "name": "Ingeniero Aeronáutico Ambrosio L.V. Taravella International Airport",
-    "city": "Cordoba",
+    "city": "Córdoba",
     "country": "Argentina",
     "lat": -31.312346,
     "lng": -64.208329,
@@ -1568,7 +1568,7 @@
   {
     "iata": "PRA",
     "name": "General Urquiza Airport",
-    "city": "Parana",
+    "city": "Paraná",
     "country": "Argentina",
     "lat": -31.7948,
     "lng": -60.4804,
@@ -1604,7 +1604,7 @@
   {
     "iata": "IGR",
     "name": "Cataratas Del Iguazú International Airport",
-    "city": "Puerto Iguazu",
+    "city": "Puerto Iguazú",
     "country": "Argentina",
     "lat": -25.737301,
     "lng": -54.4734,
@@ -1622,7 +1622,7 @@
   {
     "iata": "REL",
     "name": "Almirante Marco Andres Zar Airport",
-    "city": "Rawson",
+    "city": "Trelew",
     "country": "Argentina",
     "lat": -43.2105,
     "lng": -65.2703,
@@ -1640,7 +1640,7 @@
   {
     "iata": "RGL",
     "name": "Piloto Civil Norberto Fernández International Airport",
-    "city": "Rio Gallegos",
+    "city": "Río Gallegos",
     "country": "Argentina",
     "lat": -51.608791,
     "lng": -69.308948,
@@ -1649,7 +1649,7 @@
   {
     "iata": "RGA",
     "name": "Gobernador Ramón Trejo Noel International Airport",
-    "city": "Rio Grande",
+    "city": "Río Grande",
     "country": "Argentina",
     "lat": -53.7777,
     "lng": -67.7494,
@@ -1676,7 +1676,7 @@
   {
     "iata": "BRC",
     "name": "Teniente Luis Candelaria International Airport",
-    "city": "San Carlos de Bariloche",
+    "city": "Bariloche",
     "country": "Argentina",
     "lat": -41.151199,
     "lng": -71.157501,
@@ -1784,7 +1784,7 @@
   {
     "iata": "VDM",
     "name": "Gobernador Castello Airport",
-    "city": "Viedma / Carmen de Patagones",
+    "city": "Viedma",
     "country": "Argentina",
     "lat": -40.8692,
     "lng": -63.0004,
@@ -1892,7 +1892,7 @@
   {
     "iata": "THG",
     "name": "Thangool Airport",
-    "city": "Biloela",
+    "city": "Thangool",
     "country": "Australia",
     "lat": -24.494863,
     "lng": 150.577967,
@@ -1946,7 +1946,7 @@
   {
     "iata": "KGI",
     "name": "Kalgoorlie Boulder Airport",
-    "city": "Broadwood",
+    "city": "Kalgoorlie",
     "country": "Australia",
     "lat": -30.791543,
     "lng": 121.464586,
@@ -2153,7 +2153,7 @@
   {
     "iata": "ABX",
     "name": "Albury Airport",
-    "city": "East Albury",
+    "city": "Albury",
     "country": "Australia",
     "lat": -36.066758,
     "lng": 146.959148,
@@ -2189,7 +2189,7 @@
   {
     "iata": "MEB",
     "name": "Melbourne Essendon Airport",
-    "city": "Essendon Fields",
+    "city": "Melbourne",
     "country": "Australia",
     "lat": -37.7281,
     "lng": 144.901993,
@@ -2216,7 +2216,7 @@
   {
     "iata": "WGA",
     "name": "Wagga Wagga Airport",
-    "city": "Forest Hill",
+    "city": "Wagga Wagga",
     "country": "Australia",
     "lat": -35.163484,
     "lng": 147.46832,
@@ -2225,7 +2225,7 @@
   {
     "iata": "AVV",
     "name": "Melbourne Avalon International Airport",
-    "city": "Geelong/Melbourne",
+    "city": "Melbourne",
     "country": "Australia",
     "lat": -38.040269,
     "lng": 144.467196,
@@ -2270,7 +2270,7 @@
   {
     "iata": "HTI",
     "name": "Hamilton Island Airport",
-    "city": "Hamilton Island",
+    "city": "Whitsunday Islands",
     "country": "Australia",
     "lat": -20.3581008911,
     "lng": 148.95199585,
@@ -2288,7 +2288,7 @@
   {
     "iata": "HBA",
     "name": "Hobart International Airport",
-    "city": "Hobart (Cambridge)",
+    "city": "Hobart",
     "country": "Australia",
     "lat": -42.837032,
     "lng": 147.513022,
@@ -2351,7 +2351,7 @@
   {
     "iata": "LST",
     "name": "Launceston Airport",
-    "city": "Launceston (Western Junction)",
+    "city": "Launceston",
     "country": "Australia",
     "lat": -41.544935,
     "lng": 147.210785,
@@ -2405,7 +2405,7 @@
   {
     "iata": "LRE",
     "name": "Longreach Airport",
-    "city": "Longreach",
+    "city": "Longreach Region",
     "country": "Australia",
     "lat": -23.43202,
     "lng": 144.277492,
@@ -2432,7 +2432,7 @@
   {
     "iata": "MCY",
     "name": "Sunshine Coast Airport",
-    "city": "Maroochydore",
+    "city": "Sunshine Coast",
     "country": "Australia",
     "lat": -26.593324,
     "lng": 153.08319,
@@ -2486,7 +2486,7 @@
   {
     "iata": "SNB",
     "name": "Snake Bay Airport",
-    "city": "Milikapiti",
+    "city": "Melville Island",
     "country": "Australia",
     "lat": -11.417674,
     "lng": 130.648481,
@@ -2495,7 +2495,7 @@
   {
     "iata": "GET",
     "name": "Geraldton Airport",
-    "city": "Moonyoonooka",
+    "city": "Geraldton",
     "country": "Australia",
     "lat": -28.796101,
     "lng": 114.707001,
@@ -2531,7 +2531,7 @@
   {
     "iata": "MGB",
     "name": "Mount Gambier Airport",
-    "city": "Mount Gambier",
+    "city": "Limestone Coast",
     "country": "Australia",
     "lat": -37.744382,
     "lng": 140.780561,
@@ -2630,7 +2630,7 @@
   {
     "iata": "PKE",
     "name": "Parkes Airport",
-    "city": "Parkes",
+    "city": "park",
     "country": "Australia",
     "lat": -33.131401062,
     "lng": 148.238998413,
@@ -2684,7 +2684,7 @@
   {
     "iata": "PTJ",
     "name": "Portland Airport",
-    "city": "Portland",
+    "city": "Victoria",
     "country": "Australia",
     "lat": -38.31809997558594,
     "lng": 141.4709930419922,
@@ -2810,7 +2810,7 @@
   {
     "iata": "NTL",
     "name": "Newcastle Airport",
-    "city": "Williamtown",
+    "city": "Newcastle",
     "country": "Australia",
     "lat": -32.796114,
     "lng": 151.835025,
@@ -2855,7 +2855,7 @@
   {
     "iata": "GRZ",
     "name": "Graz Airport",
-    "city": "Feldkirchen bei Graz",
+    "city": "Graz",
     "country": "Austria",
     "lat": 46.9911,
     "lng": 15.4396,
@@ -2963,7 +2963,7 @@
   {
     "iata": "TZN",
     "name": "Congo Town Airport",
-    "city": "Andros",
+    "city": "Congo Town",
     "country": "Bahamas",
     "lat": 24.158701,
     "lng": -77.589798,
@@ -2972,7 +2972,7 @@
   {
     "iata": "SAQ",
     "name": "San Andros Airport",
-    "city": "Andros Island",
+    "city": "Nicholls Town",
     "country": "Bahamas",
     "lat": 25.053800582885742,
     "lng": -78.04900360107422,
@@ -3026,7 +3026,7 @@
   {
     "iata": "LGI",
     "name": "Deadman's Cay Airport",
-    "city": "Deadman's Cay",
+    "city": "Long Island",
     "country": "Bahamas",
     "lat": 23.1790008545,
     "lng": -75.09359741210001,
@@ -3071,7 +3071,7 @@
   {
     "iata": "GGT",
     "name": "Exuma International Airport",
-    "city": "Moss Town",
+    "city": "Exuma",
     "country": "Bahamas",
     "lat": 23.562599,
     "lng": -75.877998,
@@ -3107,7 +3107,7 @@
   {
     "iata": "ZSA",
     "name": "San Salvador International Airport",
-    "city": "San Salvador",
+    "city": "San Salvador Island",
     "country": "Bahamas",
     "lat": 24.063041,
     "lng": -74.523233,
@@ -3116,7 +3116,7 @@
   {
     "iata": "BIM",
     "name": "South Bimini Airport",
-    "city": "South Bimini",
+    "city": "Bimini",
     "country": "Bahamas",
     "lat": 25.6998996735,
     "lng": -79.2647018433,
@@ -3134,7 +3134,7 @@
   {
     "iata": "SML",
     "name": "Stella Maris Airport",
-    "city": "Stella Maris",
+    "city": "Long Island",
     "country": "Bahamas",
     "lat": 23.58303,
     "lng": -75.268873,
@@ -3152,7 +3152,7 @@
   {
     "iata": "BAH",
     "name": "Bahrain International Airport",
-    "city": "Manama",
+    "city": "Bahrain",
     "country": "Bahrain",
     "lat": 26.267295,
     "lng": 50.63764,
@@ -3161,7 +3161,7 @@
   {
     "iata": "BZL",
     "name": "Barisal Airport",
-    "city": "Barisal",
+    "city": "Barishal",
     "country": "Bangladesh",
     "lat": 22.801001,
     "lng": 90.301201,
@@ -3170,7 +3170,7 @@
   {
     "iata": "CGP",
     "name": "Shah Amanat International Airport",
-    "city": "Chattogram (Chittagong)",
+    "city": "Chittagong",
     "country": "Bangladesh",
     "lat": 22.249599,
     "lng": 91.813301,
@@ -3197,7 +3197,7 @@
   {
     "iata": "JSR",
     "name": "Jessore Airport",
-    "city": "Jashore (Jessore)",
+    "city": "Jashore District",
     "country": "Bangladesh",
     "lat": 23.1838,
     "lng": 89.160797,
@@ -3215,7 +3215,7 @@
   {
     "iata": "SPD",
     "name": "Saidpur Airport",
-    "city": "Saidpur",
+    "city": "Saidpur Upazila",
     "country": "Bangladesh",
     "lat": 25.759199,
     "lng": 88.908897,
@@ -3269,7 +3269,7 @@
   {
     "iata": "MVQ",
     "name": "Mogilev Airport",
-    "city": "Mogilev",
+    "city": "Mahilyow",
     "country": "Belarus",
     "lat": 53.954898834228516,
     "lng": 30.09510040283203,
@@ -3296,7 +3296,7 @@
   {
     "iata": "LGG",
     "name": "Liège Airport",
-    "city": "Grâce-Hollogne",
+    "city": "Liège",
     "country": "Belgium",
     "lat": 50.638574,
     "lng": 5.443897,
@@ -3305,7 +3305,7 @@
   {
     "iata": "OST",
     "name": "Ostend-Bruges International Airport",
-    "city": "Oostende",
+    "city": "Bruges",
     "country": "Belgium",
     "lat": 51.1998,
     "lng": 2.874673,
@@ -3314,7 +3314,7 @@
   {
     "iata": "BRU",
     "name": "Brussels Airport",
-    "city": "Zaventem",
+    "city": "Brussels",
     "country": "Belgium",
     "lat": 50.901402,
     "lng": 4.48444,
@@ -3386,7 +3386,7 @@
   {
     "iata": "SPR",
     "name": "John Greif II Airport",
-    "city": "San Pedro",
+    "city": "Ambergris Caye",
     "country": "Belize",
     "lat": 17.9139,
     "lng": -87.9711,
@@ -3404,7 +3404,7 @@
   {
     "iata": "PBH",
     "name": "Paro International Airport",
-    "city": "Paro",
+    "city": "Thimphu",
     "country": "Bhutan",
     "lat": 27.4032,
     "lng": 89.424599,
@@ -3440,7 +3440,7 @@
   {
     "iata": "LPB",
     "name": "El Alto International Airport",
-    "city": "La Paz / El Alto",
+    "city": "La Paz",
     "country": "Bolivia",
     "lat": -16.510272,
     "lng": -68.189416,
@@ -3467,7 +3467,7 @@
   {
     "iata": "UYU",
     "name": "Joya Andina International Airport",
-    "city": "Quijarro",
+    "city": "Uyuni",
     "country": "Bolivia",
     "lat": -20.441304,
     "lng": -66.857553,
@@ -3485,7 +3485,7 @@
   {
     "iata": "SRZ",
     "name": "El Trompillo Airport",
-    "city": "Santa Cruz",
+    "city": "Santa Cruz de la Sierra",
     "country": "Bolivia",
     "lat": -17.8115997314,
     "lng": -63.1715011597,
@@ -3494,7 +3494,7 @@
   {
     "iata": "VVI",
     "name": "Viru Viru International Airport",
-    "city": "Santa Cruz",
+    "city": "Santa Cruz de la Sierra",
     "country": "Bolivia",
     "lat": -17.6448,
     "lng": -63.135399,
@@ -3530,7 +3530,7 @@
   {
     "iata": "TZL",
     "name": "Tuzla International Airport",
-    "city": "Dubrave Gornje",
+    "city": "Tuzla",
     "country": "Bosnia and Herzegovina",
     "lat": 44.459858,
     "lng": 18.723627,
@@ -3539,7 +3539,7 @@
   {
     "iata": "BNX",
     "name": "Banja Luka International Airport",
-    "city": "Mahovljani",
+    "city": "Banja Luka",
     "country": "Bosnia and Herzegovina",
     "lat": 44.941399,
     "lng": 17.297501,
@@ -3791,7 +3791,7 @@
   {
     "iata": "CZS",
     "name": "Cruzeiro do Sul Airport",
-    "city": "Cruzeiro Do Sul",
+    "city": "Cruzeiro do Sul",
     "country": "Brazil",
     "lat": -7.59991,
     "lng": -72.769501,
@@ -3800,7 +3800,7 @@
   {
     "iata": "CGB",
     "name": "Várzea Grande–Marechal Rondon International Airport",
-    "city": "Cuiabá",
+    "city": "Várzea Grande",
     "country": "Brazil",
     "lat": -15.6529,
     "lng": -56.116699,
@@ -3809,7 +3809,7 @@
   {
     "iata": "CWB",
     "name": "Curitiba-Afonso Pena International Airport",
-    "city": "Curitiba",
+    "city": "São José dos Pinhais",
     "country": "Brazil",
     "lat": -25.5285,
     "lng": -49.1758,
@@ -4043,7 +4043,7 @@
   {
     "iata": "NAT",
     "name": "Rio Grande do Norte/São Gonçalo do Amarante–Governador Aluízio Alves International Airport",
-    "city": "Natal",
+    "city": "São Gonçalo do Amarante",
     "country": "Brazil",
     "lat": -5.769822,
     "lng": -35.36661,
@@ -4223,7 +4223,7 @@
   {
     "iata": "GIG",
     "name": "Rio de Janeiro Galeão – Tom Jobim International Airport",
-    "city": "Rio De Janeiro",
+    "city": "Rio de Janeiro",
     "country": "Brazil",
     "lat": -22.809999,
     "lng": -43.250557,
@@ -4295,7 +4295,7 @@
   {
     "iata": "SJK",
     "name": "Professor Urbano Ernesto Stumpf Airport",
-    "city": "São José Dos Campos",
+    "city": "São José dos Campos",
     "country": "Brazil",
     "lat": -23.2292,
     "lng": -45.8615,
@@ -4421,7 +4421,7 @@
   {
     "iata": "EIS",
     "name": "Terrance B. Lettsome International Airport",
-    "city": "Beef Island",
+    "city": "British Virgin Islands",
     "country": "British Virgin Islands",
     "lat": 18.445492,
     "lng": -64.541707,
@@ -4439,7 +4439,7 @@
   {
     "iata": "BWN",
     "name": "Brunei International Airport",
-    "city": "Bandar Seri Begawan",
+    "city": "Brunei",
     "country": "Brunei",
     "lat": 4.9442,
     "lng": 114.928001,
@@ -4484,7 +4484,7 @@
   {
     "iata": "BOY",
     "name": "Bobo Dioulasso Airport",
-    "city": "Bobo Dioulasso",
+    "city": "Bobo-Dioulasso",
     "country": "Burkina Faso",
     "lat": 11.1601,
     "lng": -4.33097,
@@ -4538,7 +4538,7 @@
   {
     "iata": "KOS",
     "name": "Sihanouk International Airport",
-    "city": "Preah Sihanouk",
+    "city": "Sihanoukville",
     "country": "Cambodia",
     "lat": 10.570557,
     "lng": 103.632067,
@@ -4592,7 +4592,7 @@
   {
     "iata": "NGE",
     "name": "N'Gaoundéré Airport",
-    "city": "N'Gaoundéré",
+    "city": "Ngaoundéré",
     "country": "Cameroon",
     "lat": 7.3570098876953125,
     "lng": 13.559200286865234,
@@ -4628,7 +4628,7 @@
   {
     "iata": "YBC",
     "name": "Baie-Comeau Airport",
-    "city": "Baie-Comeau",
+    "city": "Pointe-Lebel",
     "country": "Canada",
     "lat": 49.1325,
     "lng": -68.204399,
@@ -4709,7 +4709,7 @@
   {
     "iata": "YKF",
     "name": "Region of Waterloo International Airport",
-    "city": "Breslau",
+    "city": "Tri-Cities",
     "country": "Canada",
     "lat": 43.4608,
     "lng": -80.378601,
@@ -4871,7 +4871,7 @@
   {
     "iata": "YMM",
     "name": "Fort McMurray International Airport",
-    "city": "Fort McMurray",
+    "city": "Regional Municipality of Wood Buffalo",
     "country": "Canada",
     "lat": 56.653301,
     "lng": -111.222,
@@ -4889,7 +4889,7 @@
   {
     "iata": "YXJ",
     "name": "Fort St John / North Peace Regional Airport",
-    "city": "Fort Saint John",
+    "city": "Fort St. John",
     "country": "Canada",
     "lat": 56.238098,
     "lng": -120.739998,
@@ -4952,7 +4952,7 @@
   {
     "iata": "YYR",
     "name": "Goose Bay Airport",
-    "city": "Goose Bay",
+    "city": "Happy Valley-Goose Bay",
     "country": "Canada",
     "lat": 53.3191986084,
     "lng": -60.4258003235,
@@ -5105,7 +5105,7 @@
   {
     "iata": "YGL",
     "name": "La Grande Rivière Airport",
-    "city": "La Grande Rivière",
+    "city": "Radisson",
     "country": "Canada",
     "lat": 53.625301361083984,
     "lng": -77.7042007446289,
@@ -5204,7 +5204,7 @@
   {
     "iata": "YHU",
     "name": "Montréal / Saint-Hubert Metropolitan Airport",
-    "city": "Montréal",
+    "city": "Longueuil",
     "country": "Canada",
     "lat": 45.517502,
     "lng": -73.416901,
@@ -5213,7 +5213,7 @@
   {
     "iata": "YMX",
     "name": "Montreal Mirabel International Airport",
-    "city": "Montréal",
+    "city": "Montreal",
     "country": "Canada",
     "lat": 45.679501,
     "lng": -74.038696,
@@ -5222,7 +5222,7 @@
   {
     "iata": "YUL",
     "name": "Montreal / Pierre Elliott Trudeau International Airport",
-    "city": "Montréal",
+    "city": "Montreal",
     "country": "Canada",
     "lat": 45.467837,
     "lng": -73.742294,
@@ -5312,7 +5312,7 @@
   {
     "iata": "YYF",
     "name": "Penticton Regional Airport",
-    "city": "Penticton",
+    "city": "Regional District of Okanagan-Similkameen",
     "country": "Canada",
     "lat": 49.4631,
     "lng": -119.601997,
@@ -5420,7 +5420,7 @@
   {
     "iata": "YQB",
     "name": "Quebec Jean Lesage International Airport",
-    "city": "Quebec",
+    "city": "Quebec City",
     "country": "Canada",
     "lat": 46.7911,
     "lng": -71.393303,
@@ -5465,7 +5465,7 @@
   {
     "iata": "YRB",
     "name": "Resolute Bay Airport",
-    "city": "Resolute Bay",
+    "city": "Resolute",
     "country": "Canada",
     "lat": 74.7169036865,
     "lng": -94.9693984985,
@@ -5510,7 +5510,7 @@
   {
     "iata": "YZP",
     "name": "Sandspit Airport",
-    "city": "Sandspit",
+    "city": "Haida Gwaii",
     "country": "Canada",
     "lat": 53.25429916379999,
     "lng": -131.813995361,
@@ -5546,7 +5546,7 @@
   {
     "iata": "YAM",
     "name": "Sault Ste Marie Airport",
-    "city": "Sault Ste Marie",
+    "city": "Sault Ste. Marie",
     "country": "Canada",
     "lat": 46.483216,
     "lng": -84.508467,
@@ -5591,7 +5591,7 @@
   {
     "iata": "ZBF",
     "name": "Bathurst Airport",
-    "city": "South Tetagouche",
+    "city": "Bathurst",
     "country": "Canada",
     "lat": 47.6297,
     "lng": -65.738899,
@@ -5636,7 +5636,7 @@
   {
     "iata": "YSB",
     "name": "Sudbury Airport",
-    "city": "Sudbury",
+    "city": "Greater Sudbury",
     "country": "Canada",
     "lat": 46.625,
     "lng": -80.79889678955078,
@@ -5762,7 +5762,7 @@
   {
     "iata": "YZU",
     "name": "Whitecourt Airport",
-    "city": "Whitecourt",
+    "city": "Woodlands County",
     "country": "Canada",
     "lat": 54.143902,
     "lng": -115.787003,
@@ -5843,7 +5843,7 @@
   {
     "iata": "SNE",
     "name": "Preguiça Airport",
-    "city": "Preguiça",
+    "city": "São Nicolau",
     "country": "Cape Verde",
     "lat": 16.588852,
     "lng": -24.284132,
@@ -5852,7 +5852,7 @@
   {
     "iata": "BVC",
     "name": "Aristides Pereira International Airport",
-    "city": "Rabil",
+    "city": "Boa Vista",
     "country": "Cape Verde",
     "lat": 16.136499,
     "lng": -22.888901,
@@ -5861,7 +5861,7 @@
   {
     "iata": "VXE",
     "name": "Cesaria Evora International Airport",
-    "city": "São Pedro",
+    "city": "Mindelo",
     "country": "Cape Verde",
     "lat": 16.833363,
     "lng": -25.055308,
@@ -5870,7 +5870,7 @@
   {
     "iata": "MMO",
     "name": "Maio Airport",
-    "city": "Vila do Maio",
+    "city": "Porto Inglês",
     "country": "Cape Verde",
     "lat": 15.155900001525879,
     "lng": -23.213699340820312,
@@ -5879,7 +5879,7 @@
   {
     "iata": "BON",
     "name": "Flamingo International Airport",
-    "city": "Kralendijk",
+    "city": "Bonaire",
     "country": "Caribbean Netherlands",
     "lat": 12.131,
     "lng": -68.268501,
@@ -5897,7 +5897,7 @@
   {
     "iata": "SAB",
     "name": "Juancho E. Yrausquin Airport",
-    "city": "Zion's Hill",
+    "city": "The Bottom",
     "country": "Caribbean Netherlands",
     "lat": 17.64533,
     "lng": -63.220514,
@@ -5960,7 +5960,7 @@
   {
     "iata": "BBA",
     "name": "Balmaceda Airport",
-    "city": "Balmaceda",
+    "city": "Coyhaique",
     "country": "Chile",
     "lat": -45.915968,
     "lng": -71.689499,
@@ -5978,7 +5978,7 @@
   {
     "iata": "CCP",
     "name": "Carriel Sur International Airport",
-    "city": "Concepcion",
+    "city": "Talcahuano",
     "country": "Chile",
     "lat": -36.77235,
     "lng": -73.062828,
@@ -5987,7 +5987,7 @@
   {
     "iata": "CPO",
     "name": "Desierto de Atacama Airport",
-    "city": "Copiapo",
+    "city": "Copiapó",
     "country": "Chile",
     "lat": -27.2612,
     "lng": -70.779198,
@@ -6014,7 +6014,7 @@
   {
     "iata": "IPC",
     "name": "Mataveri International Airport",
-    "city": "Isla De Pascua",
+    "city": "Hanga Roa",
     "country": "Chile",
     "lat": -27.165411,
     "lng": -109.421027,
@@ -6023,7 +6023,7 @@
   {
     "iata": "LSC",
     "name": "La Florida Airport",
-    "city": "La Serena-Coquimbo",
+    "city": "La Serena",
     "country": "Chile",
     "lat": -29.916201,
     "lng": -71.199501,
@@ -6095,7 +6095,7 @@
   {
     "iata": "AKU",
     "name": "Aksu Hongqipo Airport",
-    "city": "Aksu (Onsu)",
+    "city": "Aksu",
     "country": "China",
     "lat": 41.262501,
     "lng": 80.291702,
@@ -6104,7 +6104,7 @@
   {
     "iata": "AAT",
     "name": "Altay Xuedu Airport",
-    "city": "Altay",
+    "city": "Altay City",
     "country": "China",
     "lat": 47.749886,
     "lng": 88.085808,
@@ -6131,7 +6131,7 @@
   {
     "iata": "AVA",
     "name": "Anshun Huangguoshu Airport",
-    "city": "Anshun (Xixiu)",
+    "city": "Anshun",
     "country": "China",
     "lat": 26.260556,
     "lng": 105.873333,
@@ -6158,7 +6158,7 @@
   {
     "iata": "AEB",
     "name": "Baise (Bose) Bama Airport",
-    "city": "Baise (Tianyang)",
+    "city": "Baise",
     "country": "China",
     "lat": 23.7206,
     "lng": 106.959999,
@@ -6167,7 +6167,7 @@
   {
     "iata": "NBS",
     "name": "Changbaishan Airport",
-    "city": "Baishan",
+    "city": "Baekdu Mountain",
     "country": "China",
     "lat": 42.066944,
     "lng": 127.602222,
@@ -6176,7 +6176,7 @@
   {
     "iata": "BPX",
     "name": "Qamdo Bangda Airport",
-    "city": "Bangda",
+    "city": "Chamdo",
     "country": "China",
     "lat": 30.553600311279297,
     "lng": 97.1082992553711,
@@ -6185,7 +6185,7 @@
   {
     "iata": "BSD",
     "name": "Baoshan Yunrui Airport",
-    "city": "Baoshan (Longyang)",
+    "city": "Baoshan",
     "country": "China",
     "lat": 25.053301,
     "lng": 99.168297,
@@ -6194,7 +6194,7 @@
   {
     "iata": "TCZ",
     "name": "Tengchong Tuofeng Airport",
-    "city": "Baoshan (Tengchong)",
+    "city": "Tengchong City",
     "country": "China",
     "lat": 24.938056,
     "lng": 98.485833,
@@ -6212,7 +6212,7 @@
   {
     "iata": "AXF",
     "name": "Alxa Left Banner Bayanhot Airport",
-    "city": "Bayanhot",
+    "city": "Alxa Left Banner",
     "country": "China",
     "lat": 38.748317,
     "lng": 105.58416,
@@ -6275,7 +6275,7 @@
   {
     "iata": "KJI",
     "name": "Burqin Kanas Airport",
-    "city": "Burqin",
+    "city": "Burqin County",
     "country": "China",
     "lat": 48.2223,
     "lng": 86.9959,
@@ -6293,7 +6293,7 @@
   {
     "iata": "CGD",
     "name": "Changde Taohuayuan Airport",
-    "city": "Changde (Dingcheng)",
+    "city": "Changde",
     "country": "China",
     "lat": 28.9189,
     "lng": 111.639999,
@@ -6338,7 +6338,7 @@
   {
     "iata": "DLU",
     "name": "Dali Fengyi Airport",
-    "city": "Dali (Xiaguan)",
+    "city": "Dali",
     "country": "China",
     "lat": 25.649401,
     "lng": 100.319,
@@ -6347,7 +6347,7 @@
   {
     "iata": "DLC",
     "name": "Dalian Zhoushuizi International Airport",
-    "city": "Dalian (Ganjingzi)",
+    "city": "Dalian",
     "country": "China",
     "lat": 38.965719,
     "lng": 121.538477,
@@ -6356,7 +6356,7 @@
   {
     "iata": "DDG",
     "name": "Dandong Langtou International Airport",
-    "city": "Dandong (Zhenxing)",
+    "city": "Dandong",
     "country": "China",
     "lat": 40.025453,
     "lng": 124.28669,
@@ -6383,7 +6383,7 @@
   {
     "iata": "LUM",
     "name": "Dehong Mangshi International Airport",
-    "city": "Dehong (Mangshi)",
+    "city": "statutory interpretation",
     "country": "China",
     "lat": 24.4011,
     "lng": 98.5317,
@@ -6401,7 +6401,7 @@
   {
     "iata": "DIG",
     "name": "Diqing Shangri-La Airport",
-    "city": "Diqing (Shangri-La)",
+    "city": "Diqing Tibetan Autonomous Prefecture",
     "country": "China",
     "lat": 27.7936,
     "lng": 99.6772,
@@ -6410,7 +6410,7 @@
   {
     "iata": "DOY",
     "name": "Dongying Shengli Airport",
-    "city": "Dongying (Kenli)",
+    "city": "Dongying",
     "country": "China",
     "lat": 37.50137,
     "lng": 118.789863,
@@ -6428,7 +6428,7 @@
   {
     "iata": "ENH",
     "name": "Enshi Xujiaping Airport",
-    "city": "Enshi (Enshi)",
+    "city": "Enshi Tujia and Miao Autonomous Prefecture",
     "country": "China",
     "lat": 30.320299,
     "lng": 109.485001,
@@ -6455,7 +6455,7 @@
   {
     "iata": "FUO",
     "name": "Foshan Shadi Airport",
-    "city": "Foshan (Nanhai)",
+    "city": "Foshan",
     "country": "China",
     "lat": 23.0825,
     "lng": 113.070833,
@@ -6482,7 +6482,7 @@
   {
     "iata": "GXH",
     "name": "Gannan Xiahe Airport",
-    "city": "Gannan (Xiahe)",
+    "city": "Xiahe County",
     "country": "China",
     "lat": 34.819014,
     "lng": 102.622261,
@@ -6491,7 +6491,7 @@
   {
     "iata": "DCY",
     "name": "Daocheng Yading Airport",
-    "city": "Garzê (Daocheng)",
+    "city": "Daocheng County",
     "country": "China",
     "lat": 29.31632,
     "lng": 100.060317,
@@ -6500,7 +6500,7 @@
   {
     "iata": "KGT",
     "name": "Kangding Airport",
-    "city": "Garzê (Kangding)",
+    "city": "Garzê Tibetan Autonomous Prefecture",
     "country": "China",
     "lat": 30.142464,
     "lng": 101.73872,
@@ -6518,7 +6518,7 @@
   {
     "iata": "GMQ",
     "name": "Golog Maqên Airport",
-    "city": "Golog (Maqên)",
+    "city": "Golog Tibetan Autonomous Prefecture",
     "country": "China",
     "lat": 34.418066,
     "lng": 100.301144,
@@ -6527,7 +6527,7 @@
   {
     "iata": "GYS",
     "name": "Guangyuan Panlong Airport",
-    "city": "Guangyuan (Lizhou)",
+    "city": "Guangyuan",
     "country": "China",
     "lat": 32.390254,
     "lng": 105.694571,
@@ -6536,7 +6536,7 @@
   {
     "iata": "KWL",
     "name": "Guilin Liangjiang International Airport",
-    "city": "Guilin (Lingui)",
+    "city": "Guilin",
     "country": "China",
     "lat": 25.219828,
     "lng": 110.039553,
@@ -6545,7 +6545,7 @@
   {
     "iata": "GYU",
     "name": "Guyuan Liupanshan Airport",
-    "city": "Guyuan (Yuanzhou)",
+    "city": "Guyuan",
     "country": "China",
     "lat": 36.078889,
     "lng": 106.216944,
@@ -6554,7 +6554,7 @@
   {
     "iata": "XNN",
     "name": "Xining Caojiabao International Airport",
-    "city": "Haidong (Huzhu Tu Autonomous County)",
+    "city": "Xining",
     "country": "China",
     "lat": 36.52775,
     "lng": 102.040215,
@@ -6563,7 +6563,7 @@
   {
     "iata": "HAK",
     "name": "Haikou Meilan International Airport",
-    "city": "Haikou (Meilan)",
+    "city": "Haikou",
     "country": "China",
     "lat": 19.9349,
     "lng": 110.459,
@@ -6572,7 +6572,7 @@
   {
     "iata": "HLD",
     "name": "Hulunbuir Hailar Airport",
-    "city": "Hailar",
+    "city": "Argun River",
     "country": "China",
     "lat": 49.208616,
     "lng": 119.822301,
@@ -6599,7 +6599,7 @@
   {
     "iata": "HZG",
     "name": "Hanzhong Chenggu Airport",
-    "city": "Hanzhong (Chenggu)",
+    "city": "Hanzhong",
     "country": "China",
     "lat": 33.133527,
     "lng": 107.203817,
@@ -6608,7 +6608,7 @@
   {
     "iata": "HCJ",
     "name": "Hechi Jinchengjiang Airport",
-    "city": "Hechi (Jinchengjiang)",
+    "city": "Hechi",
     "country": "China",
     "lat": 24.804344,
     "lng": 107.710819,
@@ -6626,7 +6626,7 @@
   {
     "iata": "DTU",
     "name": "Wudalianchi Dedu Airport",
-    "city": "Heihe",
+    "city": "Wudalianchi",
     "country": "China",
     "lat": 48.441037,
     "lng": 126.128374,
@@ -6653,7 +6653,7 @@
   {
     "iata": "HZA",
     "name": "Heze Mudan Airport",
-    "city": "Heze (Dingtao)",
+    "city": "Heze",
     "country": "China",
     "lat": 35.212972,
     "lng": 115.736748,
@@ -6698,7 +6698,7 @@
   {
     "iata": "HJJ",
     "name": "Huaihua Zhijiang Airport",
-    "city": "Huaihua",
+    "city": "Zhijiang",
     "country": "China",
     "lat": 27.443087,
     "lng": 109.704666,
@@ -6716,7 +6716,7 @@
   {
     "iata": "HUZ",
     "name": "Huizhou Pingtan Airport",
-    "city": "Huizhou (Pingtan)",
+    "city": "Huizhou",
     "country": "China",
     "lat": 23.049999,
     "lng": 114.599998,
@@ -6725,7 +6725,7 @@
   {
     "iata": "YIN",
     "name": "Ili Yining International Airport",
-    "city": "Ili (Yining / Ghulja)",
+    "city": "Yining",
     "country": "China",
     "lat": 43.955799,
     "lng": 81.330299,
@@ -6743,7 +6743,7 @@
   {
     "iata": "JGD",
     "name": "Daxing'anling Elunchun Airport",
-    "city": "Jiagedaqi",
+    "city": "Jiagedaqi District",
     "country": "China",
     "lat": 50.371389,
     "lng": 124.1175,
@@ -6761,7 +6761,7 @@
   {
     "iata": "JSJ",
     "name": "Jiansanjiang Shidi Airport",
-    "city": "Jiansanjiang",
+    "city": "Tongjiang",
     "country": "China",
     "lat": 47.108248,
     "lng": 132.65792,
@@ -6770,7 +6770,7 @@
   {
     "iata": "JGN",
     "name": "Jiayuguan International Airport",
-    "city": "Jiayuguan",
+    "city": "Jiayuguan City",
     "country": "China",
     "lat": 39.859052,
     "lng": 98.339344,
@@ -6779,7 +6779,7 @@
   {
     "iata": "SWA",
     "name": "Jieyang Chaoshan International Airport",
-    "city": "Jieyang (Rongcheng)",
+    "city": "Jieyang",
     "country": "China",
     "lat": 23.552,
     "lng": 116.5033,
@@ -6788,7 +6788,7 @@
   {
     "iata": "TNA",
     "name": "Jinan Yaoqiang International Airport",
-    "city": "Jinan (Licheng)",
+    "city": "Jinan",
     "country": "China",
     "lat": 36.857201,
     "lng": 117.216003,
@@ -6815,7 +6815,7 @@
   {
     "iata": "JHG",
     "name": "Xishuangbanna Gasa International Airport",
-    "city": "Jinghong (Gasa)",
+    "city": "Jinghong",
     "country": "China",
     "lat": 21.974648,
     "lng": 100.762224,
@@ -6824,7 +6824,7 @@
   {
     "iata": "SHS",
     "name": "Jingzhou Shashi Airport",
-    "city": "Jingzhou (Shashi)",
+    "city": "Jingzhou",
     "country": "China",
     "lat": 30.29281,
     "lng": 112.44854,
@@ -6842,7 +6842,7 @@
   {
     "iata": "JNZ",
     "name": "Jinzhou Bay Airport",
-    "city": "Jinzhou (Linghai)",
+    "city": "Jinzhou",
     "country": "China",
     "lat": 40.936032,
     "lng": 121.277114,
@@ -6860,7 +6860,7 @@
   {
     "iata": "KJH",
     "name": "Kaili Huangping Airport",
-    "city": "Kaili  (Huangping)",
+    "city": "Kaili City",
     "country": "China",
     "lat": 26.972,
     "lng": 107.988,
@@ -6887,7 +6887,7 @@
   {
     "iata": "LHW",
     "name": "Lanzhou Zhongchuan International Airport",
-    "city": "Lanzhou (Yongdeng)",
+    "city": "Lanzhou",
     "country": "China",
     "lat": 36.515202,
     "lng": 103.620003,
@@ -6905,7 +6905,7 @@
   {
     "iata": "XIC",
     "name": "Xichang Qingshan Airport",
-    "city": "Liangshan (Xichang)",
+    "city": "Xichang",
     "country": "China",
     "lat": 27.9891,
     "lng": 102.183998,
@@ -6932,7 +6932,7 @@
   {
     "iata": "CWJ",
     "name": "Cangyuan Washan Airport",
-    "city": "Lincang (Cangyuan)",
+    "city": "Cangyuan Va Autonomous County",
     "country": "China",
     "lat": 23.276331,
     "lng": 99.373169,
@@ -6941,7 +6941,7 @@
   {
     "iata": "LFQ",
     "name": "Linfen Yaodu Airport",
-    "city": "Linfen (Yaodu)",
+    "city": "Linfen",
     "country": "China",
     "lat": 36.132629,
     "lng": 111.641236,
@@ -6950,7 +6950,7 @@
   {
     "iata": "LYI",
     "name": "Linyi Qiyang Airport",
-    "city": "Linyi (Hedong)",
+    "city": "Linyi",
     "country": "China",
     "lat": 35.052918,
     "lng": 118.411828,
@@ -6959,7 +6959,7 @@
   {
     "iata": "HZH",
     "name": "Liping Airport",
-    "city": "Liping",
+    "city": "Liping County",
     "country": "China",
     "lat": 26.32217,
     "lng": 109.1499,
@@ -6968,7 +6968,7 @@
   {
     "iata": "LPF",
     "name": "Liupanshui Yuezhao Airport",
-    "city": "Liupanshui (Zhongshan)",
+    "city": "Liupanshui",
     "country": "China",
     "lat": 26.609417,
     "lng": 104.979,
@@ -6977,7 +6977,7 @@
   {
     "iata": "LZH",
     "name": "Liuzhou Bailian Airport / Bailian Air Base",
-    "city": "Liuzhou (Liujiang)",
+    "city": "Liuzhou",
     "country": "China",
     "lat": 24.2075,
     "lng": 109.390999,
@@ -6986,7 +6986,7 @@
   {
     "iata": "LNL",
     "name": "Longnan Chengzhou Airport",
-    "city": "Longnan (Cheng)",
+    "city": "Longnan",
     "country": "China",
     "lat": 33.789918,
     "lng": 105.790014,
@@ -6995,7 +6995,7 @@
   {
     "iata": "LCX",
     "name": "Liancheng Guanzhishan Airport",
-    "city": "Longyan (Liancheng)",
+    "city": "Longyan",
     "country": "China",
     "lat": 25.67592,
     "lng": 116.745907,
@@ -7013,7 +7013,7 @@
   {
     "iata": "LYA",
     "name": "Luoyang Beijiao Airport",
-    "city": "Luoyang (Laocheng)",
+    "city": "Luoyang",
     "country": "China",
     "lat": 34.7411,
     "lng": 112.388,
@@ -7022,7 +7022,7 @@
   {
     "iata": "LZO",
     "name": "Luzhou Yunlong Airport",
-    "city": "Luzhou (Yunlong)",
+    "city": "Luzhou",
     "country": "China",
     "lat": 29.030357,
     "lng": 105.468407,
@@ -7040,7 +7040,7 @@
   {
     "iata": "HTT",
     "name": "Huatugou Airport",
-    "city": "Mengnai",
+    "city": "Mangnai",
     "country": "China",
     "lat": 38.201645,
     "lng": 90.837843,
@@ -7049,7 +7049,7 @@
   {
     "iata": "MIG",
     "name": "Mianyang Nanjiao Airport",
-    "city": "Mianyang (Fucheng)",
+    "city": "Mianyang",
     "country": "China",
     "lat": 31.428101,
     "lng": 104.740997,
@@ -7058,7 +7058,7 @@
   {
     "iata": "OHE",
     "name": "Mohe Gulian Airport",
-    "city": "Mohe",
+    "city": "Mohe City",
     "country": "China",
     "lat": 52.916871,
     "lng": 122.422759,
@@ -7085,7 +7085,7 @@
   {
     "iata": "LZG",
     "name": "Langzhong Gucheng Airport",
-    "city": "Nanchong (Langzhong)",
+    "city": "Langzhong",
     "country": "China",
     "lat": 31.50191,
     "lng": 106.034417,
@@ -7094,7 +7094,7 @@
   {
     "iata": "NNG",
     "name": "Nanning Wuxu International Airport",
-    "city": "Nanning (Jiangnan)",
+    "city": "Nanning",
     "country": "China",
     "lat": 22.598071,
     "lng": 108.181922,
@@ -7103,7 +7103,7 @@
   {
     "iata": "NTG",
     "name": "Nantong Xingdong International Airport",
-    "city": "Nantong (Tongzhou)",
+    "city": "Nantong",
     "country": "China",
     "lat": 32.073566,
     "lng": 120.980076,
@@ -7112,7 +7112,7 @@
   {
     "iata": "JZH",
     "name": "Jiuzhai Huanglong Airport",
-    "city": "Ngawa (Songpan)",
+    "city": "Jiuzhai",
     "country": "China",
     "lat": 32.853333,
     "lng": 103.682222,
@@ -7121,7 +7121,7 @@
   {
     "iata": "NLH",
     "name": "Ninglang Luguhu Airport",
-    "city": "Ninglang",
+    "city": "Ninglang Yi Autonomous County",
     "country": "China",
     "lat": 27.5403,
     "lng": 100.7593,
@@ -7130,7 +7130,7 @@
   {
     "iata": "LZY",
     "name": "Nyingchi Mainling Airport",
-    "city": "Nyingchi (Mainling)",
+    "city": "Nyingchi",
     "country": "China",
     "lat": 29.303301,
     "lng": 94.335297,
@@ -7139,7 +7139,7 @@
   {
     "iata": "DSN",
     "name": "Ordos Ejin Horo International Airport",
-    "city": "Ordos",
+    "city": "Ordos City",
     "country": "China",
     "lat": 39.493514,
     "lng": 109.8599,
@@ -7148,7 +7148,7 @@
   {
     "iata": "PZI",
     "name": "Panzhihua Bao'anying Airport",
-    "city": "Panzhihua (Renhe)",
+    "city": "Panzhihua",
     "country": "China",
     "lat": 26.54,
     "lng": 101.79852,
@@ -7157,7 +7157,7 @@
   {
     "iata": "JMJ",
     "name": "Lancang Jingmai Airport",
-    "city": "Pu'er (Lancang)",
+    "city": "Lancang Lahu Autonomous County",
     "country": "China",
     "lat": 22.417733,
     "lng": 99.784012,
@@ -7166,7 +7166,7 @@
   {
     "iata": "YSQ",
     "name": "Songyuan Chaganhu Airport",
-    "city": "Qian Gorlos Mongol Autonomous County",
+    "city": "Songyuan",
     "country": "China",
     "lat": 44.931143,
     "lng": 124.552121,
@@ -7184,7 +7184,7 @@
   {
     "iata": "IQM",
     "name": "Qiemo Yudu Airport",
-    "city": "Qiemo",
+    "city": "Qiemo County",
     "country": "China",
     "lat": 38.234516,
     "lng": 85.465462,
@@ -7193,7 +7193,7 @@
   {
     "iata": "IQN",
     "name": "Qingyang Xifeng Airport",
-    "city": "Qingyang (Xifeng)",
+    "city": "Qingyang",
     "country": "China",
     "lat": 35.802638,
     "lng": 107.598896,
@@ -7202,7 +7202,7 @@
   {
     "iata": "BPE",
     "name": "Qinhuangdao Beidaihe Airport",
-    "city": "Qinhuangdao (Changli)",
+    "city": "Qinhuangdao",
     "country": "China",
     "lat": 39.666384,
     "lng": 119.061384,
@@ -7211,7 +7211,7 @@
   {
     "iata": "BAR",
     "name": "Qionghai Bo'ao Airport",
-    "city": "Qionghai (Basuo)",
+    "city": "Qionghai",
     "country": "China",
     "lat": 19.140951,
     "lng": 110.452766,
@@ -7238,7 +7238,7 @@
   {
     "iata": "JUZ",
     "name": "Quzhou Airport",
-    "city": "Quzhou (Kezheng)",
+    "city": "Quzhou",
     "country": "China",
     "lat": 28.96613,
     "lng": 118.898793,
@@ -7247,7 +7247,7 @@
   {
     "iata": "RIZ",
     "name": "Rizhao Shanzihe Airport",
-    "city": "Rizhao (Donggang)",
+    "city": "Rizhao",
     "country": "China",
     "lat": 35.405033,
     "lng": 119.324403,
@@ -7256,7 +7256,7 @@
   {
     "iata": "RQA",
     "name": "Ruoqiang Loulan Airport",
-    "city": "Ruoqiang Town",
+    "city": "Ruoqiang County",
     "country": "China",
     "lat": 38.974722,
     "lng": 88.008333,
@@ -7265,7 +7265,7 @@
   {
     "iata": "SQJ",
     "name": "Sanming Shaxian Airport",
-    "city": "Sanming (Sha)",
+    "city": "Sanming",
     "country": "China",
     "lat": 26.4263,
     "lng": 117.8336,
@@ -7274,7 +7274,7 @@
   {
     "iata": "SYX",
     "name": "Sanya Phoenix International Airport",
-    "city": "Sanya (Tianya)",
+    "city": "Sanya",
     "country": "China",
     "lat": 18.3029,
     "lng": 109.412003,
@@ -7283,7 +7283,7 @@
   {
     "iata": "QSZ",
     "name": "Shache Airport",
-    "city": "Shache",
+    "city": "Yarkant County",
     "country": "China",
     "lat": 38.24542,
     "lng": 77.056149,
@@ -7292,7 +7292,7 @@
   {
     "iata": "SQD",
     "name": "Shangrao Sanqingshan Airport",
-    "city": "Shangrao (Hengfeng)",
+    "city": "Shangrao",
     "country": "China",
     "lat": 28.3797,
     "lng": 117.9643,
@@ -7301,7 +7301,7 @@
   {
     "iata": "LXA",
     "name": "Lhasa Gonggar International Airport",
-    "city": "Shannan (Gonggar)",
+    "city": "Lhasa",
     "country": "China",
     "lat": 29.298001,
     "lng": 90.911951,
@@ -7319,7 +7319,7 @@
   {
     "iata": "WGN",
     "name": "Shaoyang Wugang Airport",
-    "city": "Shaoyang (Wugang)",
+    "city": "Shaoyang",
     "country": "China",
     "lat": 26.806123,
     "lng": 110.641042,
@@ -7328,7 +7328,7 @@
   {
     "iata": "HPG",
     "name": "Shennongjia Hongping Airport",
-    "city": "Shennongjia (Hongping)",
+    "city": "Shennongjia",
     "country": "China",
     "lat": 31.626,
     "lng": 110.34,
@@ -7355,7 +7355,7 @@
   {
     "iata": "WDS",
     "name": "Shiyan Wudangshan Airport",
-    "city": "Shiyan (Maojian)",
+    "city": "Shiyan",
     "country": "China",
     "lat": 32.592889,
     "lng": 110.906296,
@@ -7364,7 +7364,7 @@
   {
     "iata": "CHG",
     "name": "Chaoyang Airport",
-    "city": "Shuangta, Chaoyang",
+    "city": "Chaoyang",
     "country": "China",
     "lat": 41.538101,
     "lng": 120.434998,
@@ -7391,7 +7391,7 @@
   {
     "iata": "HYN",
     "name": "Taizhou Luqiao Airport",
-    "city": "Taizhou (Luqiao)",
+    "city": "Taizhou",
     "country": "China",
     "lat": 28.562201,
     "lng": 121.429001,
@@ -7400,7 +7400,7 @@
   {
     "iata": "WUZ",
     "name": "Wuzhou Xijiang Airport",
-    "city": "Tangbu",
+    "city": "Wuzhou",
     "country": "China",
     "lat": 23.40316,
     "lng": 111.09331,
@@ -7418,7 +7418,7 @@
   {
     "iata": "THQ",
     "name": "Tianshui Maijishan Airport",
-    "city": "Tianshui (Maiji)",
+    "city": "Tianshui",
     "country": "China",
     "lat": 34.5601,
     "lng": 105.860343,
@@ -7445,7 +7445,7 @@
   {
     "iata": "TEN",
     "name": "Tongren Fenghuang Airport",
-    "city": "Tongren (Daxing)",
+    "city": "Tongren",
     "country": "China",
     "lat": 27.883333,
     "lng": 109.308889,
@@ -7472,7 +7472,7 @@
   {
     "iata": "WEF",
     "name": "Weifang Nanyuan Airport",
-    "city": "Weifang (Kuiwen)",
+    "city": "Weifang",
     "country": "China",
     "lat": 36.646702,
     "lng": 119.119003,
@@ -7490,7 +7490,7 @@
   {
     "iata": "WNZ",
     "name": "Wenzhou Longwan International Airport",
-    "city": "Wenzhou (Longwan)",
+    "city": "Wenzhou",
     "country": "China",
     "lat": 27.910572,
     "lng": 120.853465,
@@ -7517,7 +7517,7 @@
   {
     "iata": "CQW",
     "name": "Chongqing Xiannüshan Airport",
-    "city": "Wulong",
+    "city": "Wulong District",
     "country": "China",
     "lat": 29.465658,
     "lng": 107.693664,
@@ -7544,7 +7544,7 @@
   {
     "iata": "XFN",
     "name": "Xiangyang Liuji Airport",
-    "city": "Xiangyang (Xiangzhou)",
+    "city": "Xiangyang",
     "country": "China",
     "lat": 32.152222,
     "lng": 112.291666,
@@ -7562,7 +7562,7 @@
   {
     "iata": "RKZ",
     "name": "Xigaze Peace Airport / Shigatse Air Base",
-    "city": "Xigazê (Samzhubzê)",
+    "city": "Shigatse",
     "country": "China",
     "lat": 29.350876,
     "lng": 89.299157,
@@ -7598,7 +7598,7 @@
   {
     "iata": "NLT",
     "name": "Xinyuan Nalati Airport",
-    "city": "Xinyuan",
+    "city": "Künes County",
     "country": "China",
     "lat": 43.4318,
     "lng": 83.3786,
@@ -7607,7 +7607,7 @@
   {
     "iata": "JNH",
     "name": "Jiaxing Nanhu Airport",
-    "city": "Xiuzhou, Hangzhou",
+    "city": "Jiaxing",
     "country": "China",
     "lat": 30.698056,
     "lng": 120.663056,
@@ -7625,7 +7625,7 @@
   {
     "iata": "ENY",
     "name": "Yan'an Nanniwan Airport",
-    "city": "Yan'an (Baota)",
+    "city": "Yan'an",
     "country": "China",
     "lat": 36.479413,
     "lng": 109.464083,
@@ -7634,7 +7634,7 @@
   {
     "iata": "YNZ",
     "name": "Yancheng Nanyang International Airport",
-    "city": "Yancheng (Tinghu)",
+    "city": "Yancheng",
     "country": "China",
     "lat": 33.428317,
     "lng": 120.20545,
@@ -7670,7 +7670,7 @@
   {
     "iata": "YBP",
     "name": "Yibin Wuliangye Airport",
-    "city": "Yibin (Cuiping)",
+    "city": "Yibin",
     "country": "China",
     "lat": 28.858431,
     "lng": 104.526157,
@@ -7679,7 +7679,7 @@
   {
     "iata": "YIH",
     "name": "Yichang Sanxia Airport",
-    "city": "Yichang (Xiaoting)",
+    "city": "Yichang",
     "country": "China",
     "lat": 30.554132,
     "lng": 111.482563,
@@ -7715,7 +7715,7 @@
   {
     "iata": "YKH",
     "name": "Yingkou Lanqi Airport",
-    "city": "Yingkou (Laobian)",
+    "city": "Yingkou",
     "country": "China",
     "lat": 40.542524,
     "lng": 122.3586,
@@ -7724,7 +7724,7 @@
   {
     "iata": "FUG",
     "name": "Fuyang Xiguan Airport",
-    "city": "Yingzhou, Fuyang",
+    "city": "Fuyang",
     "country": "China",
     "lat": 32.882157,
     "lng": 115.734364,
@@ -7733,7 +7733,7 @@
   {
     "iata": "YIW",
     "name": "Yiwu Airport",
-    "city": "Yiwu/Jinhua",
+    "city": "Yiwu",
     "country": "China",
     "lat": 29.342095,
     "lng": 120.03116,
@@ -7751,7 +7751,7 @@
   {
     "iata": "YYA",
     "name": "Yueyang Sanhe Airport",
-    "city": "Yueyang (Yueyanglou)",
+    "city": "Yueyang",
     "country": "China",
     "lat": 29.311699,
     "lng": 113.281574,
@@ -7778,7 +7778,7 @@
   {
     "iata": "YCU",
     "name": "Yuncheng Yanhu International Airport",
-    "city": "Yuncheng (Yanhu)",
+    "city": "Yuncheng",
     "country": "China",
     "lat": 35.117823,
     "lng": 111.034023,
@@ -7787,7 +7787,7 @@
   {
     "iata": "YUS",
     "name": "Yushu Batang Airport",
-    "city": "Yushu (Batang)",
+    "city": "Yushu",
     "country": "China",
     "lat": 32.836389,
     "lng": 97.036389,
@@ -7796,7 +7796,7 @@
   {
     "iata": "NZL",
     "name": "Zhalantun Genghis Khan Airport",
-    "city": "Zhalantun",
+    "city": "Zalantun",
     "country": "China",
     "lat": 47.865942,
     "lng": 122.768662,
@@ -7805,7 +7805,7 @@
   {
     "iata": "DYG",
     "name": "Zhangjiajie Hehua International Airport",
-    "city": "Zhangjiajie (Yongding)",
+    "city": "Zhangjiajie",
     "country": "China",
     "lat": 29.104749,
     "lng": 110.442786,
@@ -7823,7 +7823,7 @@
   {
     "iata": "YZY",
     "name": "Zhangye Ganzhou Airport",
-    "city": "Zhangye (Ganzhou)",
+    "city": "Zhangye",
     "country": "China",
     "lat": 38.801899,
     "lng": 100.675003,
@@ -7850,7 +7850,7 @@
   {
     "iata": "ZHY",
     "name": "Zhongwei Shapotou Airport",
-    "city": "Zhongwei (Shapotou)",
+    "city": "Zhongwei",
     "country": "China",
     "lat": 37.573125,
     "lng": 105.154454,
@@ -7868,7 +7868,7 @@
   {
     "iata": "ZUH",
     "name": "Zhuhai Jinwan Airport",
-    "city": "Zhuhai (Jinwan)",
+    "city": "Zhuhai",
     "country": "China",
     "lat": 22.006399,
     "lng": 113.375999,
@@ -7877,7 +7877,7 @@
   {
     "iata": "WMT",
     "name": "Zunyi Maotai Airport",
-    "city": "Zunyi",
+    "city": "Renhuai",
     "country": "China",
     "lat": 27.961837,
     "lng": 106.435416,
@@ -7895,7 +7895,7 @@
   {
     "iata": "XCH",
     "name": "Christmas Island International Airport",
-    "city": "Flying Fish Cove",
+    "city": "Christmas Island",
     "country": "Christmas Island",
     "lat": -10.450387,
     "lng": 105.6911,
@@ -7958,7 +7958,7 @@
   {
     "iata": "BOG",
     "name": "El Dorado International Airport",
-    "city": "Bogota",
+    "city": "Bogotá",
     "country": "Colombia",
     "lat": 4.70159,
     "lng": -74.1469,
@@ -7994,7 +7994,7 @@
   {
     "iata": "APO",
     "name": "Antonio Roldán Betancur Airport",
-    "city": "Carepa",
+    "city": "Apartadó",
     "country": "Colombia",
     "lat": 7.81196,
     "lng": -76.7164,
@@ -8012,7 +8012,7 @@
   {
     "iata": "PSO",
     "name": "Antonio Nariño Airport",
-    "city": "Chachagüí",
+    "city": "artificial turf",
     "country": "Colombia",
     "lat": 1.396722,
     "lng": -77.29093,
@@ -8183,7 +8183,7 @@
   {
     "iata": "PDA",
     "name": "Obando Cesar Gaviria Trujillo Airport",
-    "city": "Puerto Inírida",
+    "city": "Inírida",
     "country": "Colombia",
     "lat": 3.85353,
     "lng": -67.9062,
@@ -8219,7 +8219,7 @@
   {
     "iata": "SJE",
     "name": "Jorge E. Gonzalez Torres Airport",
-    "city": "San José Del Guaviare",
+    "city": "San José del Guaviare",
     "country": "Colombia",
     "lat": 2.57969,
     "lng": -72.6394,
@@ -8228,7 +8228,7 @@
   {
     "iata": "SVI",
     "name": "Eduardo Falla Solano Airport",
-    "city": "San Vicente Del Caguán",
+    "city": "San Vicente del Caguán",
     "country": "Colombia",
     "lat": 2.15217,
     "lng": -74.7663,
@@ -8354,7 +8354,7 @@
   {
     "iata": "NOB",
     "name": "Nosara Airport",
-    "city": "Nicoya",
+    "city": "Nosara",
     "country": "Costa Rica",
     "lat": 9.976490020750001,
     "lng": -85.65299987790002,
@@ -8363,7 +8363,7 @@
   {
     "iata": "PJM",
     "name": "Puerto Jimenez Airport",
-    "city": "Puerto Jimenez",
+    "city": "Puerto Jiménez",
     "country": "Costa Rica",
     "lat": 8.533329963684082,
     "lng": -83.30000305175781,
@@ -8381,7 +8381,7 @@
   {
     "iata": "SYQ",
     "name": "Tobías Bolaños International Airport",
-    "city": "San Jose",
+    "city": "San José",
     "country": "Costa Rica",
     "lat": 9.95705,
     "lng": -84.139801,
@@ -8390,7 +8390,7 @@
   {
     "iata": "SJO",
     "name": "Juan Santamaría International Airport",
-    "city": "San José (Alajuela)",
+    "city": "San José",
     "country": "Costa Rica",
     "lat": 9.99386,
     "lng": -84.208801,
@@ -8426,7 +8426,7 @@
   {
     "iata": "SPY",
     "name": "San Pedro Airport",
-    "city": "San Pedro",
+    "city": "San-Pédro",
     "country": "Côte d'Ivoire",
     "lat": 4.74672,
     "lng": -6.66082,
@@ -8444,7 +8444,7 @@
   {
     "iata": "BWK",
     "name": "Brač Airport",
-    "city": "Gornji Humac",
+    "city": "Brač",
     "country": "Croatia",
     "lat": 43.284454,
     "lng": 16.678362,
@@ -8453,7 +8453,7 @@
   {
     "iata": "OSI",
     "name": "Osijek Airport",
-    "city": "Osijek(Klisa)",
+    "city": "Osijek",
     "country": "Croatia",
     "lat": 45.462355,
     "lng": 18.811278,
@@ -8471,7 +8471,7 @@
   {
     "iata": "RJK",
     "name": "Rijeka Airport",
-    "city": "Rijeka(Omišalj)",
+    "city": "Rijeka",
     "country": "Croatia",
     "lat": 45.216376,
     "lng": 14.57085,
@@ -8489,7 +8489,7 @@
   {
     "iata": "ZAG",
     "name": "Zagreb Franjo Tuđman International Airport",
-    "city": "Velika Gorica",
+    "city": "Zagreb",
     "country": "Croatia",
     "lat": 45.742901,
     "lng": 16.0688,
@@ -8525,7 +8525,7 @@
   {
     "iata": "CMW",
     "name": "Ignacio Agramonte International Airport",
-    "city": "Camaguey",
+    "city": "Camagüey",
     "country": "Cuba",
     "lat": 21.419909,
     "lng": -77.848039,
@@ -8597,7 +8597,7 @@
   {
     "iata": "VRA",
     "name": "Juan Gualberto Gomez International Airport",
-    "city": "Matanzas",
+    "city": "Varadero",
     "country": "Cuba",
     "lat": 23.034401,
     "lng": -81.435303,
@@ -8624,7 +8624,7 @@
   {
     "iata": "SCU",
     "name": "Antonio Maceo International Airport",
-    "city": "Santiago",
+    "city": "Santiago de Cuba",
     "country": "Cuba",
     "lat": 19.97474,
     "lng": -75.835504,
@@ -8669,7 +8669,7 @@
   {
     "iata": "ECN",
     "name": "Ercan International Airport",
-    "city": "Tymbou (Kirklar)",
+    "city": "Northern Cyprus",
     "country": "Cyprus",
     "lat": 35.153064,
     "lng": 33.507352,
@@ -8705,7 +8705,7 @@
   {
     "iata": "OSR",
     "name": "Leoš Janáček Airport Ostrava",
-    "city": "Mošnov",
+    "city": "Ostrava",
     "country": "Czech Republic",
     "lat": 49.696301,
     "lng": 18.111099,
@@ -8867,7 +8867,7 @@
   {
     "iata": "MJM",
     "name": "Mbuji Mayi Airport",
-    "city": "Mbuji Mayi",
+    "city": "Mbuji-Mayi",
     "country": "Democratic Republic of the Congo",
     "lat": -6.121240139010001,
     "lng": 23.569000244099996,
@@ -8921,7 +8921,7 @@
   {
     "iata": "KRP",
     "name": "Midtjyllands Airport / Air Base Karup",
-    "city": "Karup",
+    "city": "Middle Jutland",
     "country": "Denmark",
     "lat": 56.297139,
     "lng": 9.104311,
@@ -8939,7 +8939,7 @@
   {
     "iata": "RNN",
     "name": "Bornholm Airport",
-    "city": "Rønne",
+    "city": "Bornholm",
     "country": "Denmark",
     "lat": 55.063301,
     "lng": 14.7596,
@@ -8948,7 +8948,7 @@
   {
     "iata": "RKE",
     "name": "Copenhagen Roskilde Airport",
-    "city": "Roskilde",
+    "city": "Copenhagen",
     "country": "Denmark",
     "lat": 55.585602,
     "lng": 12.1314,
@@ -8966,7 +8966,7 @@
   {
     "iata": "JIB",
     "name": "Djibouti-Ambouli Airport",
-    "city": "Djibouti City",
+    "city": "Djibouti",
     "country": "Djibouti",
     "lat": 11.5473,
     "lng": 43.1595,
@@ -8975,7 +8975,7 @@
   {
     "iata": "DCF",
     "name": "Canefield Airport",
-    "city": "Canefield",
+    "city": "Roseau",
     "country": "Dominica",
     "lat": 15.336693,
     "lng": -61.392108,
@@ -8984,7 +8984,7 @@
   {
     "iata": "DOM",
     "name": "Douglas-Charles Airport",
-    "city": "Marigot",
+    "city": "Roseau",
     "country": "Dominica",
     "lat": 15.546673,
     "lng": -61.301082,
@@ -8993,7 +8993,7 @@
   {
     "iata": "BRX",
     "name": "Maria Montez International Airport",
-    "city": "Barahona",
+    "city": "Santa Cruz de Barahona",
     "country": "Dominican Republic",
     "lat": 18.25149917602539,
     "lng": -71.12039947509766,
@@ -9002,7 +9002,7 @@
   {
     "iata": "JBQ",
     "name": "La Isabela International Airport",
-    "city": "La Isabela",
+    "city": "Santo Domingo",
     "country": "Dominican Republic",
     "lat": 18.572500228881836,
     "lng": -69.98560333251953,
@@ -9038,7 +9038,7 @@
   {
     "iata": "AZS",
     "name": "Samaná El Catey International Airport",
-    "city": "Samana",
+    "city": "Samaná",
     "country": "Dominican Republic",
     "lat": 19.269259,
     "lng": -69.737405,
@@ -9047,7 +9047,7 @@
   {
     "iata": "STI",
     "name": "Cibao International Airport",
-    "city": "Santiago",
+    "city": "Santiago de los Caballeros",
     "country": "Dominican Republic",
     "lat": 19.40406,
     "lng": -70.604431,
@@ -9092,7 +9092,7 @@
   {
     "iata": "GPS",
     "name": "Seymour Galapagos Ecological Airport",
-    "city": "Isla Baltra",
+    "city": "Baltra Island",
     "country": "Ecuador",
     "lat": -0.453758,
     "lng": -90.2659,
@@ -9137,7 +9137,7 @@
   {
     "iata": "SNC",
     "name": "General Ulpiano Paez International Airport",
-    "city": "Salinas/La Libertad",
+    "city": "Salinas",
     "country": "Ecuador",
     "lat": -2.210057,
     "lng": -80.985067,
@@ -9146,7 +9146,7 @@
   {
     "iata": "ETR",
     "name": "Santa Rosa - Artillery Colonel Victor Larrea International Airport",
-    "city": "Santa Rosa",
+    "city": "Machala",
     "country": "Ecuador",
     "lat": -3.441986,
     "lng": -79.996957,
@@ -9155,7 +9155,7 @@
   {
     "iata": "ESM",
     "name": "Carlos Concha Torres International Airport",
-    "city": "Tachina",
+    "city": "Esmeraldas",
     "country": "Ecuador",
     "lat": 0.978519,
     "lng": -79.626602,
@@ -9182,7 +9182,7 @@
   {
     "iata": "SPX",
     "name": "Sphinx International Airport",
-    "city": "Al Jiza",
+    "city": "Giza",
     "country": "Egypt",
     "lat": 30.108179,
     "lng": 30.895728,
@@ -9236,7 +9236,7 @@
   {
     "iata": "AAC",
     "name": "El Arish International Airport",
-    "city": "El Arish",
+    "city": "Arish",
     "country": "Egypt",
     "lat": 31.055324,
     "lng": 33.827964,
@@ -9281,7 +9281,7 @@
   {
     "iata": "CCE",
     "name": "Capital International Airport",
-    "city": "New Cairo",
+    "city": "The New Capital",
     "country": "Egypt",
     "lat": 30.06465,
     "lng": 31.839974,
@@ -9299,7 +9299,7 @@
   {
     "iata": "SSH",
     "name": "Sharm El Sheikh International Airport",
-    "city": "Sharm El Sheikh",
+    "city": "Sharm el-Sheikh",
     "country": "Egypt",
     "lat": 27.977272,
     "lng": 34.394717,
@@ -9308,7 +9308,7 @@
   {
     "iata": "HMB",
     "name": "Suhaj International Airport",
-    "city": "Suhaj",
+    "city": "Sohag",
     "country": "Egypt",
     "lat": 26.342515,
     "lng": 31.743017,
@@ -9335,7 +9335,7 @@
   {
     "iata": "SAL",
     "name": "El Salvador International Airport Saint Óscar Arnulfo Romero y Galdámez",
-    "city": "San Salvador (San Luis Talpa)",
+    "city": "El Salvador",
     "country": "El Salvador",
     "lat": 13.44447,
     "lng": -89.055784,
@@ -9353,7 +9353,7 @@
   {
     "iata": "OCS",
     "name": "Corisco International Airport",
-    "city": "Corisco Island",
+    "city": "Corisco",
     "country": "Equatorial Guinea",
     "lat": 0.910937,
     "lng": 9.33027,
@@ -9371,7 +9371,7 @@
   {
     "iata": "GEM",
     "name": "President Obiang Nguema International Airport",
-    "city": "Mengomeyén",
+    "city": "Mongomo",
     "country": "Equatorial Guinea",
     "lat": 1.676437,
     "lng": 11.024904,
@@ -9434,7 +9434,7 @@
   {
     "iata": "SHO",
     "name": "King Mswati III International Airport",
-    "city": "Mpaka",
+    "city": "Manzini",
     "country": "Eswatini",
     "lat": -26.358611,
     "lng": 31.716944,
@@ -9470,7 +9470,7 @@
   {
     "iata": "GDQ",
     "name": "Gondar Airport",
-    "city": "Azezo",
+    "city": "Gondar",
     "country": "Ethiopia",
     "lat": 12.5199,
     "lng": 37.433998,
@@ -9515,7 +9515,7 @@
   {
     "iata": "AWA",
     "name": "Hawassa International Airport",
-    "city": "Hawassa",
+    "city": "Hawaasa",
     "country": "Ethiopia",
     "lat": 7.100611,
     "lng": 38.396455,
@@ -9605,7 +9605,7 @@
   {
     "iata": "SUV",
     "name": "Nausori International Airport",
-    "city": "Nausori",
+    "city": "Suva",
     "country": "Fiji",
     "lat": -18.044226,
     "lng": 178.561486,
@@ -9614,7 +9614,7 @@
   {
     "iata": "ENF",
     "name": "Enontekio Airport",
-    "city": "Enontekio",
+    "city": "Enontekiö",
     "country": "Finland",
     "lat": 68.362602233887,
     "lng": 23.424299240112,
@@ -9623,7 +9623,7 @@
   {
     "iata": "HEL",
     "name": "Helsinki Vantaa Airport",
-    "city": "Helsinki (Vantaa)",
+    "city": "Helsinki",
     "country": "Finland",
     "lat": 60.318363,
     "lng": 24.963341,
@@ -9650,7 +9650,7 @@
   {
     "iata": "JYV",
     "name": "Jyväskylä Airport",
-    "city": "Jyväskylän Maalaiskunta",
+    "city": "Jyväskylä",
     "country": "Finland",
     "lat": 62.399502,
     "lng": 25.678301,
@@ -9668,7 +9668,7 @@
   {
     "iata": "KEM",
     "name": "Kemi-Tornio Airport",
-    "city": "Kemi / Tornio",
+    "city": "Kemi",
     "country": "Finland",
     "lat": 65.778701782227,
     "lng": 24.582099914551,
@@ -9686,7 +9686,7 @@
   {
     "iata": "KOK",
     "name": "Kokkola-Pietarsaari Airport",
-    "city": "Kokkola / Kruunupyy",
+    "city": "Kokkola",
     "country": "Finland",
     "lat": 63.721199,
     "lng": 23.143101,
@@ -9695,7 +9695,7 @@
   {
     "iata": "KUO",
     "name": "Kuopio Airport",
-    "city": "Kuopio / Siilinjärvi",
+    "city": "Kuopio",
     "country": "Finland",
     "lat": 63.007099,
     "lng": 27.7978,
@@ -9731,7 +9731,7 @@
   {
     "iata": "OUL",
     "name": "Oulu Airport",
-    "city": "Oulu / Oulunsalo",
+    "city": "Oulu",
     "country": "Finland",
     "lat": 64.930099,
     "lng": 25.354601,
@@ -9767,7 +9767,7 @@
   {
     "iata": "TMP",
     "name": "Tampere-Pirkkala Airport",
-    "city": "Tampere / Pirkkala",
+    "city": "Tampere",
     "country": "Finland",
     "lat": 61.414101,
     "lng": 23.604401,
@@ -9821,7 +9821,7 @@
   {
     "iata": "BSL",
     "name": "EuroAirport Basel–Mulhouse–Freiburg",
-    "city": "Bâle / Mulhouse",
+    "city": "Basel",
     "country": "France",
     "lat": 47.60068,
     "lng": 7.521117,
@@ -9857,7 +9857,7 @@
   {
     "iata": "BVE",
     "name": "Brive Souillac airport",
-    "city": "Brive",
+    "city": "Brive-la-Gaillarde",
     "country": "France",
     "lat": 45.039722,
     "lng": 1.485556,
@@ -9893,7 +9893,7 @@
   {
     "iata": "XCR",
     "name": "Chalons Vatry airport",
-    "city": "Chalons en Champagne",
+    "city": "Châlons-en-Champagne",
     "country": "France",
     "lat": 48.77333,
     "lng": 4.20611,
@@ -9938,7 +9938,7 @@
   {
     "iata": "ETZ",
     "name": "Metz-Nancy-Lorraine Airport",
-    "city": "Goin",
+    "city": "Metz",
     "country": "France",
     "lat": 48.982101,
     "lng": 6.25132,
@@ -9965,7 +9965,7 @@
   {
     "iata": "LIG",
     "name": "Limoges Airport",
-    "city": "Limoges/Bellegarde",
+    "city": "Limoges",
     "country": "France",
     "lat": 45.862801,
     "lng": 1.17944,
@@ -9974,7 +9974,7 @@
   {
     "iata": "MPL",
     "name": "Montpellier-Méditerranée Airport",
-    "city": "Montpellier/Méditerranée",
+    "city": "Montpellier",
     "country": "France",
     "lat": 43.576199,
     "lng": 3.96301,
@@ -9983,7 +9983,7 @@
   {
     "iata": "FNI",
     "name": "Nîmes-Arles-Camargue Airport",
-    "city": "Nîmes/Garons",
+    "city": "Nîmes",
     "country": "France",
     "lat": 43.757401,
     "lng": 4.41635,
@@ -9992,7 +9992,7 @@
   {
     "iata": "PUF",
     "name": "Pau Pyrénées Airport",
-    "city": "Pau/Pyrénées (Uzein)",
+    "city": "Pau",
     "country": "France",
     "lat": 43.380001,
     "lng": -0.418611,
@@ -10001,7 +10001,7 @@
   {
     "iata": "PIS",
     "name": "Poitiers-Biard Airport",
-    "city": "Poitiers/Biard",
+    "city": "Poitiers",
     "country": "France",
     "lat": 46.5877,
     "lng": 0.306666,
@@ -10010,7 +10010,7 @@
   {
     "iata": "RDZ",
     "name": "Rodez–Aveyron Airport",
-    "city": "Rodez/Marcillac",
+    "city": "Rodez",
     "country": "France",
     "lat": 44.407902,
     "lng": 2.48267,
@@ -10028,7 +10028,7 @@
   {
     "iata": "TUF",
     "name": "Tours Val de Loire Airport",
-    "city": "Tours, Indre-et-Loire",
+    "city": "Tours",
     "country": "France",
     "lat": 47.432201,
     "lng": 0.727606,
@@ -10046,7 +10046,7 @@
   {
     "iata": "CAY",
     "name": "Cayenne – Félix Eboué Airport",
-    "city": "Matoury",
+    "city": "Cayenne",
     "country": "French Guiana",
     "lat": 4.819964,
     "lng": -52.361326,
@@ -10067,7 +10067,8 @@
     "country": "French Polynesia",
     "lat": -16.054697,
     "lng": -145.657934,
-    "timezone": "Pacific/Tahiti"
+    "timezone": "Pacific/Tahiti",
+    "city": "Fakarava"
   },
   {
     "iata": "GMR",
@@ -10075,7 +10076,8 @@
     "country": "French Polynesia",
     "lat": -23.079901,
     "lng": -134.889999,
-    "timezone": "Pacific/Gambier"
+    "timezone": "Pacific/Gambier",
+    "city": "Gambier Islands"
   },
   {
     "iata": "TKP",
@@ -10083,7 +10085,8 @@
     "country": "French Polynesia",
     "lat": -14.7095,
     "lng": -145.246002,
-    "timezone": "Pacific/Tahiti"
+    "timezone": "Pacific/Tahiti",
+    "city": "Takapoto"
   },
   {
     "iata": "TUB",
@@ -10091,7 +10094,8 @@
     "country": "French Polynesia",
     "lat": -23.3654,
     "lng": -149.524002,
-    "timezone": "Pacific/Tahiti"
+    "timezone": "Pacific/Tahiti",
+    "city": "Tubuai"
   },
   {
     "iata": "XMH",
@@ -10099,12 +10103,13 @@
     "country": "French Polynesia",
     "lat": -14.43536,
     "lng": -146.068433,
-    "timezone": "Pacific/Tahiti"
+    "timezone": "Pacific/Tahiti",
+    "city": "Manihi"
   },
   {
     "iata": "AHE",
     "name": "Ahe Airport",
-    "city": "Ahe Atoll",
+    "city": "Ahe",
     "country": "French Polynesia",
     "lat": -14.4281,
     "lng": -146.257004,
@@ -10122,7 +10127,7 @@
   {
     "iata": "RGI",
     "name": "Rangiroa Airport",
-    "city": "Avatoru",
+    "city": "Rangiroa",
     "country": "French Polynesia",
     "lat": -14.9543,
     "lng": -147.660995,
@@ -10140,7 +10145,7 @@
   {
     "iata": "HUH",
     "name": "Huahine-Fare Airport",
-    "city": "Fare",
+    "city": "Huahine",
     "country": "French Polynesia",
     "lat": -16.687084,
     "lng": -151.021593,
@@ -10149,7 +10154,7 @@
   {
     "iata": "AUQ",
     "name": "Hiva Oa-Atuona Airport",
-    "city": "Hiva Oa Island",
+    "city": "Atuona",
     "country": "French Polynesia",
     "lat": -9.765939,
     "lng": -139.009715,
@@ -10176,7 +10181,7 @@
   {
     "iata": "RUR",
     "name": "Rurutu Airport",
-    "city": "Moerai",
+    "city": "Rurutu",
     "country": "French Polynesia",
     "lat": -22.433593,
     "lng": -151.36073,
@@ -10185,7 +10190,7 @@
   {
     "iata": "MOZ",
     "name": "Moorea Temae Airport",
-    "city": "Moorea-Maiao",
+    "city": "Moorea",
     "country": "French Polynesia",
     "lat": -17.48979,
     "lng": -149.761777,
@@ -10194,7 +10199,7 @@
   {
     "iata": "BOB",
     "name": "Bora Bora Airport",
-    "city": "Motu Mute",
+    "city": "Bora Bora",
     "country": "French Polynesia",
     "lat": -16.444401,
     "lng": -151.751007,
@@ -10203,7 +10208,7 @@
   {
     "iata": "NHV",
     "name": "Nuku Hiva Airport",
-    "city": "Nuku Hiva",
+    "city": "Taiohae",
     "country": "French Polynesia",
     "lat": -8.7956,
     "lng": -140.229004,
@@ -10212,7 +10217,7 @@
   {
     "iata": "HOI",
     "name": "Hao Airport",
-    "city": "Otepa",
+    "city": "Hao",
     "country": "French Polynesia",
     "lat": -18.0748,
     "lng": -140.945999,
@@ -10221,7 +10226,7 @@
   {
     "iata": "MVT",
     "name": "Mataiva Airport",
-    "city": "Pahua",
+    "city": "Mataiva",
     "country": "French Polynesia",
     "lat": -14.872721,
     "lng": -148.713997,
@@ -10239,7 +10244,7 @@
   {
     "iata": "KKR",
     "name": "Kaukura Airport",
-    "city": "Raitahiti",
+    "city": "Kaukura",
     "country": "French Polynesia",
     "lat": -15.6633,
     "lng": -146.884995,
@@ -10248,7 +10253,7 @@
   {
     "iata": "AXR",
     "name": "Arutua Airport",
-    "city": "Rautini",
+    "city": "Arutua",
     "country": "French Polynesia",
     "lat": -15.2483,
     "lng": -146.617004,
@@ -10266,7 +10271,7 @@
   {
     "iata": "TIH",
     "name": "Tikehau Airport",
-    "city": "Tuherahera",
+    "city": "Tikehau",
     "country": "French Polynesia",
     "lat": -15.1196,
     "lng": -148.231003,
@@ -10275,7 +10280,7 @@
   {
     "iata": "RFP",
     "name": "Raiatea Airport",
-    "city": "Uturoa",
+    "city": "Raiatea",
     "country": "French Polynesia",
     "lat": -16.7229,
     "lng": -151.466003,
@@ -10320,7 +10325,7 @@
   {
     "iata": "POG",
     "name": "Port Gentil International Airport",
-    "city": "Port Gentil",
+    "city": "Port-Gentil",
     "country": "Gabon",
     "lat": -0.711739,
     "lng": 8.75438,
@@ -10329,7 +10334,7 @@
   {
     "iata": "BJL",
     "name": "Banjul International Airport",
-    "city": "Banjul (Yundum)",
+    "city": "Banjul",
     "country": "Gambia",
     "lat": 13.338,
     "lng": -16.652201,
@@ -10347,7 +10352,7 @@
   {
     "iata": "KUT",
     "name": "David the Builder Kutaisi International Airport",
-    "city": "Kopitnari",
+    "city": "Kutaisi",
     "country": "Georgia",
     "lat": 42.177448,
     "lng": 42.485353,
@@ -10356,7 +10361,7 @@
   {
     "iata": "SUI",
     "name": "Vladislav Ardzinba Sukhum International Airport",
-    "city": "Sukhumi",
+    "city": "Sokhumi",
     "country": "Georgia",
     "lat": 42.8582,
     "lng": 41.128101,
@@ -10392,7 +10397,7 @@
   {
     "iata": "PAD",
     "name": "Paderborn Lippstadt Airport",
-    "city": "Büren",
+    "city": "Paderborn",
     "country": "Germany",
     "lat": 51.612527,
     "lng": 8.617459,
@@ -10401,7 +10406,7 @@
   {
     "iata": "KSF",
     "name": "Kassel Airport",
-    "city": "Calden",
+    "city": "Kassel",
     "country": "Germany",
     "lat": 51.418395,
     "lng": 9.391638,
@@ -10446,7 +10451,7 @@
   {
     "iata": "HHN",
     "name": "Frankfurt-Hahn Airport",
-    "city": "Frankfurt am Main (Lautzenhausen)",
+    "city": "Rhineland-Palatinate",
     "country": "Germany",
     "lat": 49.946353,
     "lng": 7.261734,
@@ -10464,7 +10469,7 @@
   {
     "iata": "FMO",
     "name": "Münster Osnabrück Airport",
-    "city": "Greven",
+    "city": "Münster",
     "country": "Germany",
     "lat": 52.133816,
     "lng": 7.688482,
@@ -10482,7 +10487,7 @@
   {
     "iata": "HAJ",
     "name": "Hannover Airport",
-    "city": "Hannover",
+    "city": "Hanover",
     "country": "Germany",
     "lat": 52.461102,
     "lng": 9.68508,
@@ -10491,7 +10496,7 @@
   {
     "iata": "CGN",
     "name": "Cologne Bonn Airport",
-    "city": "Köln (Cologne)",
+    "city": "Cologne",
     "country": "Germany",
     "lat": 50.865898,
     "lng": 7.14274,
@@ -10500,7 +10505,7 @@
   {
     "iata": "RLG",
     "name": "Rostock-Laage Airport",
-    "city": "Laage",
+    "city": "Rostock",
     "country": "Germany",
     "lat": 53.918201,
     "lng": 12.2783,
@@ -10554,7 +10559,7 @@
   {
     "iata": "FKB",
     "name": "Karlsruhe Baden-Baden Airport",
-    "city": "Rheinmünster",
+    "city": "Karlsruhe",
     "country": "Germany",
     "lat": 48.7794,
     "lng": 8.0805,
@@ -10572,7 +10577,7 @@
   {
     "iata": "LEJ",
     "name": "Leipzig/Halle Airport",
-    "city": "Schkeuditz",
+    "city": "Leipzig",
     "country": "Germany",
     "lat": 51.420657,
     "lng": 12.232705,
@@ -10599,7 +10604,7 @@
   {
     "iata": "NRN",
     "name": "Weeze (Niederrhein) Airport",
-    "city": "Weeze",
+    "city": "Kleve",
     "country": "Germany",
     "lat": 51.601362,
     "lng": 6.141228,
@@ -10608,7 +10613,7 @@
   {
     "iata": "FCN",
     "name": "Sea-Airport Cuxhaven/Nordholz / Nordholz Naval Airbase",
-    "city": "Wurster Nordseeküste",
+    "city": "Cuxhaven",
     "country": "Germany",
     "lat": 53.767689,
     "lng": 8.659201,
@@ -10617,7 +10622,7 @@
   {
     "iata": "HDF",
     "name": "Heringsdorf Airport",
-    "city": "Zirchow",
+    "city": "Heringsdorf",
     "country": "Germany",
     "lat": 53.8787,
     "lng": 14.1523,
@@ -10680,7 +10685,7 @@
   {
     "iata": "JKH",
     "name": "Chios Island National Airport",
-    "city": "Chios Island",
+    "city": "Chios",
     "country": "Greece",
     "lat": 38.34320068359375,
     "lng": 26.140600204467773,
@@ -10689,7 +10694,7 @@
   {
     "iata": "JSH",
     "name": "Sitia Airport",
-    "city": "Crete Island",
+    "city": "Sitia",
     "country": "Greece",
     "lat": 35.21609878540039,
     "lng": 26.101299285888672,
@@ -10725,7 +10730,7 @@
   {
     "iata": "AOK",
     "name": "Karpathos Airport",
-    "city": "Karpathos Island",
+    "city": "Karpathos Municipality",
     "country": "Greece",
     "lat": 35.421398,
     "lng": 27.146,
@@ -10743,7 +10748,7 @@
   {
     "iata": "EFL",
     "name": "Kefalonia International Airport \"Anna Pollatou\"",
-    "city": "Kefallinia Island",
+    "city": "Cephalonia",
     "country": "Greece",
     "lat": 38.120098,
     "lng": 20.5005,
@@ -10752,7 +10757,7 @@
   {
     "iata": "CFU",
     "name": "Corfu Ioannis Kapodistrias International Airport",
-    "city": "Kerkyra (Corfu)",
+    "city": "Corfu",
     "country": "Greece",
     "lat": 39.60145,
     "lng": 19.912179,
@@ -10761,7 +10766,7 @@
   {
     "iata": "KGS",
     "name": "Kos International Airport \"Ippokratis\"",
-    "city": "Kos Island",
+    "city": "Kos",
     "country": "Greece",
     "lat": 36.794523,
     "lng": 27.09115,
@@ -10797,7 +10802,7 @@
   {
     "iata": "VOL",
     "name": "Nea Anchialos National Airport",
-    "city": "Nea Anchialos",
+    "city": "Volos",
     "country": "Greece",
     "lat": 39.219601,
     "lng": 22.7943,
@@ -10833,7 +10838,7 @@
   {
     "iata": "SMI",
     "name": "Samos Airport",
-    "city": "Samos Island",
+    "city": "Samos",
     "country": "Greece",
     "lat": 37.689999,
     "lng": 26.911699,
@@ -10842,7 +10847,7 @@
   {
     "iata": "JTR",
     "name": "Santorini International Airport",
-    "city": "Santorini Island",
+    "city": "Santorini",
     "country": "Greece",
     "lat": 36.400045,
     "lng": 25.478638,
@@ -10860,7 +10865,7 @@
   {
     "iata": "CHQ",
     "name": "Chania International Airport",
-    "city": "Souda",
+    "city": "Chania",
     "country": "Greece",
     "lat": 35.531207,
     "lng": 24.150673,
@@ -10869,7 +10874,7 @@
   {
     "iata": "ATH",
     "name": "Athens Eleftherios Venizelos International Airport",
-    "city": "Spata-Artemida",
+    "city": "Athens",
     "country": "Greece",
     "lat": 37.936401,
     "lng": 23.9445,
@@ -10932,7 +10937,7 @@
   {
     "iata": "CNP",
     "name": "Neerlerit Inaat Airport",
-    "city": "Neerlerit Inaat",
+    "city": "Ittoqqortoormiit",
     "country": "Greenland",
     "lat": 70.743103,
     "lng": -22.650499,
@@ -10977,7 +10982,7 @@
   {
     "iata": "GND",
     "name": "Maurice Bishop International Airport",
-    "city": "Saint George's",
+    "city": "St. George's",
     "country": "Grenada",
     "lat": 12.003996,
     "lng": -61.785302,
@@ -11040,7 +11045,7 @@
   {
     "iata": "FRS",
     "name": "Mundo Maya International Airport",
-    "city": "San Benito",
+    "city": "Petén Department",
     "country": "Guatemala",
     "lat": 16.913707,
     "lng": -89.866143,
@@ -11058,7 +11063,7 @@
   {
     "iata": "GCI",
     "name": "Guernsey Airport",
-    "city": "Saint Peter Port",
+    "city": "Guernsey",
     "country": "Guernsey",
     "lat": 49.435001,
     "lng": -2.60197,
@@ -11094,7 +11099,7 @@
   {
     "iata": "KAI",
     "name": "Kaieteur Airport",
-    "city": "Kaieteur Falls",
+    "city": "Kaieteur National Park",
     "country": "Guyana",
     "lat": 5.177349,
     "lng": -59.48898,
@@ -11112,7 +11117,7 @@
   {
     "iata": "OGL",
     "name": "Eugene F. Correia International Airport",
-    "city": "Ogle",
+    "city": "Georgetown",
     "country": "Guyana",
     "lat": 6.805881,
     "lng": -58.107657,
@@ -11121,7 +11126,7 @@
   {
     "iata": "CAP",
     "name": "Cap Haitien International Airport",
-    "city": "Cap Haitien",
+    "city": "Cap-Haïtien",
     "country": "Haiti",
     "lat": 19.725547,
     "lng": -72.20071,
@@ -11130,7 +11135,7 @@
   {
     "iata": "JEE",
     "name": "Jérémie Airport",
-    "city": "Carrefour Sanon",
+    "city": "Jérémie",
     "country": "Haiti",
     "lat": 18.663099,
     "lng": -74.170303,
@@ -11157,7 +11162,7 @@
   {
     "iata": "RTB",
     "name": "Juan Manuel Gálvez International Airport",
-    "city": "Coxen Hole",
+    "city": "Roatán",
     "country": "Honduras",
     "lat": 16.316799,
     "lng": -86.523003,
@@ -11265,7 +11270,7 @@
   {
     "iata": "GRY",
     "name": "Grímsey Airport",
-    "city": "Grímsey/Sandvík",
+    "city": "Grímsey",
     "country": "Iceland",
     "lat": 66.5458,
     "lng": -18.0173,
@@ -11292,7 +11297,7 @@
   {
     "iata": "KEF",
     "name": "Keflavik International Airport",
-    "city": "Reykjavík",
+    "city": "Keflavík",
     "country": "Iceland",
     "lat": 63.985001,
     "lng": -22.6056,
@@ -11328,7 +11333,7 @@
   {
     "iata": "AGX",
     "name": "Agatti Airport",
-    "city": "Agatti",
+    "city": "Lakshadweep",
     "country": "India",
     "lat": 10.8237,
     "lng": 72.176003,
@@ -11355,7 +11360,7 @@
   {
     "iata": "AJL",
     "name": "Lengpui Airport",
-    "city": "Aizawl (Lengpui)",
+    "city": "Aizawl",
     "country": "India",
     "lat": 23.840599,
     "lng": 92.619698,
@@ -11364,7 +11369,7 @@
   {
     "iata": "KQH",
     "name": "Kishangarh Airport Ajmer",
-    "city": "Ajmer (Kishangarh)",
+    "city": "Ajmer",
     "country": "India",
     "lat": 26.591007,
     "lng": 74.812956,
@@ -11373,7 +11378,7 @@
   {
     "iata": "IXD",
     "name": "Prayagraj Airport",
-    "city": "Allahabad",
+    "city": "Prayagraj district",
     "country": "India",
     "lat": 25.4401,
     "lng": 81.733902,
@@ -11490,7 +11495,7 @@
   {
     "iata": "KUU",
     "name": "Kullu Manali Airport",
-    "city": "Bhuntar",
+    "city": "Kullu",
     "country": "India",
     "lat": 31.876699,
     "lng": 77.154404,
@@ -11508,7 +11513,7 @@
   {
     "iata": "CCJ",
     "name": "Calicut International Airport",
-    "city": "Calicut",
+    "city": "Kozhikode",
     "country": "India",
     "lat": 11.135996,
     "lng": 75.955152,
@@ -11526,7 +11531,7 @@
   {
     "iata": "MAA",
     "name": "Chennai International Airport",
-    "city": "Chennai",
+    "city": "Chennai metropolitan area",
     "country": "India",
     "lat": 12.990005,
     "lng": 80.169296,
@@ -11535,7 +11540,7 @@
   {
     "iata": "SDW",
     "name": "Sindhudurg Airport",
-    "city": "Chipi",
+    "city": "Sindhudurg Fort",
     "country": "India",
     "lat": 16.002552,
     "lng": 73.529846,
@@ -11562,7 +11567,7 @@
   {
     "iata": "DED",
     "name": "Dehradun Jolly Grant Airport",
-    "city": "Dehradun (Jauligrant)",
+    "city": "Dehradun",
     "country": "India",
     "lat": 30.189243,
     "lng": 78.176651,
@@ -11598,7 +11603,7 @@
   {
     "iata": "AYJ",
     "name": "Maharshi Valmiki International Airport",
-    "city": "Faizabad",
+    "city": "Ayodhya",
     "country": "India",
     "lat": 26.747736,
     "lng": 82.163664,
@@ -11607,7 +11612,7 @@
   {
     "iata": "DXN",
     "name": "Noida International Airport",
-    "city": "Gautam Buddha Nagar",
+    "city": "Delhi",
     "country": "India",
     "lat": 28.179868,
     "lng": 77.611843,
@@ -11679,7 +11684,7 @@
   {
     "iata": "HGI",
     "name": "Itanagar Donyi Polo Hollongi Airport",
-    "city": "Hollongi",
+    "city": "Itanagar",
     "country": "India",
     "lat": 26.96683,
     "lng": 93.638792,
@@ -11796,7 +11801,7 @@
   {
     "iata": "SAG",
     "name": "Shirdi International Airport",
-    "city": "Kakadi",
+    "city": "Shirdi",
     "country": "India",
     "lat": 19.689211,
     "lng": 74.373655,
@@ -11823,7 +11828,7 @@
   {
     "iata": "CNN",
     "name": "Kannur International Airport",
-    "city": "Kannur",
+    "city": "Kannur district",
     "country": "India",
     "lat": 11.916343,
     "lng": 75.544979,
@@ -11841,7 +11846,7 @@
   {
     "iata": "IXK",
     "name": "Keshod Airport",
-    "city": "Keshod",
+    "city": "Junagadh",
     "country": "India",
     "lat": 21.317101,
     "lng": 70.270401,
@@ -11904,7 +11909,7 @@
   {
     "iata": "IXI",
     "name": "Lilabari North Lakhimpur Airport",
-    "city": "Lilabari",
+    "city": "North Lakhimpur",
     "country": "India",
     "lat": 27.295682,
     "lng": 94.097266,
@@ -11922,7 +11927,7 @@
   {
     "iata": "RJA",
     "name": "Rajahmundry Airport",
-    "city": "Madhurapudi",
+    "city": "Rajahmundry",
     "country": "India",
     "lat": 17.105799,
     "lng": 81.813204,
@@ -12030,7 +12035,7 @@
   {
     "iata": "KJB",
     "name": "Kurnool Airport",
-    "city": "Orvakal",
+    "city": "Kurnool",
     "country": "India",
     "lat": 15.716288,
     "lng": 78.16923,
@@ -12075,7 +12080,7 @@
   {
     "iata": "IXZ",
     "name": "Veer Savarkar International Airport / INS Utkrosh",
-    "city": "Port Blair",
+    "city": "Srivijayapuram",
     "country": "India",
     "lat": 11.640194,
     "lng": 92.72902,
@@ -12084,7 +12089,7 @@
   {
     "iata": "PNY",
     "name": "Pondicherry Airport",
-    "city": "Puducherry (Pondicherry)",
+    "city": "Pondicherry",
     "country": "India",
     "lat": 11.968,
     "lng": 79.812,
@@ -12111,7 +12116,7 @@
   {
     "iata": "HSR",
     "name": "Rajkot International Airport",
-    "city": "Rajkot",
+    "city": "Saurashtra",
     "country": "India",
     "lat": 22.378824,
     "lng": 71.039391,
@@ -12246,7 +12251,7 @@
   {
     "iata": "GOI",
     "name": "Goa Dabolim International Airport",
-    "city": "Vasco da Gama",
+    "city": "Goa",
     "country": "India",
     "lat": 15.380062,
     "lng": 73.833328,
@@ -12300,7 +12305,7 @@
   {
     "iata": "TKG",
     "name": "Radin Inten II International Airport",
-    "city": "Bandar Lampung",
+    "city": "Lampung",
     "country": "Indonesia",
     "lat": -5.246803,
     "lng": 105.182531,
@@ -12345,7 +12350,7 @@
   {
     "iata": "KNO",
     "name": "Kualanamu International Airport",
-    "city": "Beringin",
+    "city": "Medan",
     "country": "Indonesia",
     "lat": 3.637847,
     "lng": 98.870566,
@@ -12453,7 +12458,7 @@
   {
     "iata": "KJT",
     "name": "Kertajati International Airport",
-    "city": "Kertajati",
+    "city": "West Java",
     "country": "Indonesia",
     "lat": -6.647384,
     "lng": 108.165561,
@@ -12498,7 +12503,7 @@
   {
     "iata": "DPS",
     "name": "Denpasar I Gusti Ngurah Rai International Airport",
-    "city": "Kuta, Badung",
+    "city": "Denpasar",
     "country": "Indonesia",
     "lat": -8.748409,
     "lng": 115.167123,
@@ -12507,7 +12512,7 @@
   {
     "iata": "LSR",
     "name": "Alas Leuser Airport",
-    "city": "Kutacane",
+    "city": "Southeast Aceh",
     "country": "Indonesia",
     "lat": 3.391456,
     "lng": 97.863726,
@@ -12561,7 +12566,7 @@
   {
     "iata": "LOP",
     "name": "Lombok International Airport",
-    "city": "Mataram (Pujut, Lombok Tengah)",
+    "city": "Mataram",
     "country": "Indonesia",
     "lat": -8.759962,
     "lng": 116.278169,
@@ -12606,7 +12611,7 @@
   {
     "iata": "PDG",
     "name": "Minangkabau International Airport",
-    "city": "Padang (Katapiang)",
+    "city": "Padang",
     "country": "Indonesia",
     "lat": -0.785964,
     "lng": 100.280384,
@@ -12615,7 +12620,7 @@
   {
     "iata": "PKY",
     "name": "Tjilik Riwut Airport",
-    "city": "Palangkaraya",
+    "city": "Palangka Raya",
     "country": "Indonesia",
     "lat": -2.227146,
     "lng": 113.943388,
@@ -12705,7 +12710,7 @@
   {
     "iata": "DJJ",
     "name": "Dortheys Hiyo Eluay International Airport",
-    "city": "Sentani",
+    "city": "Jayapura",
     "country": "Indonesia",
     "lat": -2.579627,
     "lng": 140.519857,
@@ -12714,7 +12719,7 @@
   {
     "iata": "FLZ",
     "name": "Dr. Ferdinand Lumban Tobing Airport",
-    "city": "Sibolga (Pinangsori)",
+    "city": "Sibolga",
     "country": "Indonesia",
     "lat": 1.557127,
     "lng": 98.887145,
@@ -12795,7 +12800,7 @@
   {
     "iata": "TNJ",
     "name": "Raja Haji Fisabilillah International Airport",
-    "city": "Tanjung Pinang-Bintan Island",
+    "city": "Tanjungpinang",
     "country": "Indonesia",
     "lat": 0.92397,
     "lng": 104.53341,
@@ -12804,7 +12809,7 @@
   {
     "iata": "BEJ",
     "name": "Kalimarau Airport",
-    "city": "Tanjung Redeb - Borneo Island",
+    "city": "Tanjung Redeb",
     "country": "Indonesia",
     "lat": 2.14776,
     "lng": 117.430705,
@@ -12831,7 +12836,7 @@
   {
     "iata": "TTE",
     "name": "Sultan Babullah Airport",
-    "city": "Ternate",
+    "city": "Ternate Island",
     "country": "Indonesia",
     "lat": 0.831012,
     "lng": 127.381611,
@@ -12993,7 +12998,7 @@
   {
     "iata": "GCH",
     "name": "Gachsaran Airport",
-    "city": "Gachsaran",
+    "city": "Dogonbadan",
     "country": "Iran",
     "lat": 30.333869,
     "lng": 50.833796,
@@ -13056,7 +13061,7 @@
   {
     "iata": "KHK",
     "name": "Khark Airport",
-    "city": "Khark",
+    "city": "Kharg",
     "country": "Iran",
     "lat": 29.260503,
     "lng": 50.322193,
@@ -13065,7 +13070,7 @@
   {
     "iata": "PGU",
     "name": "Persian Gulf International Airport",
-    "city": "Khiyaroo",
+    "city": "Asaluyeh",
     "country": "Iran",
     "lat": 27.379601,
     "lng": 52.737701,
@@ -13074,7 +13079,7 @@
   {
     "iata": "KHD",
     "name": "Khoram Abad Airport",
-    "city": "Khoram Abad",
+    "city": "Khorramabad",
     "country": "Iran",
     "lat": 33.43539810180664,
     "lng": 48.282901763916016,
@@ -13092,7 +13097,7 @@
   {
     "iata": "ZBR",
     "name": "Chabahar Konarak International Airport",
-    "city": "Konarak",
+    "city": "Chabahar",
     "country": "Iran",
     "lat": 25.44319,
     "lng": 60.382167,
@@ -13146,7 +13151,7 @@
   {
     "iata": "GSM",
     "name": "Qeshm International Airport",
-    "city": "Qeshm(Dayrestan)",
+    "city": "Qeshm Island",
     "country": "Iran",
     "lat": 26.754639,
     "lng": 55.902353,
@@ -13272,7 +13277,7 @@
   {
     "iata": "EBL",
     "name": "Erbil International Airport",
-    "city": "Arbil",
+    "city": "Erbil",
     "country": "Iraq",
     "lat": 36.236047,
     "lng": 43.946615,
@@ -13281,7 +13286,7 @@
   {
     "iata": "BGW",
     "name": "Baghdad International Airport / New Al Muthana Air Base",
-    "city": "Baghdad",
+    "city": "Mansour",
     "country": "Iraq",
     "lat": 33.262501,
     "lng": 44.2346,
@@ -13326,7 +13331,7 @@
   {
     "iata": "NOC",
     "name": "Ireland West Airport Knock",
-    "city": "Charlestown",
+    "city": "clock",
     "country": "Ireland",
     "lat": 53.910439,
     "lng": -8.817002,
@@ -13344,7 +13349,7 @@
   {
     "iata": "CFN",
     "name": "Donegal Airport",
-    "city": "Donegal",
+    "city": "County Donegal",
     "country": "Ireland",
     "lat": 55.0442008972168,
     "lng": -8.340999603271484,
@@ -13362,7 +13367,7 @@
   {
     "iata": "KIR",
     "name": "Kerry Airport",
-    "city": "Farranfore",
+    "city": "Tralee",
     "country": "Ireland",
     "lat": 52.180901,
     "lng": -9.52378,
@@ -13371,7 +13376,7 @@
   {
     "iata": "SNN",
     "name": "Shannon Airport",
-    "city": "Shannon",
+    "city": "Limerick",
     "country": "Ireland",
     "lat": 52.702,
     "lng": -8.92482,
@@ -13380,7 +13385,7 @@
   {
     "iata": "IOM",
     "name": "Isle of Man Airport",
-    "city": "Castletown, Rushen",
+    "city": "Isle of Man",
     "country": "Isle of Man",
     "lat": 54.083081,
     "lng": -4.623871,
@@ -13443,7 +13448,7 @@
   {
     "iata": "BZO",
     "name": "Bolzano Airport",
-    "city": "Bolzano (BZ)",
+    "city": "Bolzano",
     "country": "Italy",
     "lat": 46.459245,
     "lng": 11.326125,
@@ -13470,7 +13475,7 @@
   {
     "iata": "EBA",
     "name": "Marina di Campo Airport",
-    "city": "Campo nell'Elba (LI)",
+    "city": "Campo nell'Elba",
     "country": "Italy",
     "lat": 42.760871,
     "lng": 10.239811,
@@ -13479,7 +13484,7 @@
   {
     "iata": "VRN",
     "name": "Verona Villafranca Valerio Catullo Airport",
-    "city": "Caselle (VR)",
+    "city": "Verona",
     "country": "Italy",
     "lat": 45.394955,
     "lng": 10.887303,
@@ -13488,7 +13493,7 @@
   {
     "iata": "TRN",
     "name": "Turin Airport",
-    "city": "Caselle Torinese (TO)",
+    "city": "Turin",
     "country": "Italy",
     "lat": 45.200802,
     "lng": 7.64963,
@@ -13515,7 +13520,7 @@
   {
     "iata": "AOI",
     "name": "Marche Airport",
-    "city": "Falconara Marittima (AN)",
+    "city": "Ancona",
     "country": "Italy",
     "lat": 43.616299,
     "lng": 13.3623,
@@ -13524,7 +13529,7 @@
   {
     "iata": "MXP",
     "name": "Milan Malpensa International Airport",
-    "city": "Ferno (VA)",
+    "city": "Milan",
     "country": "Italy",
     "lat": 45.6306,
     "lng": 8.72811,
@@ -13533,7 +13538,7 @@
   {
     "iata": "FLR",
     "name": "Florence Airport, Peretola",
-    "city": "Firenze (FI)",
+    "city": "Florence",
     "country": "Italy",
     "lat": 43.808558,
     "lng": 11.202822,
@@ -13542,7 +13547,7 @@
   {
     "iata": "FOG",
     "name": "Foggia Gino Lisa Airport",
-    "city": "Foggia (FG)",
+    "city": "Foggia",
     "country": "Italy",
     "lat": 41.433596,
     "lng": 15.534566,
@@ -13551,7 +13556,7 @@
   {
     "iata": "FRL",
     "name": "Forlì-Luigi Ridolfi International Airport",
-    "city": "Forlì (FC)",
+    "city": "Forlì",
     "country": "Italy",
     "lat": 44.194801,
     "lng": 12.0701,
@@ -13560,7 +13565,7 @@
   {
     "iata": "GOA",
     "name": "Genoa Cristoforo Colombo Airport",
-    "city": "Genova (GE)",
+    "city": "Genoa",
     "country": "Italy",
     "lat": 44.412039,
     "lng": 8.840732,
@@ -13569,7 +13574,7 @@
   {
     "iata": "CRV",
     "name": "Crotone Sant'Anna Pythagoras Airport",
-    "city": "Isola di Capo Rizzuto (KR)",
+    "city": "Crotone",
     "country": "Italy",
     "lat": 38.9972,
     "lng": 17.0802,
@@ -13578,7 +13583,7 @@
   {
     "iata": "SUF",
     "name": "Lamezia Terme Sant'Eufemia International Airport",
-    "city": "Lamezia Terme (CZ)",
+    "city": "Lamezia Terme",
     "country": "Italy",
     "lat": 38.906214,
     "lng": 16.246007,
@@ -13596,7 +13601,7 @@
   {
     "iata": "CUF",
     "name": "Cuneo International Airport",
-    "city": "Levaldigi (CN)",
+    "city": "Cuneo",
     "country": "Italy",
     "lat": 44.547458,
     "lng": 7.623045,
@@ -13605,7 +13610,7 @@
   {
     "iata": "VBS",
     "name": "Brescia Gabriele d'Annunzio Airport",
-    "city": "Montichiari (BS)",
+    "city": "Brescia",
     "country": "Italy",
     "lat": 45.428902,
     "lng": 10.3306,
@@ -13614,7 +13619,7 @@
   {
     "iata": "NAP",
     "name": "Naples International Airport",
-    "city": "Napoli",
+    "city": "Naples",
     "country": "Italy",
     "lat": 40.886002,
     "lng": 14.2908,
@@ -13623,7 +13628,7 @@
   {
     "iata": "OLB",
     "name": "Olbia Costa Smeralda Airport",
-    "city": "Olbia (SS)",
+    "city": "Olbia",
     "country": "Italy",
     "lat": 40.898953,
     "lng": 9.518457,
@@ -13632,7 +13637,7 @@
   {
     "iata": "BGY",
     "name": "Il Caravaggio International Airport",
-    "city": "Orio al Serio (BG)",
+    "city": "Bergamo",
     "country": "Italy",
     "lat": 45.669362,
     "lng": 9.708851,
@@ -13650,7 +13655,7 @@
   {
     "iata": "PNL",
     "name": "Pantelleria Airport",
-    "city": "Pantelleria (TP)",
+    "city": "Pantelleria",
     "country": "Italy",
     "lat": 36.816502,
     "lng": 11.9689,
@@ -13659,7 +13664,7 @@
   {
     "iata": "PMF",
     "name": "Parma Airport",
-    "city": "Parma (PR)",
+    "city": "Parma",
     "country": "Italy",
     "lat": 44.826351,
     "lng": 10.29705,
@@ -13668,7 +13673,7 @@
   {
     "iata": "PEG",
     "name": "Perugia San Francesco d'Assisi – Umbria International Airport",
-    "city": "Perugia (PG)",
+    "city": "Perugia",
     "country": "Italy",
     "lat": 43.095901,
     "lng": 12.5132,
@@ -13686,7 +13691,7 @@
   {
     "iata": "PSA",
     "name": "Pisa International Airport",
-    "city": "Pisa (PI)",
+    "city": "Pisa",
     "country": "Italy",
     "lat": 43.683899,
     "lng": 10.3927,
@@ -13704,7 +13709,7 @@
   {
     "iata": "RMI",
     "name": "Federico Fellini International Airport",
-    "city": "Rimini (RN)",
+    "city": "Rimini",
     "country": "Italy",
     "lat": 44.020024,
     "lng": 12.612198,
@@ -13731,7 +13736,7 @@
   {
     "iata": "TRS",
     "name": "Trieste Airport",
-    "city": "Ronchi dei Legionari/Trieste",
+    "city": "Trieste",
     "country": "Italy",
     "lat": 45.827862,
     "lng": 13.466672,
@@ -13749,7 +13754,7 @@
   {
     "iata": "LIN",
     "name": "Milano Linate Airport",
-    "city": "Segrate (MI)",
+    "city": "Milan",
     "country": "Italy",
     "lat": 45.445099,
     "lng": 9.27674,
@@ -13758,7 +13763,7 @@
   {
     "iata": "TPS",
     "name": "Vincenzo Florio Airport Trapani-Birgi",
-    "city": "Trapani (TP)",
+    "city": "Trapani",
     "country": "Italy",
     "lat": 37.9114,
     "lng": 12.488,
@@ -13767,7 +13772,7 @@
   {
     "iata": "TSF",
     "name": "Treviso Airport",
-    "city": "Treviso (TV)",
+    "city": "Treviso",
     "country": "Italy",
     "lat": 45.648399,
     "lng": 12.1944,
@@ -13776,7 +13781,7 @@
   {
     "iata": "VCE",
     "name": "Venice Marco Polo Airport",
-    "city": "Venezia (VE)",
+    "city": "Venice",
     "country": "Italy",
     "lat": 45.505299,
     "lng": 12.3519,
@@ -13785,7 +13790,7 @@
   {
     "iata": "OCJ",
     "name": "Ian Fleming International Airport",
-    "city": "Boscobel",
+    "city": "Ocho Rios",
     "country": "Jamaica",
     "lat": 18.404079,
     "lng": -76.969754,
@@ -13812,7 +13817,7 @@
   {
     "iata": "KTP",
     "name": "Tinson Pen Airport",
-    "city": "Tinson Pen",
+    "city": "Kingston",
     "country": "Jamaica",
     "lat": 17.98859977722168,
     "lng": -76.82379913330078,
@@ -13830,7 +13835,7 @@
   {
     "iata": "TKN",
     "name": "Tokunoshima Airport",
-    "city": "Amagi",
+    "city": "Tokunoshima",
     "country": "Japan",
     "lat": 27.836382,
     "lng": 128.881356,
@@ -13884,7 +13889,7 @@
   {
     "iata": "HAC",
     "name": "Hachijojima Airport",
-    "city": "Hachijojima",
+    "city": "Hachijō-jima",
     "country": "Japan",
     "lat": 33.114843,
     "lng": 139.785645,
@@ -13911,7 +13916,7 @@
   {
     "iata": "AKJ",
     "name": "Asahikawa Airport",
-    "city": "Higashikagura",
+    "city": "Asahikawa",
     "country": "Japan",
     "lat": 43.670799,
     "lng": 142.447006,
@@ -13920,7 +13925,7 @@
   {
     "iata": "GAJ",
     "name": "Yamagata Airport",
-    "city": "Higashine",
+    "city": "Yamagata",
     "country": "Japan",
     "lat": 38.4119,
     "lng": 140.371002,
@@ -13965,7 +13970,7 @@
   {
     "iata": "OIM",
     "name": "Oshima Airport",
-    "city": "Izu Oshima",
+    "city": "Ōshima Subprefecture",
     "country": "Japan",
     "lat": 34.782001495399996,
     "lng": 139.36000061,
@@ -13992,7 +13997,7 @@
   {
     "iata": "KMQ",
     "name": "Komatsu Airport / JASDF Komatsu Air Base",
-    "city": "Kanazawa",
+    "city": "Komatsu",
     "country": "Japan",
     "lat": 36.393407,
     "lng": 136.406895,
@@ -14010,7 +14015,7 @@
   {
     "iata": "ONJ",
     "name": "Odate Noshiro Airport",
-    "city": "Kitaakita",
+    "city": "Ōdate",
     "country": "Japan",
     "lat": 40.191898,
     "lng": 140.371002,
@@ -14028,7 +14033,7 @@
   {
     "iata": "KKJ",
     "name": "Kitakyushu Airport",
-    "city": "Kitakyushu",
+    "city": "Kitakyūshū",
     "country": "Japan",
     "lat": 33.845901,
     "lng": 131.035004,
@@ -14073,7 +14078,7 @@
   {
     "iata": "FSZ",
     "name": "Mount Fuji Shizuoka Airport",
-    "city": "Makinohara / Shimada",
+    "city": "Shizuoka",
     "country": "Japan",
     "lat": 34.795022,
     "lng": 138.190976,
@@ -14082,7 +14087,7 @@
   {
     "iata": "IWJ",
     "name": "Iwami Airport",
-    "city": "Masuda",
+    "city": "Hagi",
     "country": "Japan",
     "lat": 34.676399231,
     "lng": 131.789993286,
@@ -14208,7 +14213,7 @@
   {
     "iata": "KCZ",
     "name": "Kochi Ryoma Airport",
-    "city": "Nankoku",
+    "city": "Kōchi-shi",
     "country": "Japan",
     "lat": 33.545217,
     "lng": 133.670166,
@@ -14217,7 +14222,7 @@
   {
     "iata": "SDJ",
     "name": "Sendai Airport",
-    "city": "Natori",
+    "city": "Sendai",
     "country": "Japan",
     "lat": 38.139702,
     "lng": 140.917007,
@@ -14244,7 +14249,7 @@
   {
     "iata": "OIT",
     "name": "Oita Airport",
-    "city": "Oita",
+    "city": "Ōita-shi",
     "country": "Japan",
     "lat": 33.479400634799994,
     "lng": 131.736999512,
@@ -14280,7 +14285,7 @@
   {
     "iata": "IBR",
     "name": "Ibaraki Airport",
-    "city": "Omitama",
+    "city": "Ibaraki",
     "country": "Japan",
     "lat": 36.181456,
     "lng": 140.414434,
@@ -14298,7 +14303,7 @@
   {
     "iata": "MMB",
     "name": "Memanbetsu Airport",
-    "city": "Ōzora",
+    "city": "Ozora",
     "country": "Japan",
     "lat": 43.8805999756,
     "lng": 144.164001465,
@@ -14352,7 +14357,7 @@
   {
     "iata": "SHM",
     "name": "Nanki Shirahama Airport",
-    "city": "Shirahama",
+    "city": "Nanki",
     "country": "Japan",
     "lat": 33.6622009277,
     "lng": 135.363998413,
@@ -14361,7 +14366,7 @@
   {
     "iata": "SYO",
     "name": "Shonai Airport",
-    "city": "Shonai",
+    "city": "Sakata",
     "country": "Japan",
     "lat": 38.812199,
     "lng": 139.787003,
@@ -14370,7 +14375,7 @@
   {
     "iata": "FKS",
     "name": "Fukushima Airport",
-    "city": "Sukagawa",
+    "city": "Fukushima",
     "country": "Japan",
     "lat": 37.22740173339844,
     "lng": 140.43099975585938,
@@ -14388,7 +14393,7 @@
   {
     "iata": "TNE",
     "name": "New Tanegashima Airport",
-    "city": "Tanegashima",
+    "city": "Tanegashima Division, Research Center for Medicinal Plant Resources",
     "country": "Japan",
     "lat": 30.605100631699997,
     "lng": 130.990997314,
@@ -14406,7 +14411,7 @@
   {
     "iata": "NGO",
     "name": "Chubu Centrair International Airport",
-    "city": "Tokoname",
+    "city": "Nagoya",
     "country": "Japan",
     "lat": 34.858398,
     "lng": 136.804993,
@@ -14460,7 +14465,7 @@
   {
     "iata": "UBJ",
     "name": "Yamaguchi Ube Airport",
-    "city": "Ube",
+    "city": "Yamaguchi",
     "country": "Japan",
     "lat": 33.93,
     "lng": 131.279007,
@@ -14532,7 +14537,7 @@
   {
     "iata": "JER",
     "name": "Jersey Airport",
-    "city": "St. Peter",
+    "city": "Jersey",
     "country": "Jersey",
     "lat": 49.207901,
     "lng": -2.19551,
@@ -14703,7 +14708,7 @@
   {
     "iata": "TDK",
     "name": "Taldykorgan Airport",
-    "city": "Taldykorgan",
+    "city": "Taldyqorğan",
     "country": "Kazakhstan",
     "lat": 45.12255,
     "lng": 78.442758,
@@ -14721,7 +14726,7 @@
   {
     "iata": "HSA",
     "name": "Hazrat Sultan International Airport",
-    "city": "Turkıstan",
+    "city": "Turkistan",
     "country": "Kazakhstan",
     "lat": 43.311087,
     "lng": 68.550352,
@@ -14730,7 +14735,7 @@
   {
     "iata": "URA",
     "name": "Manshuk Mametova International Airport",
-    "city": "Uralsk",
+    "city": "Oral",
     "country": "Kazakhstan",
     "lat": 51.151976,
     "lng": 51.543652,
@@ -14739,7 +14744,7 @@
   {
     "iata": "UKK",
     "name": "Oskemen International Airport",
-    "city": "Ust-Kamenogorsk (Oskemen)",
+    "city": "Oskemen",
     "country": "Kazakhstan",
     "lat": 50.035033,
     "lng": 82.496057,
@@ -14748,7 +14753,7 @@
   {
     "iata": "DZN",
     "name": "Zhezkazgan National Airport",
-    "city": "Zhezkazgan",
+    "city": "Jezkazgan",
     "country": "Kazakhstan",
     "lat": 47.708953,
     "lng": 67.738094,
@@ -14829,7 +14834,7 @@
   {
     "iata": "MRE",
     "name": "Mara Serena Lodge Airstrip",
-    "city": "Serena",
+    "city": "Masai Mara",
     "country": "Kenya",
     "lat": -1.404588,
     "lng": 35.008349,
@@ -14865,7 +14870,7 @@
   {
     "iata": "PRN",
     "name": "Priština Adem Jashari International Airport",
-    "city": "Prishtina",
+    "city": "Pristina",
     "country": "Kosovo",
     "lat": 42.5728,
     "lng": 21.035801,
@@ -14874,7 +14879,7 @@
   {
     "iata": "KWI",
     "name": "Kuwait International Airport",
-    "city": "Kuwait City",
+    "city": "Kuwait",
     "country": "Kuwait",
     "lat": 29.224487,
     "lng": 47.969813,
@@ -14919,7 +14924,7 @@
   {
     "iata": "LPQ",
     "name": "Luang Phabang International Airport",
-    "city": "Luang Phabang",
+    "city": "Luang Prabang",
     "country": "Laos",
     "lat": 19.904273,
     "lng": 102.167191,
@@ -14928,7 +14933,7 @@
   {
     "iata": "PKZ",
     "name": "Pakse International Airport",
-    "city": "Pakse",
+    "city": "Pāksē",
     "country": "Laos",
     "lat": 15.133973,
     "lng": 105.779871,
@@ -14937,7 +14942,7 @@
   {
     "iata": "BOR",
     "name": "Bokeo International Airport",
-    "city": "Ton Phueng",
+    "city": "Golden Triangle Special Economic Zone",
     "country": "Laos",
     "lat": 20.323986,
     "lng": 100.165392,
@@ -14973,7 +14978,7 @@
   {
     "iata": "MSU",
     "name": "Moshoeshoe I International Airport",
-    "city": "Maseru(Mazenod)",
+    "city": "Maseru",
     "country": "Lesotho",
     "lat": -29.456277,
     "lng": 27.554456,
@@ -15000,7 +15005,7 @@
   {
     "iata": "LAQ",
     "name": "Al Abraq International Airport",
-    "city": "Al Albraq",
+    "city": "Al Bayda",
     "country": "Libya",
     "lat": 32.789036,
     "lng": 21.954864,
@@ -15099,7 +15104,7 @@
   {
     "iata": "DIE",
     "name": "Arrachart Airport",
-    "city": "Antisiranana",
+    "city": "Antsiranana",
     "country": "Madagascar",
     "lat": -12.3494,
     "lng": 49.291698,
@@ -15198,7 +15203,7 @@
   {
     "iata": "SMS",
     "name": "Sainte Marie Airport",
-    "city": "Vohilava",
+    "city": "Nosy Boraha",
     "country": "Madagascar",
     "lat": -17.093901,
     "lng": 49.8158,
@@ -15216,7 +15221,7 @@
   {
     "iata": "LLW",
     "name": "Kamuzu International Airport",
-    "city": "Lumbadzi",
+    "city": "Lilongwe",
     "country": "Malawi",
     "lat": -13.7894,
     "lng": 33.780998,
@@ -15225,7 +15230,7 @@
   {
     "iata": "AOR",
     "name": "Sultan Abdul Halim Airport",
-    "city": "Alor Satar",
+    "city": "Kedah",
     "country": "Malaysia",
     "lat": 6.189670085906982,
     "lng": 100.39800262451172,
@@ -15270,7 +15275,7 @@
   {
     "iata": "KBR",
     "name": "Sultan Ismail Petra Airport",
-    "city": "Kota Baharu",
+    "city": "Kota Bharu",
     "country": "Malaysia",
     "lat": 6.1668500900268555,
     "lng": 102.29299926757812,
@@ -15297,7 +15302,7 @@
   {
     "iata": "KUA",
     "name": "Kuantan Airport",
-    "city": "Kuantan",
+    "city": "Pahang",
     "country": "Malaysia",
     "lat": 3.7753899097442627,
     "lng": 103.20899963378906,
@@ -15378,7 +15383,7 @@
   {
     "iata": "MKM",
     "name": "Mukah Airport",
-    "city": "Mukah",
+    "city": "Mukah Division",
     "country": "Malaysia",
     "lat": 2.881944,
     "lng": 112.043333,
@@ -15387,7 +15392,7 @@
   {
     "iata": "MZV",
     "name": "Mulu Airport",
-    "city": "Mulu",
+    "city": "Gunung Mulu National Park",
     "country": "Malaysia",
     "lat": 4.048329830169678,
     "lng": 114.80500030517578,
@@ -15405,7 +15410,7 @@
   {
     "iata": "SDK",
     "name": "Sandakan Airport",
-    "city": "Sandakan",
+    "city": "Sandakan District",
     "country": "Malaysia",
     "lat": 5.900899887084961,
     "lng": 118.05899810791016,
@@ -15414,7 +15419,7 @@
   {
     "iata": "KUL",
     "name": "Kuala Lumpur International Airport",
-    "city": "Sepang",
+    "city": "Kuala Lumpur",
     "country": "Malaysia",
     "lat": 2.74558,
     "lng": 101.709999,
@@ -15423,7 +15428,7 @@
   {
     "iata": "SBW",
     "name": "Sibu Airport",
-    "city": "Sibu",
+    "city": "Bintangor",
     "country": "Malaysia",
     "lat": 2.2616,
     "lng": 111.985001,
@@ -15459,7 +15464,7 @@
   {
     "iata": "GAN",
     "name": "Gan International Airport",
-    "city": "Gan",
+    "city": "Addu City",
     "country": "Maldives",
     "lat": -0.692975,
     "lng": 73.152627,
@@ -15486,7 +15491,7 @@
   {
     "iata": "KDO",
     "name": "Kadhdhoo Airport",
-    "city": "Kadhdhoo",
+    "city": "Haddhunmathi Atoll",
     "country": "Maldives",
     "lat": 1.8591699600219727,
     "lng": 73.52189636230469,
@@ -15495,7 +15500,7 @@
   {
     "iata": "VAM",
     "name": "Villa International Airport Maamigili",
-    "city": "Maamigili",
+    "city": "Maamingili",
     "country": "Maldives",
     "lat": 3.471751,
     "lng": 72.832633,
@@ -15513,7 +15518,7 @@
   {
     "iata": "NMF",
     "name": "Maafaru International Airport",
-    "city": "Noonu Atoll",
+    "city": "Maafaru",
     "country": "Maldives",
     "lat": 5.817407,
     "lng": 73.468404,
@@ -15549,7 +15554,7 @@
   {
     "iata": "MZI",
     "name": "Mopti Airport",
-    "city": "Sévaré",
+    "city": "Mopti",
     "country": "Mali",
     "lat": 14.5128,
     "lng": -4.07956,
@@ -15567,7 +15572,7 @@
   {
     "iata": "MLA",
     "name": "Malta International Airport",
-    "city": "Valletta",
+    "city": "Malta",
     "country": "Malta",
     "lat": 35.845932,
     "lng": 14.491546,
@@ -15585,7 +15590,7 @@
   {
     "iata": "MAJ",
     "name": "Marshall Islands International Airport",
-    "city": "Majuro Atoll",
+    "city": "Majuro",
     "country": "Marshall Islands",
     "lat": 7.06511,
     "lng": 171.271656,
@@ -15603,7 +15608,7 @@
   {
     "iata": "OUZ",
     "name": "Tazadit Airport",
-    "city": "Zouérate",
+    "city": "Zouérat",
     "country": "Mauritania",
     "lat": 22.757345,
     "lng": -12.482228,
@@ -15639,7 +15644,7 @@
   {
     "iata": "ACA",
     "name": "General Juan N. Álvarez International Airport",
-    "city": "Acapulco",
+    "city": "Acapulco de Juárez",
     "country": "Mexico",
     "lat": 16.757126,
     "lng": -99.753113,
@@ -15648,7 +15653,7 @@
   {
     "iata": "AGU",
     "name": "Aguascalientes International Airport",
-    "city": "Aguascalientes",
+    "city": "Aguascalientes City",
     "country": "Mexico",
     "lat": 21.699589,
     "lng": -102.318372,
@@ -15666,7 +15671,7 @@
   {
     "iata": "CPE",
     "name": "Ingeniero Alberto Acuña Ongay International Airport",
-    "city": "Campeche",
+    "city": "San Francisco de Campeche",
     "country": "Mexico",
     "lat": 19.815969,
     "lng": -90.500125,
@@ -15675,7 +15680,7 @@
   {
     "iata": "CUN",
     "name": "Cancún International Airport",
-    "city": "Cancún",
+    "city": "Cancun",
     "country": "Mexico",
     "lat": 21.040817,
     "lng": -86.87347,
@@ -15693,7 +15698,7 @@
   {
     "iata": "CUU",
     "name": "General Roberto Fierro Villalobos International Airport",
-    "city": "Chihuahua",
+    "city": "Chihuahua City",
     "country": "Mexico",
     "lat": 28.702649,
     "lng": -105.963764,
@@ -15720,7 +15725,7 @@
   {
     "iata": "TAM",
     "name": "General Francisco Javier Mina International Airport",
-    "city": "Ciudad Madero",
+    "city": "Tampico",
     "country": "Mexico",
     "lat": 22.292622,
     "lng": -97.867058,
@@ -15756,7 +15761,7 @@
   {
     "iata": "MTT",
     "name": "Minatitlán/Coatzacoalcos International Airport",
-    "city": "Cosoleacaque",
+    "city": "Coatzacoalcos",
     "country": "Mexico",
     "lat": 18.103399,
     "lng": -94.580704,
@@ -15765,7 +15770,7 @@
   {
     "iata": "CZM",
     "name": "Cozumel International Airport",
-    "city": "Cozumel",
+    "city": "San Miguel de Cozumel",
     "country": "Mexico",
     "lat": 20.514922,
     "lng": -86.928538,
@@ -15783,7 +15788,7 @@
   {
     "iata": "DGO",
     "name": "General Guadalupe Victoria International Airport",
-    "city": "Durango",
+    "city": "Victoria de Durango",
     "country": "Mexico",
     "lat": 24.125468,
     "lng": -104.527938,
@@ -15801,7 +15806,7 @@
   {
     "iata": "GYM",
     "name": "General José María Yáñez International Airport",
-    "city": "Guaymas",
+    "city": "Heroica Guaymas",
     "country": "Mexico",
     "lat": 27.9689998626709,
     "lng": -110.92500305175781,
@@ -15819,7 +15824,7 @@
   {
     "iata": "HUX",
     "name": "Bahías de Huatulco International Airport",
-    "city": "Huatulco",
+    "city": "Santa María Huatulco",
     "country": "Mexico",
     "lat": 15.775437,
     "lng": -96.260456,
@@ -15828,7 +15833,7 @@
   {
     "iata": "ZIH",
     "name": "Ixtapa-Zihuatanejo International Airport",
-    "city": "Ixtapa",
+    "city": "Zihuatanejo",
     "country": "Mexico",
     "lat": 17.601771,
     "lng": -101.460629,
@@ -15882,7 +15887,7 @@
   {
     "iata": "MAM",
     "name": "General Servando Canales International Airport",
-    "city": "Matamoros",
+    "city": "Heroica Matamoros",
     "country": "Mexico",
     "lat": 25.7698993683,
     "lng": -97.5252990723,
@@ -15891,7 +15896,7 @@
   {
     "iata": "MZT",
     "name": "General Rafael Buelna International Airport",
-    "city": "Mazatlàn",
+    "city": "Mazatlán",
     "country": "Mexico",
     "lat": 23.162823,
     "lng": -106.264517,
@@ -15927,7 +15932,7 @@
   {
     "iata": "NLU",
     "name": "Felipe Ángeles International Airport",
-    "city": "Mexico City",
+    "city": "Zumpango Municipality",
     "country": "Mexico",
     "lat": 19.743824,
     "lng": -99.01507,
@@ -15963,7 +15968,7 @@
   {
     "iata": "OAX",
     "name": "Xoxocotlán International Airport",
-    "city": "Oaxaca",
+    "city": "Oaxaca de Juárez",
     "country": "Mexico",
     "lat": 16.998773,
     "lng": -96.726092,
@@ -15981,7 +15986,7 @@
   {
     "iata": "PAZ",
     "name": "El Tajín National Airport",
-    "city": "Poza Rica",
+    "city": "Poza Rica de Hidalgo",
     "country": "Mexico",
     "lat": 20.6026992798,
     "lng": -97.46080017090001,
@@ -15990,7 +15995,7 @@
   {
     "iata": "PBC",
     "name": "Hermanos Serdán International Airport",
-    "city": "Puebla",
+    "city": "Heroica Puebla de Zaragoza",
     "country": "Mexico",
     "lat": 19.158465,
     "lng": -98.371582,
@@ -16062,7 +16067,7 @@
   {
     "iata": "BJX",
     "name": "Guanajuato International Airport",
-    "city": "Silao",
+    "city": "Guanajuato",
     "country": "Mexico",
     "lat": 20.992695,
     "lng": -101.480284,
@@ -16071,7 +16076,7 @@
   {
     "iata": "TAP",
     "name": "Tapachula International Airport",
-    "city": "Tapachula",
+    "city": "Tapachula de Córdova y Ordóñez",
     "country": "Mexico",
     "lat": 14.794549,
     "lng": -92.369871,
@@ -16098,7 +16103,7 @@
   {
     "iata": "TLC",
     "name": "Adolfo López Mateos International Airport",
-    "city": "Toluca",
+    "city": "Toluca de Lerdo",
     "country": "Mexico",
     "lat": 19.3369,
     "lng": -99.56583,
@@ -16134,7 +16139,7 @@
   {
     "iata": "UPN",
     "name": "Uruapan - Licenciado y General Ignacio Lopez Rayon International Airport",
-    "city": "Uruapan",
+    "city": "Uruapan del Progreso",
     "country": "Mexico",
     "lat": 19.3967,
     "lng": -102.039001,
@@ -16170,7 +16175,7 @@
   {
     "iata": "KSA",
     "name": "Kosrae International Airport",
-    "city": "Okat",
+    "city": "Tafunsak",
     "country": "Micronesia",
     "lat": 5.35698,
     "lng": 162.957993,
@@ -16179,7 +16184,7 @@
   {
     "iata": "PNI",
     "name": "Pohnpei International Airport",
-    "city": "Pohnpei Island",
+    "city": "Pohnpei",
     "country": "Micronesia",
     "lat": 6.985082,
     "lng": 158.20992,
@@ -16188,7 +16193,7 @@
   {
     "iata": "TKK",
     "name": "Chuuk International Airport",
-    "city": "Weno Island",
+    "city": "Weno",
     "country": "Micronesia",
     "lat": 7.46187,
     "lng": 151.843002,
@@ -16197,7 +16202,7 @@
   {
     "iata": "YAP",
     "name": "Yap International Airport",
-    "city": "Yap Island",
+    "city": "Colonia",
     "country": "Micronesia",
     "lat": 9.49891,
     "lng": 138.082993,
@@ -16206,7 +16211,7 @@
   {
     "iata": "RMO",
     "name": "Chişinău International Airport",
-    "city": "Chişinău",
+    "city": "Chișinău",
     "country": "Moldova",
     "lat": 46.92774,
     "lng": 28.931704,
@@ -16260,7 +16265,7 @@
   {
     "iata": "COQ",
     "name": "Choibalsan Airport",
-    "city": "Kherlen",
+    "city": "Choibalsan",
     "country": "Mongolia",
     "lat": 48.135381,
     "lng": 114.647231,
@@ -16332,7 +16337,7 @@
   {
     "iata": "MNI",
     "name": "John A. Osborne Airport",
-    "city": "Gerald's Park",
+    "city": "Plymouth",
     "country": "Montserrat",
     "lat": 16.791835,
     "lng": -62.193204,
@@ -16341,7 +16346,7 @@
   {
     "iata": "AGA",
     "name": "Al Massira Airport",
-    "city": "Agadir (Temsia)",
+    "city": "Agadir",
     "country": "Morocco",
     "lat": 30.322478,
     "lng": -9.412003,
@@ -16350,7 +16355,7 @@
   {
     "iata": "OUD",
     "name": "Oujda Angads Airport",
-    "city": "Ahl Angad",
+    "city": "Oujda",
     "country": "Morocco",
     "lat": 34.789558,
     "lng": -1.926041,
@@ -16359,7 +16364,7 @@
   {
     "iata": "NDR",
     "name": "Nador Al Aaroui International Airport",
-    "city": "Al Aaroui",
+    "city": "Nador",
     "country": "Morocco",
     "lat": 34.9888,
     "lng": -3.02821,
@@ -16404,7 +16409,7 @@
   {
     "iata": "RAK",
     "name": "Marrakesh Menara Airport",
-    "city": "Marrakesh",
+    "city": "Marrakech",
     "country": "Morocco",
     "lat": 31.604807,
     "lng": -8.035788,
@@ -16422,7 +16427,7 @@
   {
     "iata": "BEM",
     "name": "Beni Mellal Airport",
-    "city": "Oulad Yaich",
+    "city": "Beni Mellal",
     "country": "Morocco",
     "lat": 32.401895,
     "lng": -6.315905,
@@ -16440,7 +16445,7 @@
   {
     "iata": "FEZ",
     "name": "Fes Saïss International Airport",
-    "city": "Saïss",
+    "city": "Fez",
     "country": "Morocco",
     "lat": 33.927299,
     "lng": -4.97796,
@@ -16449,7 +16454,7 @@
   {
     "iata": "TTA",
     "name": "Tan Tan Airport",
-    "city": "Tan Tan",
+    "city": "Tan-Tan",
     "country": "Morocco",
     "lat": 28.447563,
     "lng": -11.161749,
@@ -16575,7 +16580,7 @@
   {
     "iata": "VNX",
     "name": "Vilankulo Airport",
-    "city": "Vilanculo",
+    "city": "Vilankulo",
     "country": "Mozambique",
     "lat": -22.018400192260742,
     "lng": 35.31330108642578,
@@ -16602,7 +16607,7 @@
   {
     "iata": "KAW",
     "name": "Kawthoung Airport",
-    "city": "Kawthoung",
+    "city": "Kawthaung",
     "country": "Myanmar",
     "lat": 10.049300193786621,
     "lng": 98.53800201416016,
@@ -16656,7 +16661,7 @@
   {
     "iata": "MGZ",
     "name": "Myeik Airport",
-    "city": "Mkeik",
+    "city": "Myeik",
     "country": "Myanmar",
     "lat": 12.439800262451172,
     "lng": 98.62149810791016,
@@ -16683,7 +16688,7 @@
   {
     "iata": "NYT",
     "name": "Nay Pyi Taw International Airport",
-    "city": "Naypyitaw",
+    "city": "Naypyidaw",
     "country": "Myanmar",
     "lat": 19.623501,
     "lng": 96.200996,
@@ -16737,7 +16742,7 @@
   {
     "iata": "LUD",
     "name": "Luderitz Airport",
-    "city": "Luderitz",
+    "city": "Lüderitz",
     "country": "Namibia",
     "lat": -26.687400817871094,
     "lng": 15.242899894714355,
@@ -16746,7 +16751,7 @@
   {
     "iata": "MPA",
     "name": "Katima Mulilo Airport",
-    "city": "Mpacha",
+    "city": "Katima Mulilo",
     "country": "Namibia",
     "lat": -17.634258,
     "lng": 24.176688,
@@ -16782,7 +16787,7 @@
   {
     "iata": "WVB",
     "name": "Walvis Bay International Airport",
-    "city": "Walvis Bay(Rooikop)",
+    "city": "Walvis Bay",
     "country": "Namibia",
     "lat": -22.979332,
     "lng": 14.647102,
@@ -16809,7 +16814,7 @@
   {
     "iata": "INU",
     "name": "Nauru International Airport",
-    "city": "Yaren",
+    "city": "Yaren District",
     "country": "Nauru",
     "lat": -0.547893,
     "lng": 166.919525,
@@ -16827,7 +16832,7 @@
   {
     "iata": "JKR",
     "name": "Janakpur Airport",
-    "city": "Janakpur",
+    "city": "Kathmandu",
     "country": "Nepal",
     "lat": 26.708799,
     "lng": 85.922401,
@@ -16881,7 +16886,7 @@
   {
     "iata": "BWA",
     "name": "Gautam Buddha International Airport",
-    "city": "Siddharthanagar (Bhairahawa)",
+    "city": "Siddharthanagar",
     "country": "Nepal",
     "lat": 27.504636,
     "lng": 83.410381,
@@ -16890,7 +16895,7 @@
   {
     "iata": "TPJ",
     "name": "Taplejung Airport",
-    "city": "Taplejung",
+    "city": "Phungling",
     "country": "Nepal",
     "lat": 27.3509,
     "lng": 87.69525,
@@ -16935,7 +16940,7 @@
   {
     "iata": "ILP",
     "name": "Île des Pins Airport",
-    "city": "Île des Pins",
+    "city": "Isle of Pines",
     "country": "New Caledonia",
     "lat": -22.5889,
     "lng": 167.455994,
@@ -16962,7 +16967,7 @@
   {
     "iata": "MEE",
     "name": "Maré Airport",
-    "city": "Maré",
+    "city": "Maré Island",
     "country": "New Caledonia",
     "lat": -21.482438,
     "lng": 168.038465,
@@ -16980,7 +16985,7 @@
   {
     "iata": "NOU",
     "name": "La Tontouta International Airport",
-    "city": "Nouméa (La Tontouta)",
+    "city": "Nouméa",
     "country": "New Caledonia",
     "lat": -22.014601,
     "lng": 166.212997,
@@ -16998,7 +17003,7 @@
   {
     "iata": "TGJ",
     "name": "Tiga Airport",
-    "city": "Tiga",
+    "city": "Tiga Island",
     "country": "New Caledonia",
     "lat": -21.096407,
     "lng": 167.80379,
@@ -17160,7 +17165,7 @@
   {
     "iata": "TUO",
     "name": "Taupo Airport",
-    "city": "Taupo",
+    "city": "Taupō",
     "country": "New Zealand",
     "lat": -38.73970031738281,
     "lng": 176.08399963378906,
@@ -17178,7 +17183,7 @@
   {
     "iata": "CHT",
     "name": "Inia William Tuuta Memorial Airport",
-    "city": "Te One",
+    "city": "Chatham Islands Territory",
     "country": "New Zealand",
     "lat": -43.81189,
     "lng": -176.46514,
@@ -17205,7 +17210,7 @@
   {
     "iata": "WAG",
     "name": "Wanganui Airport",
-    "city": "Wanganui",
+    "city": "Whanganui",
     "country": "New Zealand",
     "lat": -39.963467,
     "lng": 175.02444,
@@ -17241,7 +17246,7 @@
   {
     "iata": "WRE",
     "name": "Whangarei Airport",
-    "city": "Whangarei",
+    "city": "Whangārei",
     "country": "New Zealand",
     "lat": -35.769253,
     "lng": 174.363713,
@@ -17331,7 +17336,7 @@
   {
     "iata": "BNI",
     "name": "Benin Airport",
-    "city": "Benin",
+    "city": "Benin City",
     "country": "Nigeria",
     "lat": 6.316979885101318,
     "lng": 5.5995001792907715,
@@ -17349,7 +17354,7 @@
   {
     "iata": "ENU",
     "name": "Akanu Ibiam International Airport",
-    "city": "Enegu",
+    "city": "Enugu",
     "country": "Nigeria",
     "lat": 6.473718,
     "lng": 7.560463,
@@ -17376,7 +17381,7 @@
   {
     "iata": "ILR",
     "name": "General Tunde Idiagbon International Airport",
-    "city": "Ilorin/Ogbomosho",
+    "city": "Ilorin",
     "country": "Nigeria",
     "lat": 8.44021,
     "lng": 4.49392,
@@ -17439,7 +17444,7 @@
   {
     "iata": "QRW",
     "name": "Warri Airport",
-    "city": "Okpe",
+    "city": "Warri",
     "country": "Nigeria",
     "lat": 5.59821,
     "lng": 5.8187,
@@ -17466,7 +17471,7 @@
   {
     "iata": "PHG",
     "name": "Port Harcourt City Airport / Port Harcourt Air Force Base",
-    "city": "Port Harcourt",
+    "city": "Port Harcourt NAF Base",
     "country": "Nigeria",
     "lat": 4.846111,
     "lng": 7.021389,
@@ -17502,7 +17507,7 @@
   {
     "iata": "IUE",
     "name": "Niue International Airport",
-    "city": "Alofi",
+    "city": "Niue",
     "country": "Niue",
     "lat": -19.080109,
     "lng": -169.923493,
@@ -17511,7 +17516,7 @@
   {
     "iata": "NLK",
     "name": "Norfolk Island International Airport",
-    "city": "Burnt Pine",
+    "city": "Norfolk Island",
     "country": "Norfolk Island",
     "lat": -29.041759,
     "lng": 167.939474,
@@ -17520,7 +17525,7 @@
   {
     "iata": "RGO",
     "name": "Orang (Chongjin) Airport",
-    "city": "Hoemun-ri",
+    "city": "Chongjin",
     "country": "North Korea",
     "lat": 41.428538,
     "lng": 129.647555,
@@ -17538,7 +17543,7 @@
   {
     "iata": "DSO",
     "name": "Sondok Airport",
-    "city": "Sŏndŏng-ni",
+    "city": "Chongpyong County",
     "country": "North Korea",
     "lat": 39.745201,
     "lng": 127.473999,
@@ -17556,7 +17561,7 @@
   {
     "iata": "SKP",
     "name": "Skopje International Airport",
-    "city": "Ilinden",
+    "city": "Skopje",
     "country": "North Macedonia",
     "lat": 41.958087,
     "lng": 21.622581,
@@ -17574,7 +17579,7 @@
   {
     "iata": "SPN",
     "name": "Saipan International Airport",
-    "city": "I Fadang, Saipan",
+    "city": "Saipan",
     "country": "Northern Mariana Islands",
     "lat": 15.119384,
     "lng": 145.728848,
@@ -17601,7 +17606,7 @@
   {
     "iata": "AES",
     "name": "Ålesund Airport",
-    "city": "Ålesund",
+    "city": "Ålesund Municipality",
     "country": "Norway",
     "lat": 62.560443,
     "lng": 6.110845,
@@ -17610,7 +17615,7 @@
   {
     "iata": "SSJ",
     "name": "Sandnessjøen Airport, Stokka",
-    "city": "Alstahaug",
+    "city": "Sandnessjøen",
     "country": "Norway",
     "lat": 65.956802,
     "lng": 12.4689,
@@ -17637,7 +17642,7 @@
   {
     "iata": "MOL",
     "name": "Molde Airport, Årø",
-    "city": "Årø",
+    "city": "Molde Municipality",
     "country": "Norway",
     "lat": 62.744701,
     "lng": 7.2625,
@@ -17646,7 +17651,7 @@
   {
     "iata": "BJF",
     "name": "Båtsfjord Airport",
-    "city": "Båtsfjord",
+    "city": "Båtsfjord Municipality",
     "country": "Norway",
     "lat": 70.60025,
     "lng": 29.692612,
@@ -17664,7 +17669,7 @@
   {
     "iata": "BVG",
     "name": "Berlevåg Airport",
-    "city": "Berlevåg",
+    "city": "Berlevåg Municipality",
     "country": "Norway",
     "lat": 70.871517,
     "lng": 29.034097,
@@ -17682,7 +17687,7 @@
   {
     "iata": "BNN",
     "name": "Brønnøysund Airport, Brønnøy",
-    "city": "Brønnøy",
+    "city": "Brønnøysund",
     "country": "Norway",
     "lat": 65.461098,
     "lng": 12.2175,
@@ -17691,7 +17696,7 @@
   {
     "iata": "EVE",
     "name": "Harstad/Narvik Airport",
-    "city": "Evenes",
+    "city": "Harstad",
     "country": "Norway",
     "lat": 68.491302,
     "lng": 16.678101,
@@ -17709,7 +17714,7 @@
   {
     "iata": "SKN",
     "name": "Stokmarknes Airport, Skagen",
-    "city": "Hadsel",
+    "city": "Stokmarknes",
     "country": "Norway",
     "lat": 68.578827,
     "lng": 15.033417,
@@ -17736,7 +17741,7 @@
   {
     "iata": "HAU",
     "name": "Haugesund Airport, Karmøy",
-    "city": "Karmøy",
+    "city": "Haugesund",
     "country": "Norway",
     "lat": 59.345299,
     "lng": 5.20836,
@@ -17754,7 +17759,7 @@
   {
     "iata": "KRS",
     "name": "Kristiansand Airport",
-    "city": "Kristiansand(Kjevik)",
+    "city": "Kristiansand",
     "country": "Norway",
     "lat": 58.204201,
     "lng": 8.08537,
@@ -17763,7 +17768,7 @@
   {
     "iata": "KSU",
     "name": "Kristiansund Airport, Kvernberget",
-    "city": "Kvernberget",
+    "city": "Kristiansund Municipality",
     "country": "Norway",
     "lat": 63.111801,
     "lng": 7.82452,
@@ -17781,7 +17786,7 @@
   {
     "iata": "SRP",
     "name": "Stord Airport, Sørstokken",
-    "city": "Leirvik",
+    "city": "Stord Municipality",
     "country": "Norway",
     "lat": 59.791901,
     "lng": 5.34085,
@@ -17817,7 +17822,7 @@
   {
     "iata": "MEH",
     "name": "Mehamn Airport",
-    "city": "Mehamn",
+    "city": "Gamvik Municipality",
     "country": "Norway",
     "lat": 71.029701,
     "lng": 27.8267,
@@ -17844,7 +17849,7 @@
   {
     "iata": "OLA",
     "name": "Ørland Airport",
-    "city": "Ørland",
+    "city": "Ørland Municipality",
     "country": "Norway",
     "lat": 63.69889831542969,
     "lng": 9.604000091552734,
@@ -17862,7 +17867,7 @@
   {
     "iata": "OSL",
     "name": "Oslo Airport",
-    "city": "Oslo (Gardermoen)",
+    "city": "Oslo",
     "country": "Norway",
     "lat": 60.193901,
     "lng": 11.1004,
@@ -17871,7 +17876,7 @@
   {
     "iata": "RRS",
     "name": "Røros Airport",
-    "city": "Røros",
+    "city": "Røros Municipality",
     "country": "Norway",
     "lat": 62.578399658203,
     "lng": 11.342300415039,
@@ -17889,7 +17894,7 @@
   {
     "iata": "TRF",
     "name": "Sandefjord Airport, Torp",
-    "city": "Sandefjord(Torp)",
+    "city": "Sandefjord",
     "country": "Norway",
     "lat": 59.186699,
     "lng": 10.2586,
@@ -17925,7 +17930,7 @@
   {
     "iata": "TOS",
     "name": "Tromsø Airport",
-    "city": "Tromsø",
+    "city": "Tromsø Municipality",
     "country": "Norway",
     "lat": 69.683296,
     "lng": 18.9189,
@@ -17979,7 +17984,7 @@
   {
     "iata": "MCT",
     "name": "Muscat International Airport",
-    "city": "Muscat/Seeb",
+    "city": "Muscat",
     "country": "Oman",
     "lat": 23.600218,
     "lng": 58.285268,
@@ -17988,7 +17993,7 @@
   {
     "iata": "SLL",
     "name": "Salalah International Airport",
-    "city": "Salalah",
+    "city": "Dhofar Governorate",
     "country": "Oman",
     "lat": 17.0387,
     "lng": 54.091301,
@@ -17997,7 +18002,7 @@
   {
     "iata": "OHS",
     "name": "Suhar International Airport",
-    "city": "Suhar",
+    "city": "Sohar",
     "country": "Oman",
     "lat": 24.38604,
     "lng": 56.62541,
@@ -18006,7 +18011,7 @@
   {
     "iata": "ISB",
     "name": "Islamabad International Airport",
-    "city": "Attock",
+    "city": "Islamabad",
     "country": "Pakistan",
     "lat": 33.549,
     "lng": 72.82566,
@@ -18051,7 +18056,7 @@
   {
     "iata": "PZH",
     "name": "Zhob Airport",
-    "city": "Fort Sandeman",
+    "city": "Zhob Valley Railway",
     "country": "Pakistan",
     "lat": 31.358400344848633,
     "lng": 69.4636001586914,
@@ -18069,7 +18074,7 @@
   {
     "iata": "GWD",
     "name": "New Gwadar International Airport",
-    "city": "Gurandani",
+    "city": "Gwadar",
     "country": "Pakistan",
     "lat": 25.296733,
     "lng": 62.498822,
@@ -18105,7 +18110,7 @@
   {
     "iata": "WNS",
     "name": "Shaheed Benazirabad Airport",
-    "city": "Nawabashah",
+    "city": "Nawabshah",
     "country": "Pakistan",
     "lat": 26.2194,
     "lng": 68.390099,
@@ -18177,7 +18182,7 @@
   {
     "iata": "ROR",
     "name": "Roman Tmetuchl International Airport",
-    "city": "Babelthuap Island",
+    "city": "Airai",
     "country": "Palau",
     "lat": 7.366965,
     "lng": 134.544085,
@@ -18186,7 +18191,7 @@
   {
     "iata": "PAC",
     "name": "Marcos A. Gelabert International Airport",
-    "city": "Albrook",
+    "city": "Panama City",
     "country": "Panama",
     "lat": 8.97334,
     "lng": -79.555603,
@@ -18231,7 +18236,7 @@
   {
     "iata": "BOC",
     "name": "Bocas del Toro \"Isla Colón\" International Airport",
-    "city": "Isla Colón",
+    "city": "Bocas del Toro",
     "country": "Panama",
     "lat": 9.34085,
     "lng": -82.250801,
@@ -18240,7 +18245,7 @@
   {
     "iata": "BLB",
     "name": "Panamá Pacífico International Airport",
-    "city": "Panamá City",
+    "city": "Panama Pacifico",
     "country": "Panama",
     "lat": 8.91479,
     "lng": -79.599602,
@@ -18249,7 +18254,7 @@
   {
     "iata": "PTY",
     "name": "Tocumen International Airport",
-    "city": "Tocumen",
+    "city": "Panama City",
     "country": "Panama",
     "lat": 9.07136,
     "lng": -79.383499,
@@ -18303,7 +18308,7 @@
   {
     "iata": "GUR",
     "name": "Gurney Airport",
-    "city": "Gurney",
+    "city": "Alotau",
     "country": "Papua New Guinea",
     "lat": -10.3114995956,
     "lng": 150.333999634,
@@ -18339,7 +18344,7 @@
   {
     "iata": "RAB",
     "name": "Tokua Airport",
-    "city": "Kokopo",
+    "city": "Rabaul",
     "country": "Papua New Guinea",
     "lat": -4.34046,
     "lng": 152.380005,
@@ -18465,7 +18470,7 @@
   {
     "iata": "ENO",
     "name": "Teniente Ramon A. Ayub Gonzalez International Airport",
-    "city": "Encarnación",
+    "city": "Itapúa Department",
     "country": "Paraguay",
     "lat": -27.227537,
     "lng": -55.837584,
@@ -18726,7 +18731,7 @@
   {
     "iata": "ILO",
     "name": "Iloilo International Airport",
-    "city": "Cabatuan",
+    "city": "Iloilo City",
     "country": "Philippines",
     "lat": 10.833017,
     "lng": 122.493358,
@@ -18735,7 +18740,7 @@
   {
     "iata": "CYP",
     "name": "Calbayog Airport",
-    "city": "Calbayog City",
+    "city": "Calbayog",
     "country": "Philippines",
     "lat": 12.072574,
     "lng": 124.54508,
@@ -18762,7 +18767,7 @@
   {
     "iata": "CYZ",
     "name": "Cauayan Airport",
-    "city": "Cauayan City",
+    "city": "Cauayan",
     "country": "Philippines",
     "lat": 16.9298992157,
     "lng": 121.752998352,
@@ -18771,7 +18776,7 @@
   {
     "iata": "CEB",
     "name": "Mactan Cebu International Airport",
-    "city": "Cebu City/Lapu-Lapu City",
+    "city": "Mactan",
     "country": "Philippines",
     "lat": 10.309261,
     "lng": 123.97974,
@@ -18789,7 +18794,7 @@
   {
     "iata": "CBO",
     "name": "Cotabato (Awang) Airport",
-    "city": "Datu Odin Sinsuat",
+    "city": "Cotabato City",
     "country": "Philippines",
     "lat": 7.164753,
     "lng": 124.209938,
@@ -18798,7 +18803,7 @@
   {
     "iata": "DVO",
     "name": "Francisco Bangoy International Airport",
-    "city": "Davao",
+    "city": "Davao City",
     "country": "Philippines",
     "lat": 7.12552,
     "lng": 125.646004,
@@ -18852,7 +18857,7 @@
   {
     "iata": "CGY",
     "name": "Laguindingan International Airport",
-    "city": "Laguindingan",
+    "city": "Cagayan de Oro",
     "country": "Philippines",
     "lat": 8.612203,
     "lng": 124.456496,
@@ -18861,7 +18866,7 @@
   {
     "iata": "LAO",
     "name": "Laoag International Airport",
-    "city": "Laoag City",
+    "city": "Laoag",
     "country": "Philippines",
     "lat": 18.175089,
     "lng": 120.531006,
@@ -18879,7 +18884,7 @@
   {
     "iata": "CRK",
     "name": "Clark International Airport / Clark Air Base",
-    "city": "Mabalacat",
+    "city": "Manila",
     "country": "Philippines",
     "lat": 15.186,
     "lng": 120.559998,
@@ -18897,7 +18902,7 @@
   {
     "iata": "MNL",
     "name": "Ninoy Aquino International Airport",
-    "city": "Manila (Pasay)",
+    "city": "Metro Manila",
     "country": "Philippines",
     "lat": 14.5086,
     "lng": 121.019997,
@@ -18915,7 +18920,7 @@
   {
     "iata": "WNP",
     "name": "Naga Airport",
-    "city": "Naga",
+    "city": "Metro Naga",
     "country": "Philippines",
     "lat": 13.58489990234375,
     "lng": 123.2699966430664,
@@ -18924,7 +18929,7 @@
   {
     "iata": "SFS",
     "name": "Subic Bay International Airport / Naval Air Station Cubi Point",
-    "city": "Olongapo",
+    "city": "Subic Special Economic and Freeport Zone",
     "country": "Philippines",
     "lat": 14.794833,
     "lng": 120.271883,
@@ -18951,7 +18956,7 @@
   {
     "iata": "TAG",
     "name": "Bohol-Panglao International Airport",
-    "city": "Panglao",
+    "city": "Tagbilaran",
     "country": "Philippines",
     "lat": 9.573045,
     "lng": 123.770143,
@@ -18996,7 +19001,7 @@
   {
     "iata": "TBH",
     "name": "Tugdan Airport",
-    "city": "Tablas Island",
+    "city": "Alcantara",
     "country": "Philippines",
     "lat": 12.3109998703,
     "lng": 122.084999084,
@@ -19005,7 +19010,7 @@
   {
     "iata": "TAC",
     "name": "Daniel Z. Romualdez Airport",
-    "city": "Tacloban City",
+    "city": "Tacloban",
     "country": "Philippines",
     "lat": 11.227761,
     "lng": 125.027783,
@@ -19014,7 +19019,7 @@
   {
     "iata": "TUG",
     "name": "Tuguegarao Airport",
-    "city": "Tuguegarao City",
+    "city": "Tuguegarao",
     "country": "Philippines",
     "lat": 17.6433676823,
     "lng": 121.733150482,
@@ -19041,7 +19046,7 @@
   {
     "iata": "KRK",
     "name": "Kraków John Paul II International Airport",
-    "city": "Balice",
+    "city": "Kraków",
     "country": "Poland",
     "lat": 50.077702,
     "lng": 19.7848,
@@ -19068,7 +19073,7 @@
   {
     "iata": "RZE",
     "name": "Rzeszów-Jasionka Airport",
-    "city": "Jasionka",
+    "city": "Rzeszów",
     "country": "Poland",
     "lat": 50.109791,
     "lng": 22.024155,
@@ -19104,7 +19109,7 @@
   {
     "iata": "IEG",
     "name": "Zielona Góra-Babimost Airport",
-    "city": "Nowe Kramsko",
+    "city": "Zielona Góra",
     "country": "Poland",
     "lat": 52.1385,
     "lng": 15.7986,
@@ -19113,7 +19118,7 @@
   {
     "iata": "WMI",
     "name": "Warsaw Modlin Airport",
-    "city": "Nowy Dwór Mazowiecki",
+    "city": "Warsaw",
     "country": "Poland",
     "lat": 52.451099,
     "lng": 20.6518,
@@ -19140,7 +19145,7 @@
   {
     "iata": "SZZ",
     "name": "Solidarity Szczecin–Goleniów Airport",
-    "city": "Szczecin(Glewice)",
+    "city": "Szczecin",
     "country": "Poland",
     "lat": 53.584702,
     "lng": 14.9022,
@@ -19149,7 +19154,7 @@
   {
     "iata": "SZY",
     "name": "Olsztyn-Mazury Airport",
-    "city": "Szymany",
+    "city": "Szczytno",
     "country": "Poland",
     "lat": 53.481899,
     "lng": 20.9377,
@@ -19230,7 +19235,7 @@
   {
     "iata": "PIX",
     "name": "Pico Airport",
-    "city": "Pico Island",
+    "city": "Lajes do Pico",
     "country": "Portugal",
     "lat": 38.554298,
     "lng": -28.441299,
@@ -19302,7 +19307,7 @@
   {
     "iata": "PXO",
     "name": "Porto Santo Airport",
-    "city": "Vila Baleira",
+    "city": "Porto Santo",
     "country": "Portugal",
     "lat": 33.0733985901,
     "lng": -16.3500003815,
@@ -19365,7 +19370,7 @@
   {
     "iata": "MAZ",
     "name": "Eugenio Maria De Hostos Airport",
-    "city": "Mayaguez",
+    "city": "Mayagüez",
     "country": "Puerto Rico",
     "lat": 18.255699,
     "lng": -67.148499,
@@ -19419,7 +19424,7 @@
   {
     "iata": "PNR",
     "name": "Antonio Agostinho-Neto International Airport",
-    "city": "Pointe Noire",
+    "city": "Pointe-Noire",
     "country": "Republic of the Congo",
     "lat": -4.81603,
     "lng": 11.8866,
@@ -19437,7 +19442,7 @@
   {
     "iata": "RUN",
     "name": "Roland Garros Airport",
-    "city": "Sainte-Marie",
+    "city": "Saint-Denis",
     "country": "Réunion",
     "lat": -20.890087,
     "lng": 55.518894,
@@ -19464,7 +19469,7 @@
   {
     "iata": "GHV",
     "name": "Brașov-Ghimbav International Airport",
-    "city": "Brașov (Ghimbav)",
+    "city": "Brașov",
     "country": "Romania",
     "lat": 45.70558,
     "lng": 25.522871,
@@ -19509,7 +19514,7 @@
   {
     "iata": "IAS",
     "name": "Iaşi International Airport",
-    "city": "Iaşi",
+    "city": "Iași",
     "country": "Romania",
     "lat": 47.179633,
     "lng": 27.621431,
@@ -19527,7 +19532,7 @@
   {
     "iata": "OTP",
     "name": "Bucharest Henri Coandă International Airport",
-    "city": "Otopeni",
+    "city": "Bucharest",
     "country": "Romania",
     "lat": 44.571792,
     "lng": 26.103285,
@@ -19536,7 +19541,7 @@
   {
     "iata": "TGM",
     "name": "Târgu Mureş Transilvania International Airport",
-    "city": "Recea",
+    "city": "Târgu Mureș",
     "country": "Romania",
     "lat": 46.467701,
     "lng": 24.4125,
@@ -19572,7 +19577,7 @@
   {
     "iata": "BAY",
     "name": "Maramureș International Airport",
-    "city": "Tăuții-Măgherăuș",
+    "city": "Baia Mare",
     "country": "Romania",
     "lat": 47.658444,
     "lng": 23.464445,
@@ -19581,7 +19586,7 @@
   {
     "iata": "TSR",
     "name": "Timișoara Traian Vuia International Airport",
-    "city": "Timişoara",
+    "city": "Timiș County",
     "country": "Romania",
     "lat": 45.809898,
     "lng": 21.3379,
@@ -19593,7 +19598,8 @@
     "country": "Russia",
     "lat": 63.686901,
     "lng": 66.698601,
-    "timezone": "Asia/Yekaterinburg"
+    "timezone": "Asia/Yekaterinburg",
+    "city": "Beloyarsky"
   },
   {
     "iata": "ABA",
@@ -19625,7 +19631,7 @@
   {
     "iata": "PWE",
     "name": "Pevek Airport",
-    "city": "Apapelgino",
+    "city": "Pevek",
     "country": "Russia",
     "lat": 69.783302,
     "lng": 170.597,
@@ -19634,7 +19640,7 @@
   {
     "iata": "ARH",
     "name": "Talagi Airport",
-    "city": "Archangelsk",
+    "city": "Arkhangelsk",
     "country": "Russia",
     "lat": 64.60030364990234,
     "lng": 40.71670150756836,
@@ -19643,7 +19649,7 @@
   {
     "iata": "VVO",
     "name": "Vladivostok International Airport",
-    "city": "Artyom",
+    "city": "Vladivostok",
     "country": "Russia",
     "lat": 43.396256,
     "lng": 132.148155,
@@ -19679,7 +19685,7 @@
   {
     "iata": "OGZ",
     "name": "Vladikavkaz Beslan International Airport",
-    "city": "Beslan",
+    "city": "Vladikavkaz",
     "country": "Russia",
     "lat": 43.205101,
     "lng": 44.606602,
@@ -19688,7 +19694,7 @@
   {
     "iata": "BQS",
     "name": "Ignatyevo Airport",
-    "city": "Blagoveschensk",
+    "city": "Blagoveshchensk",
     "country": "Russia",
     "lat": 50.426723,
     "lng": 127.415502,
@@ -19742,7 +19748,7 @@
   {
     "iata": "ULY",
     "name": "Ulyanovsk Vostochny Airport",
-    "city": "Cherdakly",
+    "city": "Ulyanovsk",
     "country": "Russia",
     "lat": 54.401001,
     "lng": 48.8027,
@@ -19751,7 +19757,7 @@
   {
     "iata": "CEE",
     "name": "Cherepovets Airport",
-    "city": "Cherepovets",
+    "city": "Cherepovets Resurrection Monastery",
     "country": "Russia",
     "lat": 59.273601532,
     "lng": 38.015800476100004,
@@ -19760,7 +19766,7 @@
   {
     "iata": "CYX",
     "name": "Cherskiy Airport",
-    "city": "Cherskiy",
+    "city": "Chersky",
     "country": "Russia",
     "lat": 68.740601,
     "lng": 161.337997,
@@ -19778,7 +19784,7 @@
   {
     "iata": "CKH",
     "name": "Chokurdakh Airport",
-    "city": "Chokurdah",
+    "city": "Chokurdakh",
     "country": "Russia",
     "lat": 70.6231,
     "lng": 147.901993,
@@ -19877,7 +19883,7 @@
   {
     "iata": "KPW",
     "name": "Keperveem Airport",
-    "city": "Keperveem",
+    "city": "Bilibino",
     "country": "Russia",
     "lat": 67.845001,
     "lng": 166.139999,
@@ -20048,7 +20054,7 @@
   {
     "iata": "MRV",
     "name": "Mineralnye Vody Airport",
-    "city": "Mineralnyye Vody",
+    "city": "Mineralnye Vody",
     "country": "Russia",
     "lat": 44.225101,
     "lng": 43.081902,
@@ -20129,7 +20135,7 @@
   {
     "iata": "NNM",
     "name": "Naryan Mar Airport",
-    "city": "Naryan Mar",
+    "city": "Naryan-Mar",
     "country": "Russia",
     "lat": 67.639999,
     "lng": 53.121899,
@@ -20138,7 +20144,7 @@
   {
     "iata": "NER",
     "name": "Chulman Airport",
-    "city": "Neryungri",
+    "city": "Chulman",
     "country": "Russia",
     "lat": 56.913898468018,
     "lng": 124.91400146484,
@@ -20147,7 +20153,7 @@
   {
     "iata": "NLI",
     "name": "Nikolayevsk-na-Amure Airport",
-    "city": "Nikolayevsk-na-Amure Airport",
+    "city": "Nikolayevsk-on-Amur",
     "country": "Russia",
     "lat": 53.154999,
     "lng": 140.649994,
@@ -20408,7 +20414,7 @@
   {
     "iata": "OVS",
     "name": "Sovetskiy Airport",
-    "city": "Sovetskiy",
+    "city": "Sovetsky",
     "country": "Russia",
     "lat": 61.326622009277344,
     "lng": 63.60191345214844,
@@ -20426,7 +20432,7 @@
   {
     "iata": "LED",
     "name": "Pulkovo Airport",
-    "city": "St. Petersburg",
+    "city": "Saint Petersburg",
     "country": "Russia",
     "lat": 59.800301,
     "lng": 30.262501,
@@ -20444,7 +20450,7 @@
   {
     "iata": "IGT",
     "name": "Magas Airport",
-    "city": "Sunzha",
+    "city": "Magas",
     "country": "Russia",
     "lat": 43.323268,
     "lng": 45.012568,
@@ -20498,7 +20504,7 @@
   {
     "iata": "IAR",
     "name": "Golden Ring Yaroslavl International Airport",
-    "city": "Tunoshna",
+    "city": "Yaroslavl",
     "country": "Russia",
     "lat": 57.560699,
     "lng": 40.157398,
@@ -20534,7 +20540,7 @@
   {
     "iata": "UUD",
     "name": "Baikal International Airport",
-    "city": "Ulan Ude",
+    "city": "Ulan-Ude",
     "country": "Russia",
     "lat": 51.808614,
     "lng": 107.439652,
@@ -20597,7 +20603,7 @@
   {
     "iata": "VUS",
     "name": "Velikiy Ustyug Airport",
-    "city": "Velikiy Ustyug",
+    "city": "Veliky Ustyug",
     "country": "Russia",
     "lat": 60.7883,
     "lng": 46.259998,
@@ -20606,7 +20612,7 @@
   {
     "iata": "VYI",
     "name": "Vilyuisk Airport",
-    "city": "Vilyuisk",
+    "city": "Vilyuysk",
     "country": "Russia",
     "lat": 63.756668,
     "lng": 121.693336,
@@ -20642,7 +20648,7 @@
   {
     "iata": "PYJ",
     "name": "Polyarny Airport",
-    "city": "Yakutia",
+    "city": "Udachny",
     "country": "Russia",
     "lat": 66.400398,
     "lng": 112.029999,
@@ -20705,7 +20711,7 @@
   {
     "iata": "KME",
     "name": "Kamembe Airport",
-    "city": "Kamembe",
+    "city": "Cyangugu",
     "country": "Rwanda",
     "lat": -2.462239980697632,
     "lng": 28.907899856567383,
@@ -20723,7 +20729,7 @@
   {
     "iata": "SBH",
     "name": "St. Jean Airport",
-    "city": "Gustavia",
+    "city": "Saint Barthélemy",
     "country": "Saint Barthélemy",
     "lat": 17.904398,
     "lng": -62.843333,
@@ -20732,7 +20738,7 @@
   {
     "iata": "ASI",
     "name": "RAF Ascension Island",
-    "city": "Cat Hill",
+    "city": "Georgetown",
     "country": "Saint Helena, Ascension and Tristan da Cunha",
     "lat": -7.970179,
     "lng": -14.392744,
@@ -20777,7 +20783,7 @@
   {
     "iata": "UVF",
     "name": "Hewanorra International Airport",
-    "city": "Vieux Fort",
+    "city": "Vieux Fort Quarter",
     "country": "Saint Lucia",
     "lat": 13.7332,
     "lng": -60.952599,
@@ -20786,7 +20792,7 @@
   {
     "iata": "SFG",
     "name": "Grand Case-l'Espérance Airport",
-    "city": "Grand Case",
+    "city": "Saint Martin",
     "country": "Saint Martin",
     "lat": 18.100057,
     "lng": -63.047444,
@@ -20867,7 +20873,7 @@
   {
     "iata": "PCP",
     "name": "Principe Airport",
-    "city": "São Tomé & Príncipe",
+    "city": "Príncipe",
     "country": "São Tomé and Principe",
     "lat": 1.661155,
     "lng": 7.411081,
@@ -20885,7 +20891,7 @@
   {
     "iata": "DMM",
     "name": "King Fahd International Airport",
-    "city": "Ad Dammam",
+    "city": "Dammam",
     "country": "Saudi Arabia",
     "lat": 26.4691,
     "lng": 49.798209,
@@ -20894,7 +20900,7 @@
   {
     "iata": "EJH",
     "name": "Al Wajh Domestic Airport",
-    "city": "Al Wajh",
+    "city": "Al Wajh governorate",
     "country": "Saudi Arabia",
     "lat": 26.198601,
     "lng": 36.476398,
@@ -20903,7 +20909,7 @@
   {
     "iata": "ABT",
     "name": "King Saud Bin Abdulaziz (Al Baha) Airport",
-    "city": "Al-Baha",
+    "city": "Al Bahah",
     "country": "Saudi Arabia",
     "lat": 20.298506,
     "lng": 41.636153,
@@ -20912,7 +20918,7 @@
   {
     "iata": "AJF",
     "name": "Al-Jawf International Airport",
-    "city": "Al-Jawf",
+    "city": "Sakakah",
     "country": "Saudi Arabia",
     "lat": 29.783301,
     "lng": 40.100905,
@@ -20939,7 +20945,7 @@
   {
     "iata": "BHH",
     "name": "Bisha Airport",
-    "city": "Bisha",
+    "city": "Bisha governorate",
     "country": "Saudi Arabia",
     "lat": 19.9844,
     "lng": 42.620899,
@@ -20948,7 +20954,7 @@
   {
     "iata": "DWD",
     "name": "Dawadmi Domestic Airport",
-    "city": "Dawadmi",
+    "city": "Dawadmi governorate",
     "country": "Saudi Arabia",
     "lat": 24.4499,
     "lng": 44.121201,
@@ -20957,7 +20963,7 @@
   {
     "iata": "URY",
     "name": "Gurayat Domestic Airport",
-    "city": "Gurayat",
+    "city": "Qurayyat governorate",
     "country": "Saudi Arabia",
     "lat": 31.412413,
     "lng": 37.278898,
@@ -20966,7 +20972,7 @@
   {
     "iata": "HAS",
     "name": "Hail International Airport",
-    "city": "Hail",
+    "city": "Ha'il",
     "country": "Saudi Arabia",
     "lat": 27.437901,
     "lng": 41.686298,
@@ -20984,7 +20990,7 @@
   {
     "iata": "HOF",
     "name": "Al-Ahsa International Airport",
-    "city": "Hofuf",
+    "city": "Al-Ahsa governorate",
     "country": "Saudi Arabia",
     "lat": 25.285299,
     "lng": 49.485199,
@@ -21011,7 +21017,7 @@
   {
     "iata": "KMC",
     "name": "King Khaled Military City Airport",
-    "city": "King Khaled Military City",
+    "city": "Hafar Al-Batin",
     "country": "Saudi Arabia",
     "lat": 27.9009,
     "lng": 45.528198,
@@ -21047,7 +21053,7 @@
   {
     "iata": "ELQ",
     "name": "Prince Naif bin Abdulaziz International Airport",
-    "city": "Qassim",
+    "city": "Al-Qassim",
     "country": "Saudi Arabia",
     "lat": 26.302799,
     "lng": 43.774399,
@@ -21083,7 +21089,7 @@
   {
     "iata": "SHW",
     "name": "Sharurah Domestic Airport",
-    "city": "Sharurah",
+    "city": "Sharurah governorate",
     "country": "Saudi Arabia",
     "lat": 17.4669,
     "lng": 47.121399,
@@ -21101,7 +21107,7 @@
   {
     "iata": "TIF",
     "name": "Taif International Airport",
-    "city": "Taif",
+    "city": "Ta'if",
     "country": "Saudi Arabia",
     "lat": 21.484739,
     "lng": 40.544074,
@@ -21119,7 +21125,7 @@
   {
     "iata": "WAE",
     "name": "Wadi Al Dawasir Domestic Airport",
-    "city": "Wadi Al Dawasir",
+    "city": "Wadi ad-Dawasir governorate",
     "country": "Saudi Arabia",
     "lat": 20.504299,
     "lng": 45.1996,
@@ -21182,7 +21188,7 @@
   {
     "iata": "PRI",
     "name": "Praslin Island Airport",
-    "city": "Praslin Island",
+    "city": "Praslin",
     "country": "Seychelles",
     "lat": -4.319256,
     "lng": 55.691561,
@@ -21200,7 +21206,7 @@
   {
     "iata": "FNA",
     "name": "Lungi International Airport",
-    "city": "Freetown (Lungi-Town)",
+    "city": "Freetown",
     "country": "Sierra Leone",
     "lat": 8.61644,
     "lng": -13.1955,
@@ -21209,7 +21215,7 @@
   {
     "iata": "XSP",
     "name": "Seletar Airport",
-    "city": "Seletar",
+    "city": "Singapore",
     "country": "Singapore",
     "lat": 1.41555,
     "lng": 103.86673,
@@ -21218,7 +21224,7 @@
   {
     "iata": "SXM",
     "name": "Princess Juliana International Airport",
-    "city": "Sint Maarten",
+    "city": "Philipsburg",
     "country": "Sint Maarten",
     "lat": 18.041,
     "lng": -63.108898,
@@ -21272,7 +21278,7 @@
   {
     "iata": "LJU",
     "name": "Ljubljana Jože Pučnik Airport",
-    "city": "Zgornji Brnik",
+    "city": "Ljubljana",
     "country": "Slovenia",
     "lat": 46.223701,
     "lng": 14.4576,
@@ -21371,7 +21377,7 @@
   {
     "iata": "PLZ",
     "name": "Chief Dawid Stuurman International Airport",
-    "city": "Gqeberha (Port Elizabeth)",
+    "city": "Gqeberha",
     "country": "South Africa",
     "lat": -33.989715,
     "lng": 25.617353,
@@ -21407,7 +21413,7 @@
   {
     "iata": "MBD",
     "name": "George Dick Montshioa Airport",
-    "city": "Mafeking",
+    "city": "Mahikeng",
     "country": "South Africa",
     "lat": -25.798401,
     "lng": 25.548,
@@ -21497,7 +21503,7 @@
   {
     "iata": "SZK",
     "name": "Skukuza Airport",
-    "city": "Skukuza",
+    "city": "Kruger National Park",
     "country": "South Africa",
     "lat": -24.96085,
     "lng": 31.588587,
@@ -21542,7 +21548,7 @@
   {
     "iata": "YNY",
     "name": "Yangyang International Airport",
-    "city": "Gonghang-ro",
+    "city": "Yangyang County",
     "country": "South Korea",
     "lat": 38.060481,
     "lng": 128.669822,
@@ -21569,7 +21575,7 @@
   {
     "iata": "CJU",
     "name": "Jeju International Airport",
-    "city": "Jeju City",
+    "city": "Jeju",
     "country": "South Korea",
     "lat": 33.512058,
     "lng": 126.492548,
@@ -21578,7 +21584,7 @@
   {
     "iata": "MWX",
     "name": "Muan International Airport",
-    "city": "Muan (Piseo-ri)",
+    "city": "South Jeolla",
     "country": "South Korea",
     "lat": 34.991406,
     "lng": 126.382814,
@@ -21614,7 +21620,7 @@
   {
     "iata": "ICN",
     "name": "Incheon International Airport",
-    "city": "Seoul",
+    "city": "Incheon",
     "country": "South Korea",
     "lat": 37.469101,
     "lng": 126.450996,
@@ -21677,7 +21683,7 @@
   {
     "iata": "VIT",
     "name": "Vitoria Airport",
-    "city": "Alava",
+    "city": "Vitoria-Gasteiz",
     "country": "Spain",
     "lat": 42.882801,
     "lng": -2.72447,
@@ -21749,7 +21755,7 @@
   {
     "iata": "RMU",
     "name": "Region of Murcia International Airport",
-    "city": "Corvera",
+    "city": "Region of Murcia",
     "country": "Spain",
     "lat": 37.802852,
     "lng": -1.124884,
@@ -21758,7 +21764,7 @@
   {
     "iata": "LCG",
     "name": "A Coruña Airport",
-    "city": "Culleredo",
+    "city": "A Coruña",
     "country": "Spain",
     "lat": 43.302101,
     "lng": -8.37726,
@@ -21767,7 +21773,7 @@
   {
     "iata": "VDE",
     "name": "El Hierro Airport",
-    "city": "El Hierro Island",
+    "city": "El Hierro",
     "country": "Spain",
     "lat": 27.8148,
     "lng": -17.8871,
@@ -21776,7 +21782,7 @@
   {
     "iata": "FUE",
     "name": "Fuerteventura Airport",
-    "city": "El Matorral",
+    "city": "Fuerteventura",
     "country": "Spain",
     "lat": 28.4527,
     "lng": -13.8638,
@@ -21794,7 +21800,7 @@
   {
     "iata": "LPA",
     "name": "Gran Canaria Airport",
-    "city": "Gran Canaria Island",
+    "city": "Las Palmas de Gran Canaria",
     "country": "Spain",
     "lat": 27.9319,
     "lng": -15.3866,
@@ -21812,7 +21818,7 @@
   {
     "iata": "EAS",
     "name": "San Sebastián Airport",
-    "city": "Hondarribia",
+    "city": "San Sebastián",
     "country": "Spain",
     "lat": 43.356499,
     "lng": -1.79061,
@@ -21821,7 +21827,7 @@
   {
     "iata": "IBZ",
     "name": "Ibiza Airport",
-    "city": "Ibiza (Eivissa)",
+    "city": "Ibiza",
     "country": "Spain",
     "lat": 38.872898,
     "lng": 1.37312,
@@ -21839,7 +21845,7 @@
   {
     "iata": "LEU",
     "name": "Pirineus - la Seu d'Urgel Airport",
-    "city": "La Seu d'Urgell Pyrenees and Andorra",
+    "city": "Andorra",
     "country": "Spain",
     "lat": 42.3386,
     "lng": 1.40917,
@@ -21848,7 +21854,7 @@
   {
     "iata": "LEN",
     "name": "León Airport",
-    "city": "La Virgen del Camino",
+    "city": "León",
     "country": "Spain",
     "lat": 42.590709,
     "lng": -5.653406,
@@ -21884,7 +21890,7 @@
   {
     "iata": "MAH",
     "name": "Menorca Airport",
-    "city": "Mahón (Maó)",
+    "city": "Maó",
     "country": "Spain",
     "lat": 39.862598,
     "lng": 4.21865,
@@ -21911,7 +21917,7 @@
   {
     "iata": "PMI",
     "name": "Palma de Mallorca Airport",
-    "city": "Palma de Mallorca",
+    "city": "Palma",
     "country": "Spain",
     "lat": 39.551701,
     "lng": 2.73881,
@@ -21929,7 +21935,7 @@
   {
     "iata": "OVD",
     "name": "Asturias Airport",
-    "city": "Ranón",
+    "city": "Oviedo",
     "country": "Spain",
     "lat": 43.563599,
     "lng": -6.03462,
@@ -21992,7 +21998,7 @@
   {
     "iata": "SPC",
     "name": "La Palma Airport",
-    "city": "Sta Cruz de la Palma, La Palma Island",
+    "city": "Santa Cruz de La Palma",
     "country": "Spain",
     "lat": 28.626499,
     "lng": -17.7556,
@@ -22082,7 +22088,7 @@
   {
     "iata": "KCT",
     "name": "Koggala Airport",
-    "city": "Galle",
+    "city": "Koggala",
     "country": "Sri Lanka",
     "lat": 5.993680000305176,
     "lng": 80.32029724121094,
@@ -22100,7 +22106,7 @@
   {
     "iata": "HRI",
     "name": "Mattala Rajapaksa International Airport",
-    "city": "Mattala",
+    "city": "Hambantota",
     "country": "Sri Lanka",
     "lat": 6.283878,
     "lng": 81.124163,
@@ -22127,7 +22133,7 @@
   {
     "iata": "ELF",
     "name": "El Fasher Airport",
-    "city": "El Fasher",
+    "city": "Al-Fashir",
     "country": "Sudan",
     "lat": 13.614899635314941,
     "lng": 25.324600219726562,
@@ -22208,7 +22214,7 @@
   {
     "iata": "AJR",
     "name": "Arvidsjaur Airport",
-    "city": "Arvidsjaur",
+    "city": "Arvidsjaur Municipality",
     "country": "Sweden",
     "lat": 65.59030151367188,
     "lng": 19.28190040588379,
@@ -22217,7 +22223,7 @@
   {
     "iata": "BLE",
     "name": "Dala Airport",
-    "city": "Borlange",
+    "city": "Borlänge",
     "country": "Sweden",
     "lat": 60.422001,
     "lng": 15.5152,
@@ -22235,7 +22241,7 @@
   {
     "iata": "GOT",
     "name": "Göteborg Landvetter Airport",
-    "city": "Göteborg",
+    "city": "Gothenburg",
     "country": "Sweden",
     "lat": 57.6628,
     "lng": 12.2798,
@@ -22271,7 +22277,7 @@
   {
     "iata": "KSD",
     "name": "Karlstad Airport",
-    "city": "Karlstad",
+    "city": "Karlstad Municipality",
     "country": "Sweden",
     "lat": 59.444698,
     "lng": 13.3374,
@@ -22325,7 +22331,7 @@
   {
     "iata": "SCR",
     "name": "Scandinavian Mountains Airport",
-    "city": "Malung-Sälen",
+    "city": "Trysil Municipality",
     "country": "Sweden",
     "lat": 61.16508,
     "lng": 12.83352,
@@ -22352,7 +22358,7 @@
   {
     "iata": "NYO",
     "name": "Stockholm Skavsta Airport",
-    "city": "Nyköping",
+    "city": "Stockholm",
     "country": "Sweden",
     "lat": 58.789656,
     "lng": 16.911479,
@@ -22361,7 +22367,7 @@
   {
     "iata": "KRF",
     "name": "Kramfors-Sollefteå Höga Kusten Airport",
-    "city": "Nyland",
+    "city": "Kramfors",
     "country": "Sweden",
     "lat": 63.048599,
     "lng": 17.7689,
@@ -22433,7 +22439,7 @@
   {
     "iata": "VST",
     "name": "Stockholm Västerås Airport",
-    "city": "Stockholm / Västerås",
+    "city": "Stockholm",
     "country": "Sweden",
     "lat": 59.589401,
     "lng": 16.6336,
@@ -22442,7 +22448,7 @@
   {
     "iata": "SDL",
     "name": "Sundsvall-Härnösand Airport",
-    "city": "Sundsvall/ Härnösand",
+    "city": "Timrå Municipality",
     "country": "Sweden",
     "lat": 62.528099060058594,
     "lng": 17.443899154663086,
@@ -22505,7 +22511,7 @@
   {
     "iata": "LUG",
     "name": "Lugano Airport",
-    "city": "Agno",
+    "city": "Lugano",
     "country": "Switzerland",
     "lat": 46.004299,
     "lng": 8.91058,
@@ -22577,7 +22583,7 @@
   {
     "iata": "MFK",
     "name": "Matsu Beigan Airport",
-    "city": "Matsu (Beigan)",
+    "city": "Beigan Township",
     "country": "Taiwan",
     "lat": 26.22414,
     "lng": 120.002679,
@@ -22586,7 +22592,7 @@
   {
     "iata": "LZN",
     "name": "Matsu Nangan Airport",
-    "city": "Matsu (Nangan)",
+    "city": "Nangan Township",
     "country": "Taiwan",
     "lat": 26.159656,
     "lng": 119.958376,
@@ -22613,7 +22619,7 @@
   {
     "iata": "TNN",
     "name": "Tainan International Airport / Tainan Air Base",
-    "city": "Tainan (Rende)",
+    "city": "Tainan",
     "country": "Taiwan",
     "lat": 22.950399,
     "lng": 120.206001,
@@ -22667,7 +22673,7 @@
   {
     "iata": "JRO",
     "name": "Kilimanjaro International Airport",
-    "city": "Arusha",
+    "city": "Kilimanjaro",
     "country": "Tanzania",
     "lat": -3.427049,
     "lng": 37.07353,
@@ -22730,7 +22736,7 @@
   {
     "iata": "ZNZ",
     "name": "Abeid Amani Karume International Airport",
-    "city": "Zanzibar",
+    "city": "Zanzibar City",
     "country": "Tanzania",
     "lat": -6.22202,
     "lng": 39.224899,
@@ -22757,7 +22763,7 @@
   {
     "iata": "BFV",
     "name": "Buri Ram Airport",
-    "city": "Buriram",
+    "city": "Buri Ram",
     "country": "Thailand",
     "lat": 15.2295,
     "lng": 103.252998,
@@ -22811,7 +22817,7 @@
   {
     "iata": "KKC",
     "name": "Khon Kaen Airport",
-    "city": "Khon Kaen",
+    "city": "Khon Kaen Ram Hospital",
     "country": "Thailand",
     "lat": 16.466600418099997,
     "lng": 102.783996582,
@@ -22829,7 +22835,7 @@
   {
     "iata": "TDX",
     "name": "Trat Airport",
-    "city": "Laem Ngop",
+    "city": "Trat",
     "country": "Thailand",
     "lat": 12.2746,
     "lng": 102.319,
@@ -22838,7 +22844,7 @@
   {
     "iata": "LPT",
     "name": "Lampang Airport",
-    "city": "Lampang",
+    "city": "Lampang horse carriage",
     "country": "Thailand",
     "lat": 18.27090072631836,
     "lng": 99.50420379638672,
@@ -22874,7 +22880,7 @@
   {
     "iata": "USM",
     "name": "Samui International Airport",
-    "city": "Na Thon (Ko Samui Island)",
+    "city": "Ko Samui",
     "country": "Thailand",
     "lat": 9.54779,
     "lng": 100.061996,
@@ -22901,7 +22907,7 @@
   {
     "iata": "NNT",
     "name": "Nan Airport",
-    "city": "Nan",
+    "city": "Mueang Nan",
     "country": "Thailand",
     "lat": 18.807899475097656,
     "lng": 100.78299713134766,
@@ -22946,7 +22952,7 @@
   {
     "iata": "UNN",
     "name": "Ranong Airport",
-    "city": "Ranong",
+    "city": "Mueang Ranong",
     "country": "Thailand",
     "lat": 9.77762,
     "lng": 98.585503,
@@ -22964,7 +22970,7 @@
   {
     "iata": "ROI",
     "name": "Roi Et Airport",
-    "city": "Roi Et",
+    "city": "Thawat Buri",
     "country": "Thailand",
     "lat": 16.1168,
     "lng": 103.774002,
@@ -22991,7 +22997,7 @@
   {
     "iata": "URT",
     "name": "Surat Thani Airport",
-    "city": "Surat Thani",
+    "city": "Surat Thani United F.C.",
     "country": "Thailand",
     "lat": 9.13259983063,
     "lng": 99.135597229,
@@ -23018,7 +23024,7 @@
   {
     "iata": "UBP",
     "name": "Ubon Ratchathani Airport",
-    "city": "Ubon Ratchathani",
+    "city": "Candle festival",
     "country": "Thailand",
     "lat": 15.2512998581,
     "lng": 104.870002747,
@@ -23090,7 +23096,7 @@
   {
     "iata": "TBU",
     "name": "Fua'amotu International Airport",
-    "city": "Nuku'alofa",
+    "city": "Nukuʻalofa",
     "country": "Tonga",
     "lat": -21.241438,
     "lng": -175.149164,
@@ -23135,7 +23141,7 @@
   {
     "iata": "DJE",
     "name": "Djerba Zarzis International Airport",
-    "city": "Mellita",
+    "city": "Djerba",
     "country": "Tunisia",
     "lat": 33.875495,
     "lng": 10.777084,
@@ -23171,7 +23177,7 @@
   {
     "iata": "TOE",
     "name": "Tozeur Nefta International Airport",
-    "city": "Tozeur",
+    "city": "Nafta",
     "country": "Tunisia",
     "lat": 33.939701080322266,
     "lng": 8.110560417175293,
@@ -23207,7 +23213,7 @@
   {
     "iata": "KZR",
     "name": "Zafer Airport",
-    "city": "Altıntaş",
+    "city": "Kütahya",
     "country": "Turkey",
     "lat": 39.111107,
     "lng": 30.130405,
@@ -23315,7 +23321,7 @@
   {
     "iata": "DNZ",
     "name": "Çardak Airport",
-    "city": "Denizli",
+    "city": "Çaltı",
     "country": "Turkey",
     "lat": 37.7855987549,
     "lng": 29.7012996674,
@@ -23333,7 +23339,7 @@
   {
     "iata": "EDO",
     "name": "Balıkesir Koca Seyit Airport",
-    "city": "Edremit",
+    "city": "Balıkesir",
     "country": "Turkey",
     "lat": 39.552533,
     "lng": 27.010192,
@@ -23387,7 +23393,7 @@
   {
     "iata": "ADB",
     "name": "Adnan Menderes International Airport",
-    "city": "Gaziemir",
+    "city": "İzmir",
     "country": "Turkey",
     "lat": 38.2924,
     "lng": 27.157,
@@ -23405,7 +23411,7 @@
   {
     "iata": "YKO",
     "name": "Hakkari Yüksekova Airport",
-    "city": "Hakkari",
+    "city": "Hakkâri",
     "country": "Turkey",
     "lat": 37.5497,
     "lng": 44.2381,
@@ -23522,7 +23528,7 @@
   {
     "iata": "RZV",
     "name": "Rize–Artvin Airport",
-    "city": "Rize",
+    "city": "Artvin Province",
     "country": "Turkey",
     "lat": 41.179766,
     "lng": 40.848802,
@@ -23567,7 +23573,7 @@
   {
     "iata": "NKT",
     "name": "Şırnak Şerafettin Elçi Airport",
-    "city": "Şırnak",
+    "city": "Şırnak Province",
     "country": "Turkey",
     "lat": 37.3647,
     "lng": 42.0582,
@@ -23576,7 +23582,7 @@
   {
     "iata": "COV",
     "name": "Çukurova International Airport",
-    "city": "Tarsus",
+    "city": "Adana Province",
     "country": "Turkey",
     "lat": 36.891478,
     "lng": 35.071235,
@@ -23621,7 +23627,7 @@
   {
     "iata": "ONQ",
     "name": "Zonguldak Çaycuma Airport",
-    "city": "Zonguldak",
+    "city": "Karadeniz Ereğli",
     "country": "Turkey",
     "lat": 41.506401,
     "lng": 32.0886,
@@ -23675,7 +23681,7 @@
   {
     "iata": "KRW",
     "name": "Turkmenbaşy International Airport",
-    "city": "Turkmenbaşy",
+    "city": "Türkmenbaşy",
     "country": "Turkmenistan",
     "lat": 40.062833,
     "lng": 53.005085,
@@ -23738,7 +23744,7 @@
   {
     "iata": "STX",
     "name": "Henry E. Rohlsen Airport",
-    "city": "Christiansted",
+    "city": "Saint Croix",
     "country": "U.S. Virgin Islands",
     "lat": 17.701413,
     "lng": -64.802608,
@@ -23765,7 +23771,7 @@
   {
     "iata": "ULU",
     "name": "Gulu Airport",
-    "city": "Gulu",
+    "city": "Gulu City",
     "country": "Uganda",
     "lat": 2.8055601119995117,
     "lng": 32.27180099487305,
@@ -23801,7 +23807,7 @@
   {
     "iata": "DWC",
     "name": "Al Maktoum International Airport",
-    "city": "Dubai(Jebel Ali)",
+    "city": "Dubai",
     "country": "United Arab Emirates",
     "lat": 24.896171,
     "lng": 55.16235,
@@ -23846,7 +23852,7 @@
   {
     "iata": "TRE",
     "name": "Tiree Airport",
-    "city": "Balemartine, Argyll and Bute",
+    "city": "Tiree",
     "country": "United Kingdom",
     "lat": 56.499199,
     "lng": -6.86917,
@@ -23855,7 +23861,7 @@
   {
     "iata": "BEB",
     "name": "Benbecula Airport",
-    "city": "Balivanich, Eilean Siar",
+    "city": "Benbecula",
     "country": "United Kingdom",
     "lat": 57.481098,
     "lng": -7.36278,
@@ -23882,7 +23888,7 @@
   {
     "iata": "BHX",
     "name": "Birmingham Airport",
-    "city": "Birmingham, West Midlands",
+    "city": "Birmingham",
     "country": "United Kingdom",
     "lat": 52.453899,
     "lng": -1.74803,
@@ -23927,7 +23933,7 @@
   {
     "iata": "MME",
     "name": "Teesside International Airport",
-    "city": "Darlington, Durham",
+    "city": "North East England",
     "country": "United Kingdom",
     "lat": 54.509201,
     "lng": -1.42941,
@@ -23936,7 +23942,7 @@
   {
     "iata": "LDY",
     "name": "City of Derry Airport",
-    "city": "Derry, Derry and Strabane",
+    "city": "Derry",
     "country": "United Kingdom",
     "lat": 55.042801,
     "lng": -7.16111,
@@ -23963,7 +23969,7 @@
   {
     "iata": "BRR",
     "name": "Barra Airport",
-    "city": "Eoligarry, Eilean Siar",
+    "city": "Barra",
     "country": "United Kingdom",
     "lat": 57.0228,
     "lng": -7.44306,
@@ -23972,7 +23978,7 @@
   {
     "iata": "EXT",
     "name": "Exeter International Airport",
-    "city": "Exeter, Devon",
+    "city": "Exeter",
     "country": "United Kingdom",
     "lat": 50.734261,
     "lng": -3.413984,
@@ -23990,7 +23996,7 @@
   {
     "iata": "HUY",
     "name": "Humberside Airport",
-    "city": "Grimsby, Lincolnshire",
+    "city": "East Riding of Yorkshire",
     "country": "United Kingdom",
     "lat": 53.576152,
     "lng": -0.34954,
@@ -23999,7 +24005,7 @@
   {
     "iata": "EDI",
     "name": "Edinburgh Airport",
-    "city": "Ingliston, Edinburgh",
+    "city": "Edinburgh",
     "country": "United Kingdom",
     "lat": 55.950145,
     "lng": -3.372288,
@@ -24008,7 +24014,7 @@
   {
     "iata": "INV",
     "name": "Inverness Airport",
-    "city": "Inverness, Highland",
+    "city": "Inverness",
     "country": "United Kingdom",
     "lat": 57.5425,
     "lng": -4.0475,
@@ -24017,7 +24023,7 @@
   {
     "iata": "ILY",
     "name": "Islay Airport",
-    "city": "Isle of Islay, Argyll and Bute",
+    "city": "Islay",
     "country": "United Kingdom",
     "lat": 55.682708,
     "lng": -6.257525,
@@ -24026,7 +24032,7 @@
   {
     "iata": "KOI",
     "name": "Kirkwall Airport",
-    "city": "Kirkwall, Orkney Islands",
+    "city": "Mainland",
     "country": "United Kingdom",
     "lat": 58.957903,
     "lng": -2.905077,
@@ -24035,7 +24041,7 @@
   {
     "iata": "LBA",
     "name": "Leeds Bradford Airport",
-    "city": "Leeds, West Yorkshire",
+    "city": "Leeds",
     "country": "United Kingdom",
     "lat": 53.865898,
     "lng": -1.66057,
@@ -24044,7 +24050,7 @@
   {
     "iata": "LSI",
     "name": "Sumburgh Airport",
-    "city": "Lerwick, Shetland",
+    "city": "Shetland Islands",
     "country": "United Kingdom",
     "lat": 59.878899,
     "lng": -1.29556,
@@ -24080,7 +24086,7 @@
   {
     "iata": "STN",
     "name": "London Stansted Airport",
-    "city": "London, Essex",
+    "city": "London",
     "country": "United Kingdom",
     "lat": 51.884998,
     "lng": 0.235,
@@ -24089,7 +24095,7 @@
   {
     "iata": "LTN",
     "name": "London Luton Airport",
-    "city": "Luton, Luton",
+    "city": "London",
     "country": "United Kingdom",
     "lat": 51.874699,
     "lng": -0.368333,
@@ -24098,7 +24104,7 @@
   {
     "iata": "MAN",
     "name": "Manchester Airport",
-    "city": "Manchester, Greater Manchester",
+    "city": "Manchester",
     "country": "United Kingdom",
     "lat": 53.349375,
     "lng": -2.279521,
@@ -24107,7 +24113,7 @@
   {
     "iata": "NCL",
     "name": "Newcastle International Airport",
-    "city": "Newcastle upon Tyne, Tyne and Wear",
+    "city": "Tyne and Wear",
     "country": "United Kingdom",
     "lat": 55.037958,
     "lng": -1.689577,
@@ -24116,7 +24122,7 @@
   {
     "iata": "NQY",
     "name": "Cornwall Airport Newquay",
-    "city": "Newquay, Cornwall",
+    "city": "Newquay",
     "country": "United Kingdom",
     "lat": 50.440601,
     "lng": -4.99541,
@@ -24125,7 +24131,7 @@
   {
     "iata": "NWI",
     "name": "Norwich Airport",
-    "city": "Norwich, Norfolk",
+    "city": "Norwich",
     "country": "United Kingdom",
     "lat": 52.6758,
     "lng": 1.28278,
@@ -24134,7 +24140,7 @@
   {
     "iata": "EMA",
     "name": "East Midlands Airport",
-    "city": "Nottingham, Leicestershire",
+    "city": "Nottingham",
     "country": "United Kingdom",
     "lat": 52.8311,
     "lng": -1.32806,
@@ -24143,7 +24149,7 @@
   {
     "iata": "PIK",
     "name": "Glasgow Prestwick Airport",
-    "city": "Prestwick, South Ayrshire",
+    "city": "Glasgow",
     "country": "United Kingdom",
     "lat": 55.501499,
     "lng": -4.577182,
@@ -24161,7 +24167,7 @@
   {
     "iata": "SEN",
     "name": "London Southend Airport",
-    "city": "Southend-on-Sea, Essex",
+    "city": "London",
     "country": "United Kingdom",
     "lat": 51.570562,
     "lng": 0.693627,
@@ -24170,7 +24176,7 @@
   {
     "iata": "SYY",
     "name": "Stornoway Airport",
-    "city": "Stornoway, Western Isles",
+    "city": "Stornoway",
     "country": "United Kingdom",
     "lat": 58.215599,
     "lng": -6.33111,
@@ -24206,7 +24212,7 @@
   {
     "iata": "ADK",
     "name": "Adak Airport",
-    "city": "Adak",
+    "city": "Adak Island",
     "country": "United States",
     "lat": 51.883564,
     "lng": -176.642783,
@@ -24278,7 +24284,7 @@
   {
     "iata": "ABE",
     "name": "Lehigh Valley International Airport",
-    "city": "Allentown/Bethlehem",
+    "city": "Lehigh Valley",
     "country": "United States",
     "lat": 40.651773,
     "lng": -75.442797,
@@ -24386,7 +24392,7 @@
   {
     "iata": "ACV",
     "name": "California Redwood Coast-Humboldt County Airport",
-    "city": "Arcata/Eureka",
+    "city": "Humboldt County",
     "country": "United States",
     "lat": 40.978101,
     "lng": -124.109,
@@ -24494,7 +24500,7 @@
   {
     "iata": "BHB",
     "name": "Hancock County-Bar Harbor Airport",
-    "city": "Bar Harbor",
+    "city": "Hancock County",
     "country": "United States",
     "lat": 44.45000076,
     "lng": -68.3615036,
@@ -24521,7 +24527,7 @@
   {
     "iata": "BPT",
     "name": "Jack Brooks Regional Airport",
-    "city": "Beaumont/Port Arthur",
+    "city": "Beaumont",
     "country": "United States",
     "lat": 29.9508,
     "lng": -94.020699,
@@ -24530,7 +24536,7 @@
   {
     "iata": "BKW",
     "name": "Raleigh County Memorial Airport",
-    "city": "Beaver",
+    "city": "Beckley",
     "country": "United States",
     "lat": 37.7873,
     "lng": -81.124199,
@@ -24620,7 +24626,7 @@
   {
     "iata": "BMI",
     "name": "Central Illinois Regional Airport at Bloomington-Normal",
-    "city": "Bloomington/Normal",
+    "city": "Bloomington",
     "country": "United States",
     "lat": 40.4771,
     "lng": -88.915901,
@@ -24629,7 +24635,7 @@
   {
     "iata": "TRI",
     "name": "Tri-Cities Regional TN/VA Airport",
-    "city": "Blountville",
+    "city": "Tri-Cities",
     "country": "United States",
     "lat": 36.475201,
     "lng": -82.407401,
@@ -24692,7 +24698,7 @@
   {
     "iata": "CKB",
     "name": "North Central West Virginia Airport",
-    "city": "Bridgeport",
+    "city": "Clarksburg",
     "country": "United States",
     "lat": 39.2966,
     "lng": -80.228104,
@@ -24890,7 +24896,7 @@
   {
     "iata": "RFD",
     "name": "Chicago Rockford International Airport",
-    "city": "Chicago/Rockford",
+    "city": "Rockford",
     "country": "United States",
     "lat": 42.1954,
     "lng": -89.097198,
@@ -24908,7 +24914,7 @@
   {
     "iata": "CVG",
     "name": "Cincinnati Northern Kentucky International Airport",
-    "city": "Cincinnati / Covington",
+    "city": "Cincinnati",
     "country": "United States",
     "lat": 39.048801,
     "lng": -84.667801,
@@ -25016,7 +25022,7 @@
   {
     "iata": "GTR",
     "name": "Golden Triangle Regional Airport",
-    "city": "Columbus/W Point/Starkville",
+    "city": "Columbus",
     "country": "United States",
     "lat": 33.450298,
     "lng": -88.5914,
@@ -25025,7 +25031,7 @@
   {
     "iata": "CCR",
     "name": "Buchanan Field",
-    "city": "Concord",
+    "city": "Contra Costa County",
     "country": "United States",
     "lat": 37.9897,
     "lng": -122.056999,
@@ -25223,7 +25229,7 @@
   {
     "iata": "DUJ",
     "name": "DuBois Regional Airport",
-    "city": "Dubois",
+    "city": "DuBois",
     "country": "United States",
     "lat": 41.17829895,
     "lng": -78.8986969,
@@ -25259,7 +25265,7 @@
   {
     "iata": "EGE",
     "name": "Eagle County Regional Airport",
-    "city": "Eagle",
+    "city": "Eagle-Vail",
     "country": "United States",
     "lat": 39.64260101,
     "lng": -106.9179993,
@@ -25322,7 +25328,7 @@
   {
     "iata": "ELM",
     "name": "Elmira Corning Regional Airport",
-    "city": "Elmira/Corning",
+    "city": "Elmira",
     "country": "United States",
     "lat": 42.1599006652832,
     "lng": -76.8916015625,
@@ -25385,7 +25391,7 @@
   {
     "iata": "TTN",
     "name": "Trenton Mercer Airport",
-    "city": "Ewing Township",
+    "city": "Trenton",
     "country": "United States",
     "lat": 40.276699,
     "lng": -74.813499,
@@ -25412,7 +25418,7 @@
   {
     "iata": "FAY",
     "name": "Fayetteville Regional Airport - Grannis Field",
-    "city": "Fayetteville",
+    "city": "North Carolina",
     "country": "United States",
     "lat": 34.991199,
     "lng": -78.880302,
@@ -25421,7 +25427,7 @@
   {
     "iata": "XNA",
     "name": "Northwest Arkansas National Airport",
-    "city": "Fayetteville/Springdale/Rogers",
+    "city": "Fayetteville",
     "country": "United States",
     "lat": 36.281898,
     "lng": -94.306801,
@@ -25484,7 +25490,7 @@
   {
     "iata": "TBN",
     "name": "Waynesville-St. Robert Regional Airport-Forney Field",
-    "city": "Fort Leonard Wood",
+    "city": "Waynesville",
     "country": "United States",
     "lat": 37.7416,
     "lng": -92.140701,
@@ -25538,7 +25544,7 @@
   {
     "iata": "MBS",
     "name": "MBS International Airport",
-    "city": "Freeland",
+    "city": "Saginaw",
     "country": "United States",
     "lat": 43.533181,
     "lng": -84.083104,
@@ -25610,7 +25616,7 @@
   {
     "iata": "GYY",
     "name": "Gary/Chicago International Airport",
-    "city": "Gary",
+    "city": "Chicago",
     "country": "United States",
     "lat": 41.617087,
     "lng": -87.413206,
@@ -25646,7 +25652,7 @@
   {
     "iata": "GCN",
     "name": "Grand Canyon National Park Airport",
-    "city": "Grand Canyon - Tusayan",
+    "city": "Grand Canyon",
     "country": "United States",
     "lat": 35.9524,
     "lng": -112.147003,
@@ -25673,7 +25679,7 @@
   {
     "iata": "GJT",
     "name": "Grand Junction Regional Airport",
-    "city": "Grand Junction",
+    "city": "Grand Junction Metropolitan Statistical Area",
     "country": "United States",
     "lat": 39.126663,
     "lng": -108.529387,
@@ -25736,7 +25742,7 @@
   {
     "iata": "GSP",
     "name": "Greenville-Spartanburg International Airport",
-    "city": "Greenville/Greer/Spartanburg",
+    "city": "Greer",
     "country": "United States",
     "lat": 34.895699,
     "lng": -82.218903,
@@ -25781,7 +25787,7 @@
   {
     "iata": "MQT",
     "name": "Marquette Sawyer Regional Airport",
-    "city": "Gwinn",
+    "city": "Marquette",
     "country": "United States",
     "lat": 46.351498,
     "lng": -87.395884,
@@ -25799,7 +25805,7 @@
   {
     "iata": "SUN",
     "name": "Friedman Memorial Airport",
-    "city": "Hailey",
+    "city": "Ketchum",
     "country": "United States",
     "lat": 43.50439835,
     "lng": -114.2959976,
@@ -26069,7 +26075,7 @@
   {
     "iata": "ISP",
     "name": "Long Island MacArthur Airport",
-    "city": "Islip",
+    "city": "Long Island",
     "country": "United States",
     "lat": 40.796324,
     "lng": -73.101703,
@@ -26114,7 +26120,7 @@
   {
     "iata": "JAX",
     "name": "Jacksonville International Airport",
-    "city": "Jacksonville",
+    "city": "Jacksonville metropolitan area",
     "country": "United States",
     "lat": 30.492469,
     "lng": -81.687813,
@@ -26267,7 +26273,7 @@
   {
     "iata": "CIU",
     "name": "Chippewa County International Airport",
-    "city": "Kincheloe",
+    "city": "Sault Ste. Marie",
     "country": "United States",
     "lat": 46.242038,
     "lng": -84.462082,
@@ -26285,7 +26291,7 @@
   {
     "iata": "IMT",
     "name": "Ford Airport",
-    "city": "Kingsford",
+    "city": "Iron Mountain",
     "country": "United States",
     "lat": 45.81911,
     "lng": -88.114557,
@@ -26312,7 +26318,7 @@
   {
     "iata": "TYS",
     "name": "McGhee Tyson Airport",
-    "city": "Knoxville/Maryville",
+    "city": "Knoxville",
     "country": "United States",
     "lat": 35.811001,
     "lng": -83.994003,
@@ -26510,7 +26516,7 @@
   {
     "iata": "LIH",
     "name": "Lihue Airport",
-    "city": "Lihue, Kauai",
+    "city": "Līhuʻe",
     "country": "United States",
     "lat": 21.974393,
     "lng": -159.337146,
@@ -26546,7 +26552,7 @@
   {
     "iata": "GGG",
     "name": "East Texas Regional Airport",
-    "city": "Longview",
+    "city": "Kilgore",
     "country": "United States",
     "lat": 32.38399887084961,
     "lng": -94.71150207519531,
@@ -26798,7 +26804,7 @@
   {
     "iata": "MSP",
     "name": "Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field",
-    "city": "Minneapolis",
+    "city": "Saint Paul",
     "country": "United States",
     "lat": 44.880081,
     "lng": -93.221741,
@@ -26897,7 +26903,7 @@
   {
     "iata": "PIB",
     "name": "Hattiesburg Laurel Regional Airport",
-    "city": "Moselle",
+    "city": "Hattiesburg",
     "country": "United States",
     "lat": 31.4671,
     "lng": -89.337097,
@@ -26906,7 +26912,7 @@
   {
     "iata": "CWA",
     "name": "Central Wisconsin Airport",
-    "city": "Mosinee",
+    "city": "Wausau",
     "country": "United States",
     "lat": 44.777448,
     "lng": -89.670238,
@@ -26978,7 +26984,7 @@
   {
     "iata": "EWN",
     "name": "Coastal Carolina Regional Airport",
-    "city": "New Bern",
+    "city": "Craven County",
     "country": "United States",
     "lat": 35.0730018616,
     "lng": -77.04290008539999,
@@ -26987,7 +26993,7 @@
   {
     "iata": "HVN",
     "name": "Tweed New Haven Airport",
-    "city": "New Haven",
+    "city": "Houston",
     "country": "United States",
     "lat": 41.262869,
     "lng": -72.887694,
@@ -27005,7 +27011,7 @@
   {
     "iata": "SWF",
     "name": "New York Stewart International Airport",
-    "city": "Newburgh",
+    "city": "Hudson Valley",
     "country": "United States",
     "lat": 41.50421,
     "lng": -74.108901,
@@ -27023,7 +27029,7 @@
   {
     "iata": "PHF",
     "name": "Newport News Williamsburg International Airport",
-    "city": "Newport News",
+    "city": "Virginia Peninsula",
     "country": "United States",
     "lat": 37.131901,
     "lng": -76.492996,
@@ -27095,7 +27101,7 @@
   {
     "iata": "OAK",
     "name": "Oakland San Francisco Bay Airport",
-    "city": "Oakland",
+    "city": "San Francisco Bay Area",
     "country": "United States",
     "lat": 37.720085,
     "lng": -122.221184,
@@ -27113,7 +27119,7 @@
   {
     "iata": "OGD",
     "name": "Ogden Hinckley Airport",
-    "city": "Ogden",
+    "city": "Ogden–Clearfield metropolitan area",
     "country": "United States",
     "lat": 41.195899963379,
     "lng": -112.0120010376,
@@ -27158,7 +27164,7 @@
   {
     "iata": "ONT",
     "name": "Ontario International Airport",
-    "city": "Ontario",
+    "city": "Ontario, California",
     "country": "United States",
     "lat": 34.056,
     "lng": -117.600998,
@@ -27212,7 +27218,7 @@
   {
     "iata": "ECP",
     "name": "Northwest Florida Beaches International Airport",
-    "city": "Panama City Beach",
+    "city": "Panama City",
     "country": "United States",
     "lat": 30.357106,
     "lng": -85.795414,
@@ -27221,7 +27227,7 @@
   {
     "iata": "PKB",
     "name": "Mid Ohio Valley Regional Airport",
-    "city": "Parkersburg (Williamstown)",
+    "city": "Parkersburg",
     "country": "United States",
     "lat": 39.3451,
     "lng": -81.439201,
@@ -27230,7 +27236,7 @@
   {
     "iata": "PSC",
     "name": "Tri Cities Airport",
-    "city": "Pasco",
+    "city": "Tri-Cities",
     "country": "United States",
     "lat": 46.264702,
     "lng": -119.119003,
@@ -27302,7 +27308,7 @@
   {
     "iata": "PIE",
     "name": "St. Petersburg Clearwater International Airport",
-    "city": "Pinellas Park",
+    "city": "St. Petersburg",
     "country": "United States",
     "lat": 27.9102,
     "lng": -82.687401,
@@ -27401,7 +27407,7 @@
   {
     "iata": "PVD",
     "name": "Rhode Island T. F. Green International Airport",
-    "city": "Providence/Warwick",
+    "city": "Providence",
     "country": "United States",
     "lat": 41.725038,
     "lng": -71.425668,
@@ -27455,7 +27461,7 @@
   {
     "iata": "RDU",
     "name": "Raleigh-Durham International Airport",
-    "city": "Raleigh/Durham",
+    "city": "Raleigh",
     "country": "United States",
     "lat": 35.878659,
     "lng": -78.7873,
@@ -27482,7 +27488,7 @@
   {
     "iata": "RDM",
     "name": "Roberts Field",
-    "city": "Redmond",
+    "city": "Central Oregon",
     "country": "United States",
     "lat": 44.254101,
     "lng": -121.150002,
@@ -27509,7 +27515,7 @@
   {
     "iata": "OAJ",
     "name": "Albert J Ellis Airport",
-    "city": "Richlands",
+    "city": "Jacksonville",
     "country": "United States",
     "lat": 34.829201,
     "lng": -77.612099,
@@ -27617,7 +27623,7 @@
   {
     "iata": "STC",
     "name": "Saint Cloud Regional Airport",
-    "city": "Saint Cloud",
+    "city": "St. Cloud",
     "country": "United States",
     "lat": 45.5466,
     "lng": -94.059898,
@@ -27725,7 +27731,7 @@
   {
     "iata": "SNA",
     "name": "John Wayne Orange County International Airport",
-    "city": "Santa Ana",
+    "city": "Orange County",
     "country": "United States",
     "lat": 33.675063,
     "lng": -117.869281,
@@ -27779,7 +27785,7 @@
   {
     "iata": "SRQ",
     "name": "Sarasota Bradenton International Airport",
-    "city": "Sarasota/Bradenton",
+    "city": "Sarasota",
     "country": "United States",
     "lat": 27.394631,
     "lng": -82.554359,
@@ -27806,7 +27812,7 @@
   {
     "iata": "CMI",
     "name": "University of Illinois Willard Airport",
-    "city": "Savoy",
+    "city": "Champaign–Urbana metropolitan area",
     "country": "United States",
     "lat": 40.039819,
     "lng": -88.276249,
@@ -27950,7 +27956,7 @@
   {
     "iata": "SGU",
     "name": "St George Regional Airport",
-    "city": "St George",
+    "city": "St. George",
     "country": "United States",
     "lat": 37.036389,
     "lng": -113.510306,
@@ -27959,7 +27965,7 @@
   {
     "iata": "STG",
     "name": "St George Airport",
-    "city": "St George",
+    "city": "St. George",
     "country": "United States",
     "lat": 56.577345,
     "lng": -169.663823,
@@ -27968,7 +27974,7 @@
   {
     "iata": "STL",
     "name": "St. Louis Lambert International Airport",
-    "city": "St Louis",
+    "city": "St. Louis",
     "country": "United States",
     "lat": 38.748697,
     "lng": -90.370003,
@@ -27977,7 +27983,7 @@
   {
     "iata": "SNP",
     "name": "St Paul Island Airport",
-    "city": "St Paul Island",
+    "city": "Saint Paul Island",
     "country": "United States",
     "lat": 57.166311,
     "lng": -170.222555,
@@ -28211,7 +28217,7 @@
   {
     "iata": "VPS",
     "name": "Destin-Fort Walton Beach Airport",
-    "city": "Valparaiso",
+    "city": "Fort Walton Beach",
     "country": "United States",
     "lat": 30.481315,
     "lng": -86.515839,
@@ -28256,7 +28262,7 @@
   {
     "iata": "MUE",
     "name": "Waimea Kohala Airport",
-    "city": "Waimea (Kamuela)",
+    "city": "Waimea",
     "country": "United States",
     "lat": 20.001301,
     "lng": -155.667999,
@@ -28283,7 +28289,7 @@
   {
     "iata": "DCA",
     "name": "Ronald Reagan Washington National Airport",
-    "city": "Washington",
+    "city": "Washington, D.C.",
     "country": "United States",
     "lat": 38.8521,
     "lng": -77.037697,
@@ -28328,7 +28334,7 @@
   {
     "iata": "LAF",
     "name": "Purdue University Airport",
-    "city": "West Lafayette",
+    "city": "Lafayette",
     "country": "United States",
     "lat": 40.412875,
     "lng": -86.939363,
@@ -28364,7 +28370,7 @@
   {
     "iata": "SHD",
     "name": "Shenandoah Valley Regional Airport",
-    "city": "Weyers Cave",
+    "city": "Staunton",
     "country": "United States",
     "lat": 38.263802,
     "lng": -78.8964,
@@ -28373,7 +28379,7 @@
   {
     "iata": "HPN",
     "name": "Westchester County Airport",
-    "city": "White Plains",
+    "city": "Westchester County",
     "country": "United States",
     "lat": 41.06700134277344,
     "lng": -73.70760345458984,
@@ -28400,7 +28406,7 @@
   {
     "iata": "AVP",
     "name": "Wilkes-Barre/Scranton International Airport",
-    "city": "Wilkes-Barre/Scranton",
+    "city": "Wilkes-Barre",
     "country": "United States",
     "lat": 41.337064,
     "lng": -75.724232,
@@ -28490,7 +28496,7 @@
   {
     "iata": "YUM",
     "name": "Yuma International Airport / Marine Corps Air Station Yuma",
-    "city": "Yuma",
+    "city": "San Luis",
     "country": "United States",
     "lat": 32.650938,
     "lng": -114.609375,
@@ -28508,7 +28514,7 @@
   {
     "iata": "MVD",
     "name": "Carrasco General Cesáreo L. Berisso International Airport",
-    "city": "Ciudad de la Costa",
+    "city": "Montevideo",
     "country": "Uruguay",
     "lat": -34.835647,
     "lng": -56.026497,
@@ -28526,7 +28532,7 @@
   {
     "iata": "RVY",
     "name": "Pres. Gral. Óscar D. Gestido Binational Airport",
-    "city": "Rivera/Santana do Livramento",
+    "city": "Rivera",
     "country": "Uruguay",
     "lat": -30.9746,
     "lng": -55.4762,
@@ -28562,7 +28568,7 @@
   {
     "iata": "KSQ",
     "name": "Karshi Airport",
-    "city": "Karshi",
+    "city": "Qarshi",
     "country": "Uzbekistan",
     "lat": 38.802246,
     "lng": 65.773068,
@@ -28580,7 +28586,7 @@
   {
     "iata": "NVI",
     "name": "Navoi International Airport",
-    "city": "Navoi",
+    "city": "Navoiy",
     "country": "Uzbekistan",
     "lat": 40.117599,
     "lng": 65.172658,
@@ -28661,7 +28667,7 @@
   {
     "iata": "TAH",
     "name": "Whitegrass Airport",
-    "city": "Tanna Island",
+    "city": "Tanna",
     "country": "Vanuatu",
     "lat": -19.455099,
     "lng": 169.223999,
@@ -28751,7 +28757,7 @@
   {
     "iata": "PZO",
     "name": "General Manuel Carlos Piar International Airport",
-    "city": "Guyana City",
+    "city": "Ciudad Guayana",
     "country": "Venezuela",
     "lat": 8.28853,
     "lng": -62.760399,
@@ -28760,7 +28766,7 @@
   {
     "iata": "PMV",
     "name": "Del Caribe Santiago Mariño International Airport",
-    "city": "Isla Margarita",
+    "city": "Porlamar",
     "country": "Venezuela",
     "lat": 10.912603,
     "lng": -63.966599,
@@ -28769,7 +28775,7 @@
   {
     "iata": "CCS",
     "name": "Maiquetía Simón Bolívar International Airport",
-    "city": "Maiquetía",
+    "city": "Caracas",
     "country": "Venezuela",
     "lat": 10.602214,
     "lng": -66.991174,
@@ -28796,7 +28802,7 @@
   {
     "iata": "LSP",
     "name": "Josefa Camejo International Airport",
-    "city": "Paraguaná",
+    "city": "Punto Fijo",
     "country": "Venezuela",
     "lat": 11.780775,
     "lng": -70.151497,
@@ -28805,7 +28811,7 @@
   {
     "iata": "SVZ",
     "name": "Juan Vicente Gómez International Airport",
-    "city": "San Antonio del Tachira",
+    "city": "Greater San Cristóbal",
     "country": "Venezuela",
     "lat": 7.840809,
     "lng": -72.439878,
@@ -28823,7 +28829,7 @@
   {
     "iata": "STD",
     "name": "Mayor Buenaventura Vivas International Airport",
-    "city": "Santo Domingo",
+    "city": "San Cristóbal",
     "country": "Venezuela",
     "lat": 7.56538,
     "lng": -72.035103,
@@ -28850,7 +28856,7 @@
   {
     "iata": "BMV",
     "name": "Buon Ma Thuot Airport",
-    "city": "Buon Ma Thuot",
+    "city": "Buôn Ma Thuột",
     "country": "Vietnam",
     "lat": 12.668299675,
     "lng": 108.120002747,
@@ -28859,7 +28865,7 @@
   {
     "iata": "CAH",
     "name": "Cà Mau Airport",
-    "city": "Ca Mau City",
+    "city": "Cà Mau",
     "country": "Vietnam",
     "lat": 9.177667,
     "lng": 105.177778,
@@ -28868,7 +28874,7 @@
   {
     "iata": "VCA",
     "name": "Can Tho International Airport",
-    "city": "Can Tho",
+    "city": "Cần Thơ",
     "country": "Vietnam",
     "lat": 10.083397,
     "lng": 105.709371,
@@ -28877,7 +28883,7 @@
   {
     "iata": "VCS",
     "name": "Con Dao Airport",
-    "city": "Con Dao",
+    "city": "Côn Đảo",
     "country": "Vietnam",
     "lat": 8.73183,
     "lng": 106.633003,
@@ -28886,7 +28892,7 @@
   {
     "iata": "DLI",
     "name": "Lien Khuong Airport",
-    "city": "Da Lat",
+    "city": "Đà Lạt",
     "country": "Vietnam",
     "lat": 11.750556,
     "lng": 108.366997,
@@ -28904,7 +28910,7 @@
   {
     "iata": "DIN",
     "name": "Dien Bien Phu Airport",
-    "city": "Dien Bien Phu",
+    "city": "Điện Biên Phủ",
     "country": "Vietnam",
     "lat": 21.3974990845,
     "lng": 103.008003235,
@@ -28913,7 +28919,7 @@
   {
     "iata": "VDH",
     "name": "Dong Hoi Airport",
-    "city": "Dong Hoi",
+    "city": "Đồng Hới",
     "country": "Vietnam",
     "lat": 17.515,
     "lng": 106.590556,
@@ -28922,7 +28928,7 @@
   {
     "iata": "HPH",
     "name": "Cat Bi International Airport",
-    "city": "Haiphong (Hai An)",
+    "city": "Haiphong",
     "country": "Vietnam",
     "lat": 20.817428,
     "lng": 106.724315,
@@ -28931,7 +28937,7 @@
   {
     "iata": "HAN",
     "name": "Noi Bai International Airport",
-    "city": "Hanoi (Soc Son)",
+    "city": "Hanoi",
     "country": "Vietnam",
     "lat": 21.221201,
     "lng": 105.806999,
@@ -28958,7 +28964,7 @@
   {
     "iata": "CXR",
     "name": "Cam Ranh International Airport / Cam Ranh Air Base",
-    "city": "Nha Trang/nha Trang aiurportCam Ranh",
+    "city": "Nha Trang",
     "country": "Vietnam",
     "lat": 11.9982,
     "lng": 109.219002,
@@ -28967,7 +28973,7 @@
   {
     "iata": "PQC",
     "name": "Phú Quốc International Airport",
-    "city": "Phu Quoc Island",
+    "city": "Phú Quốc",
     "country": "Vietnam",
     "lat": 10.169783,
     "lng": 103.99353,
@@ -28985,7 +28991,7 @@
   {
     "iata": "UIH",
     "name": "Phu Cat Airport",
-    "city": "Quy Nohn",
+    "city": "Quy Nhon",
     "country": "Vietnam",
     "lat": 13.955,
     "lng": 109.042,
@@ -28994,7 +29000,7 @@
   {
     "iata": "VKG",
     "name": "Rach Gia Airport",
-    "city": "Rach Gia",
+    "city": "Rạch Giá",
     "country": "Vietnam",
     "lat": 9.95802997234,
     "lng": 105.132379532,
@@ -29003,7 +29009,7 @@
   {
     "iata": "TBB",
     "name": "Dong Tac Airport",
-    "city": "Tuy Hoa",
+    "city": "Tuy Hòa",
     "country": "Vietnam",
     "lat": 13.0496,
     "lng": 109.334,
@@ -29030,7 +29036,7 @@
   {
     "iata": "WLS",
     "name": "Hihifo Airport",
-    "city": "Wallis Island",
+    "city": "Hihifo",
     "country": "Wallis and Futuna",
     "lat": -13.239445,
     "lng": -176.19865,
@@ -29048,7 +29054,7 @@
   {
     "iata": "EUN",
     "name": "Laayoune Hassan I International Airport",
-    "city": "El Aaiún",
+    "city": "Laayoune",
     "country": "Western Sahara (disputed territory)",
     "lat": 27.142467,
     "lng": -13.224947,
@@ -29084,7 +29090,7 @@
   {
     "iata": "SCT",
     "name": "Socotra Airport",
-    "city": "Mori",
+    "city": "Socotra",
     "country": "Yemen",
     "lat": 12.632093,
     "lng": 53.906173,
@@ -29093,7 +29099,7 @@
   {
     "iata": "RIY",
     "name": "Riyan International Airport",
-    "city": "Mukalla(Riyan)",
+    "city": "Mukalla",
     "country": "Yemen",
     "lat": 14.662241,
     "lng": 49.375289,
@@ -29120,7 +29126,7 @@
   {
     "iata": "TAI",
     "name": "Taiz International Airport",
-    "city": "Taiz",
+    "city": "Ta'izz",
     "country": "Yemen",
     "lat": 13.686,
     "lng": 44.139099,
