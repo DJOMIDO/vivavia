@@ -5,6 +5,14 @@ with airports classified as medium or large with scheduled service by
 [OurAirports](https://ourairports.com/data/). OurAirports provides its data in
 the public domain. The generator is `scripts/build-airports.mjs`.
 
+Where available, the `city` field uses the Wikidata-derived `served_city` (the
+city an airport serves), rather than the smaller municipality where the airport
+is physically located. This mapping comes from
+[tine-current/airport-codes](https://github.com/tine-current/airport-codes),
+which is released under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Airports without
+a served-city mapping retain their existing city.
+
 Airport timezones are matched by IATA or ICAO code from
 [airportsdata](https://github.com/mborsetti/airportsdata), which is licensed
 under the MIT License. When that dataset has no match, the generator uses an
