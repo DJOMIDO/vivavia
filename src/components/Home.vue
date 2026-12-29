@@ -10,6 +10,7 @@ import { client } from '@/lib/neon'
 import { airportByIata } from '@/lib/geo'
 import { toast } from 'vue-sonner'
 import type { RecentJourney } from '@/types/journeys'
+import { splitJourneysByDate } from '@/lib/homeJourneys'
 import {
     FLIGHT_CARD_COLUMNS, TRAIN_CARD_COLUMNS,
     type FlightCardRow, type TrainCardRow,
@@ -20,6 +21,7 @@ const { user, isLoggedIn, ready, fetchUser } = useAuthUser()
 const summaryLoading = ref(false)
 const totalFlights = ref(0)
 const totalTrains = ref(0)
+const upcoming = ref<RecentJourney[]>([])
 const recent = ref<RecentJourney[]>([])
 
 const displayName = computed(() => user.value?.name || 'Traveler')
@@ -29,42 +31,62 @@ const fetchSummary = async () => {
   summaryLoading.value = true
   const uid = user.value.id
 
-  const [flightRes, trainRes] = await Promise.all([
+  const today = new Date()
+  const todayIso = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`
+
+  const [upcomingFlightsRes, recentFlightsRes, upcomingTrainsRes, recentTrainsRes] = await Promise.all([
     client.from('flights').select(FLIGHT_CARD_COLUMNS, { count: 'exact' })
-      .eq('user_id', uid)
+      .eq('user_id', uid).gte('departure_date', todayIso)
+      .order('departure_date', { ascending: true })
+      .range(0, 4)
+      .returns<FlightCardRow[]>(),
+    client.from('flights').select(FLIGHT_CARD_COLUMNS, { count: 'exact' })
+      .eq('user_id', uid).lt('departure_date', todayIso)
       .order('departure_date', { ascending: false })
       .range(0, 4)
       .returns<FlightCardRow[]>(),
     client.from('trains').select(TRAIN_CARD_COLUMNS, { count: 'exact' })
-      .eq('user_id', uid)
+      .eq('user_id', uid).gte('departure_date', todayIso)
+      .order('departure_date', { ascending: true })
+      .range(0, 4)
+      .returns<TrainCardRow[]>(),
+    client.from('trains').select(TRAIN_CARD_COLUMNS, { count: 'exact' })
+      .eq('user_id', uid).lt('departure_date', todayIso)
       .order('departure_date', { ascending: false })
       .range(0, 4)
       .returns<TrainCardRow[]>(),
   ])
 
-  if (flightRes.error) toast.error(flightRes.error.message)
-  else totalFlights.value = flightRes.count ?? 0
+  for (const result of [upcomingFlightsRes, recentFlightsRes, upcomingTrainsRes, recentTrainsRes]) {
+    if (result.error) toast.error(result.error.message)
+  }
 
-  if (trainRes.error) toast.error(trainRes.error.message)
-  else totalTrains.value = trainRes.count ?? 0
+  totalFlights.value = (upcomingFlightsRes.count ?? 0) + (recentFlightsRes.count ?? 0)
+  totalTrains.value = (upcomingTrainsRes.count ?? 0) + (recentTrainsRes.count ?? 0)
 
-  const flights: RecentJourney[] = (flightRes.data ?? []).map(f => ({
+  const flights: RecentJourney[] = [
+    ...(upcomingFlightsRes.data ?? []),
+    ...(recentFlightsRes.data ?? []),
+  ].map(f => ({
     id: f.id,
     type: 'flight' as const,
     routeLabel: `${airportByIata(f.departure_airport)?.city ?? f.departure_airport} → ${airportByIata(f.arrival_airport)?.city ?? f.arrival_airport}`,
     date: f.departure_date,
   }))
 
-  const trains: RecentJourney[] = (trainRes.data ?? []).map(t => ({
+  const trains: RecentJourney[] = [
+    ...(upcomingTrainsRes.data ?? []),
+    ...(recentTrainsRes.data ?? []),
+  ].map(t => ({
     id: t.id,
     type: 'train' as const,
     routeLabel: `${t.departure_station} → ${t.arrival_station}`,
     date: t.departure_date,
   }))
 
-  recent.value = [...flights, ...trains]
-    .sort((a, b) => b.date.localeCompare(a.date))
-    .slice(0, 3)
+  const journeys = splitJourneysByDate([...flights, ...trains], todayIso)
+  upcoming.value = journeys.upcoming
+  recent.value = journeys.recent
 
   summaryLoading.value = false
 }
@@ -99,7 +121,7 @@ onMounted(async () => {
     <div class="relative z-10 flex w-full flex-col items-center">
       <HomeSummary v-if="ready && isLoggedIn && !summaryLoading && (totalFlights > 0 || totalTrains > 0)"
         :display-name="displayName" :total-flights="totalFlights" :total-trains="totalTrains"
-        :recent="recent" />
+        :upcoming="upcoming" :recent="recent" />
       <TravelIntro v-else />
       <ActionGrid />
     </div>
