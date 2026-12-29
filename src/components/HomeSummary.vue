@@ -62,7 +62,9 @@ const fmtDate = (iso: string) => {
       </div>
 
       <!-- Separate future plans from completed journeys. -->
-      <div class="lg:border-l lg:border-white/60 lg:pl-8 dark:border-white/10">
+      <div
+        class="max-h-48 overflow-y-auto overscroll-contain pr-2 lg:border-l lg:border-white/60
+          lg:pl-8 dark:border-white/10">
         <section v-for="(group, index) in journeyGroups" :key="group.title" :class="{ 'mt-4': index > 0 }">
           <p
             class="mb-3 text-xs font-semibold uppercase tracking-widest text-gray-400 dark:text-gray-500">
